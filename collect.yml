@@ -1,0 +1,49 @@
+# Runs the collector every night and saves the new events.json to this repo.
+# The Lark app downloads events.json from here each time it opens.
+#
+# To run it right now instead of waiting for tonight:
+# GitHub > this repo > Actions > "Collect events" > "Run workflow".
+
+name: Collect events
+
+on:
+  schedule:
+    # 9:17 world time (UTC) = 4:17 AM in Greensboro in winter, 5:17 AM in summer.
+    # GitHub sometimes starts scheduled runs a few hours late. That's fine here.
+    - cron: "17 9 * * *"
+  workflow_dispatch: # adds the "Run workflow" button
+
+permissions:
+  contents: write # lets the run save events.json back to this repo
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Run the checks
+        run: python3 -m unittest test_collect.py
+
+      - name: Collect events
+        # If a source fails, collect.py keeps its old events and exits with an
+        # error code. We still want to save what worked, so don't stop here.
+        run: python3 collect.py || echo "Some sources failed. See the warnings above. Saving what worked."
+
+      - name: Save events.json
+        run: |
+          git config user.name "lark-collector"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events.json run-log.json
+          if git diff --staged --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Nightly events $(date -u +%Y-%m-%d)"
+            git push
+          fi
