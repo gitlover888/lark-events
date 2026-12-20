@@ -392,6 +392,19 @@ class Merging(unittest.TestCase):
 
 
 class SmallParts(unittest.TestCase):
+    def test_busy_map_servers_are_retried(self):
+        calls = []
+        def fake(url, **kw):
+            calls.append(url)
+            if "robots" in url:
+                return 404, url, "", ""
+            if len(calls) < 3:
+                return 429, url, "text/html", "<html>Too Many Requests</html>"
+            return 200, url, "application/json", json.dumps({"elements": [{"tags": {"name": "X"}}]})
+        with mock.patch.object(common, "_raw_get", fake), mock.patch.object(scout, "OVERPASS_WAIT", 0):
+            self.assertEqual(scout.overpass("q"), [{"tags": {"name": "X"}}])
+
+
     def test_calendar_plugin_addresses_have_no_spaces(self):
         asked = []
         def fake(url, **kw):

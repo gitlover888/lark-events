@@ -33,7 +33,9 @@ from common import (DATA_DIR, FetchError, base_domain, city_context, distance_km
 from formats import SourceFailed, banned, detect, read_source
 
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+# Free public servers for OpenStreetMap searches. They get busy, so we try each and retry.
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 TIMEAPI = "https://timeapi.io/api/timezone/coordinate?latitude={lat}&longitude={lon}"
 BRAVE = "https://api.search.brave.com/res/v1/web/search"
 
@@ -55,6 +57,7 @@ SEARCHES = ["{city} events calendar", "things to do this weekend in {city}", "{c
             "{city} open mic", "{city} run club", "{city} trivia night", "{city} library events",
             "{city} community events", "{city} meetup groups", "{city} festivals"]
 
+OVERPASS_WAIT = 30      # seconds to wait before asking the map servers again
 WORKERS = 12            # websites checked at the same time (all different sites)
 LINKS_PER_SITE = 4      # events/calendar pages to look at on each site
 CANDIDATES_PER_SITE = 6
@@ -70,16 +73,23 @@ TYPE_RANK = {"tribe": 0, "localist": 0, "ical": 1, "squarespace": 2, "jsonld": 3
 # The map
 # ---------------------------------------------------------------------------
 
-def overpass(query: str) -> list[dict]:
+def overpass(query: str, rounds: int = 3) -> list[dict]:
+    """Search OpenStreetMap. Tries every server, waits, and tries again if they're all busy."""
     body = urllib.parse.urlencode({"data": query}).encode()
     last_err = None
-    for endpoint in OVERPASS:
-        try:
-            _, _, text = fetch(endpoint, data=body, check_robots=False, timeout=200)
-            return json.loads(text).get("elements", [])
-        except (FetchError, json.JSONDecodeError) as err:
-            last_err = err
-    raise FetchError(f"map search failed: {last_err}")
+    for attempt in range(rounds):
+        for endpoint in OVERPASS:
+            try:
+                _, _, text = fetch(endpoint, data=body, check_robots=False, timeout=200)
+                data = json.loads(text)
+                if "elements" in data:
+                    return data["elements"]
+                last_err = data.get("remark", "no results")
+            except (FetchError, json.JSONDecodeError) as err:
+                last_err = f"{endpoint.split('/')[2]}: {str(err)[:80]}"
+        if attempt + 1 < rounds:
+            time.sleep(OVERPASS_WAIT * (attempt + 1))
+    raise FetchError(f"map search failed (servers busy?): {last_err}")
 
 
 def find_place(city: dict) -> dict:
@@ -269,7 +279,14 @@ def scout_city(city: dict) -> dict:
     ctx = city_context(city, place)
 
     print(f"Looking for places with websites within {ctx['radiusKm']:g} km...", flush=True)
-    sites = find_websites(ctx)
+    try:
+        sites = find_websites(ctx)
+        save_safely(folder / "places.json", sites)
+    except FetchError as err:
+        sites = read_json(folder / "places.json", [])
+        if not sites:
+            raise
+        warn(f"{err}. Using the list of places from last time ({len(sites)}).")
     for s in search_websites(city):
         sites.append(s) if all(s["site"] != x["site"] for x in sites) else None
     print(f"  {len(sites)} websites to check", flush=True)
