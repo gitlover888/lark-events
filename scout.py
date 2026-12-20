@@ -21,14 +21,15 @@ Run it from this folder:
 import argparse
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
-from common import (DATA_DIR, FetchError, base_domain, city_context, fetch, fetch_json, load_cities, read_json,
-                    save_safely, site_of, slugify, warn)
+from common import (DATA_DIR, FetchError, base_domain, city_context, distance_km, fetch, fetch_json, load_cities,
+                    read_json, save_safely, site_of, slugify, warn)
 from formats import SourceFailed, banned, detect, read_source
 
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
@@ -38,14 +39,14 @@ BRAVE = "https://api.search.brave.com/res/v1/web/search"
 
 # Kinds of places that host things people go to. (OpenStreetMap's own words.)
 PLACE_KINDS = {
-    "amenity": "theatre|arts_centre|cinema|nightclub|bar|pub|biergarten|library|community_centre|events_venue|"
+    "amenity": "theatre|arts_centre|cinema|nightclub|bar|pub|biergarten|restaurant|cafe|library|community_centre|events_venue|"
                "music_venue|social_centre|university|college|townhall|conference_centre|exhibition_centre|"
                "planetarium|studio|concert_hall",
     "leisure": "sports_centre|stadium|dance|bowling_alley|escape_game|amusement_arcade|park|garden|nature_reserve|"
                "ice_rink|miniature_golf|trampoline_park|water_park",
     "tourism": "museum|gallery|attraction|zoo|theme_park|aquarium",
     "craft": "brewery|winery|distillery",
-    "shop": "books|music|games|art|craft|comics",
+    "shop": "books|music|games|art|craft|comics|wine",
     "club": None,  # any kind of club
 }
 
@@ -60,6 +61,8 @@ CANDIDATES_PER_SITE = 6
 KEEP_PER_SITE = 2
 SKIP_DEAD_DAYS = 30     # sites with nothing last time get skipped for this long
 TIME_BUDGET_MIN = float(os.environ.get("SCOUT_MINUTES", "35"))
+# Bump this when the detector learns new formats, so sites that had nothing get checked again.
+SCOUT_VERSION = 2
 TYPE_RANK = {"tribe": 0, "localist": 0, "ical": 1, "squarespace": 2, "jsonld": 3}
 
 
@@ -90,9 +93,13 @@ def find_place(city: dict) -> dict:
             raise FetchError(f"couldn't find {city['name']!r} on the map")
         lat, lon = float(results[0]["lat"]), float(results[0]["lon"])
     r = int(float(city.get("radiusKm", 40)) * 1000)
-    towns = sorted({e["tags"]["name"] for e in overpass(
-        f'[out:json][timeout:90];node(around:{r},{lat},{lon})["place"~"^(city|town|village|suburb|hamlet|neighbourhood)$"]["name"];out tags;')
-        if e.get("tags", {}).get("name")})
+    places = [e for e in overpass(
+        f'[out:json][timeout:90];node(around:{r},{lat},{lon})["place"~"^(city|town|village|suburb|hamlet|neighbourhood)$"]["name"];out body;')
+        if e.get("tags", {}).get("name")]
+    towns = sorted({e["tags"]["name"] for e in places})
+    # Real towns with their map points, to label each place with the town it's in.
+    town_points = sorted({(e["tags"]["name"], round(e["lat"], 4), round(e["lon"], 4)) for e in places
+                          if e["tags"].get("place") in ("city", "town", "village") and "lat" in e})
     tz = city.get("timezone")
     if not tz:
         try:
@@ -103,7 +110,7 @@ def find_place(city: dict) -> dict:
         warn(f"Couldn't work out {city['name']}'s time zone. Add \"timezone\" to its city file.")
         tz = "UTC"
     return {"name": city["name"], "lat": lat, "lon": lon, "town": city["name"].split(",")[0].strip(),
-            "towns": towns, "timezone": tz, "foundAt": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            "towns": towns, "townPoints": [list(p) for p in town_points], "timezone": tz, "foundAt": datetime.now(timezone.utc).isoformat(timespec="seconds")}
 
 
 def clean_site_url(url: str) -> str | None:
@@ -136,8 +143,9 @@ def find_websites(ctx: dict) -> list[dict]:
         kind = next((f"{k}={tags[k]}" for k in PLACE_KINDS if k in tags), "")
         site = site_of(url)
         if site not in sites:
+            point = e.get("center") or e
             sites[site] = {"site": site, "url": url, "name": tags.get("name", site), "kind": kind,
-                           "town": tags.get("addr:city", "")}
+                           "town": tags.get("addr:city", ""), "lat": point.get("lat"), "lon": point.get("lon")}
     return list(sites.values())
 
 
@@ -162,6 +170,18 @@ def search_websites(city: dict) -> list[dict]:
                                        "kind": "search", "town": ""}
         time.sleep(1.1)  # free plan: about one search a second
     return list(found.values())
+
+
+def nearest_town(lat, lon, ctx: dict) -> str:
+    """The town a place is in, from its point on the map."""
+    if lat is None or lon is None or not ctx.get("townPoints"):
+        return ""
+    name, tlat, tlon = min(ctx["townPoints"], key=lambda p: distance_km(lat, lon, p[1], p[2]))
+    return name
+
+
+def same_key(e: dict) -> str:
+    return re.sub(r"[^a-z0-9]", "", e.get("title", "").lower()) + "|" + e.get("date", "") + "|" + e.get("start", "")
 
 
 # ---------------------------------------------------------------------------
@@ -198,27 +218,40 @@ def check_site(place: dict, ctx: dict) -> dict:
             seen.add(k)
             unique.append(c)
 
-    working = []
+    area = place.get("town") if place.get("town") in ctx.get("towns", []) else nearest_town(place.get("lat"), place.get("lon"), ctx)
+    working, errors = [], []
     for c in unique[:CANDIDATES_PER_SITE]:
         src = {"key": source_key(c, place["site"]), "name": place["name"], "type": c["type"], "url": c["url"],
                "site": place["site"], "kind": place.get("kind", "")}
+        if area:
+            src["area"] = area
         if place.get("kind") == "search":
             src["strict"] = True  # found by web search: only keep events we know are nearby
         try:
-            n = len(read_source(src, ctx))
-        except SourceFailed:
+            events = read_source(src, ctx)
+        except SourceFailed as err:
+            errors.append(f"{c['type']}: {str(err)[:60]}")
             continue
-        if n:
-            working.append((TYPE_RANK.get(c["type"], 9), -n, src | {"found": n}))
+        if events:
+            working.append((TYPE_RANK.get(c["type"], 9), -len(events), src | {"found": len(events)}, {same_key(e) for e in events}))
     working.sort(key=lambda w: (w[0], w[1]))
+    covered: set = set()
     keys = set()
-    for _, _, src in working[:KEEP_PER_SITE]:
+    for _, _, src, ids in working:
+        if len(result["sources"]) >= KEEP_PER_SITE:
+            break
+        if covered and len(ids - covered) < max(1, len(ids) // 4):
+            continue  # mostly the same events as a feed we already kept
+        covered |= ids
         while src["key"] in keys:
             src["key"] += "-2"
         keys.add(src["key"])
         result["sources"].append(src)
     if not result["sources"]:
-        result["note"] = "no upcoming events found" if unique else "no event listings found"
+        if errors:
+            result["note"] = "failed: " + "; ".join(errors)[:160]
+        else:
+            result["note"] = "no upcoming events found" if unique else "no event listings found"
     return result
 
 
@@ -229,7 +262,7 @@ def check_site(place: dict, ctx: dict) -> dict:
 def scout_city(city: dict) -> dict:
     folder = DATA_DIR / city["slug"]
     place = read_json(folder / "place.json", None)
-    if not place or place.get("name") != city["name"]:
+    if not place or place.get("name") != city["name"] or "townPoints" not in place:
         print(f"Finding {city['name']} on the map...", flush=True)
         place = find_place(city)
         save_safely(folder / "place.json", place)
@@ -245,7 +278,8 @@ def scout_city(city: dict) -> dict:
     today = datetime.now(timezone.utc).date()
     def recently_dead(site):
         c = checked.get(site)
-        return c and not c.get("found") and (today - datetime.fromisoformat(c["at"]).date()).days < SKIP_DEAD_DAYS
+        return (c and not c.get("found") and c.get("v") == SCOUT_VERSION
+                and (today - datetime.fromisoformat(c["at"]).date()).days < SKIP_DEAD_DAYS)
     old_sources = read_json(folder / "sources.json", {}).get("sources", [])
     keep_sites = {s["site"] for s in old_sources}
     todo = [s for s in sites if not recently_dead(s["site"]) or s["site"] in keep_sites]
@@ -270,7 +304,7 @@ def scout_city(city: dict) -> dict:
                 continue  # out of time; it'll be checked next time
             visited.add(s["site"])
             checked[s["site"]] = {"at": today.isoformat(), "found": sum(x["found"] for x in res["sources"]),
-                                  "note": res.get("note", "")}
+                                  "note": res.get("note", ""), "v": SCOUT_VERSION}
             found += res["sources"]
             if res["sources"]:
                 print(f"  + {s['name']} ({s['site']}): " + ", ".join(f"{x['type']} {x['found']}" for x in res["sources"]), flush=True)

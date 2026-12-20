@@ -391,6 +391,41 @@ class Merging(unittest.TestCase):
         self.assertEqual([e["title"] for e in events], ["Soon"])
 
 
+class SmallParts(unittest.TestCase):
+    def test_calendar_plugin_addresses_have_no_spaces(self):
+        asked = []
+        def fake(url, **kw):
+            asked.append(url)
+            return 200, url, "application/json", json.dumps({"total_pages": 1, "events": []})
+        with mock.patch.object(common, "_raw_get", fake):
+            common._robots.clear()
+            formats.read_tribe({"key": "x", "url": "https://x.example/"}, CTX)
+        self.assertTrue(asked and all(" " not in u for u in asked))
+
+    def test_away_games_in_other_cities_are_dropped(self):
+        text = calendar(
+            vevent(DTSTART=ical_day(2, "190000"), UID="h", SUMMARY="vs. Elon", LOCATION="Greensboro\\, N.C."),
+            vevent(DTSTART=ical_day(3, "190000"), UID="a", SUMMARY="at Duke", LOCATION="Durham\\, N.C."),
+            vevent(DTSTART=ical_day(4, "190000"), UID="c", SUMMARY="Holiday Show", LOCATION="Corbett Sports Center"),
+            vevent(DTSTART=ical_day(5, "190000"), UID="d", SUMMARY="Gala", LOCATION="1 Main St\\, High Point\\, NC 27260"))
+        titles = [e["title"] for e in formats.read_ical(text, SRC, CTX)]
+        self.assertEqual(titles, ["vs. Elon", "Holiday Show", "Gala"])
+
+    def test_more_calendar_systems_are_spotted(self):
+        page = ('<script src="https://x.sidearmsports.com/a.js"></script>'
+                '<div data-tockify-calendar="gsojazz"></div>'
+                '<a href="https://lib.libcal.com/ical_subscribe.php?src=p&cid=123">iCal</a>')
+        urls = {c["url"] for c in formats.detect("https://goteam.example/", page)[0]}
+        self.assertIn("https://goteam.example/calendar.ashx/calendar.ics", urls)
+        self.assertIn("https://tockify.com/api/feeds/ics/gsojazz", urls)
+        self.assertIn("https://lib.libcal.com/ical_subscribe.php?src=p&cid=123", urls)
+
+    def test_nearest_town(self):
+        ctx = {"townPoints": [["Greensboro", 36.07, -79.79], ["Elon", 36.10, -79.51]]}
+        self.assertEqual(scout.nearest_town(36.09, -79.53, ctx), "Elon")
+        self.assertEqual(scout.nearest_town(None, None, ctx), "")
+
+
 class CityFiles(unittest.TestCase):
     def test_the_real_city_files_load(self):
         cities = common.load_cities()

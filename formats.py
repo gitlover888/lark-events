@@ -51,6 +51,25 @@ def is_nearby(ctx: dict, lat=None, lon=None, town: str = "") -> bool:
     return not ctx.get("strict")
 
 
+STATES = ("Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|"
+          "Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|"
+          "Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|"
+          "Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|"
+          "Washington|West Virginia|Wisconsin|Wyoming|Ontario|Quebec|British Columbia")
+CITY_STATE = re.compile(r"(?:^|,)\s*([A-Za-z][A-Za-z.' -]{1,40}?)\s*,\s*(?:[A-Z]\.\s?[A-Z]\.|[A-Z]{2}\b|" + STATES + r")", re.M)
+
+
+def looks_far(text: str, ctx: dict) -> bool:
+    """True if an address names a city ("Durham, N.C.") that isn't one of the
+    towns around this city. False if it can't tell."""
+    if not text or not ctx.get("towns") or town_from(text, ctx):
+        return False
+    towns = {t.lower() for t in ctx["towns"]}
+    cities = [m.group(1).strip().split(",")[-1].strip() for m in CITY_STATE.finditer(text)]
+    cities = [c for c in cities if c and not re.search(r"\d", c)]
+    return bool(cities) and not any(c.lower() in towns for c in cities)
+
+
 def town_from(text: str, ctx: dict) -> str:
     """Find a nearby town's name inside an address."""
     low = f" {text.lower()} "
@@ -229,13 +248,15 @@ def read_ical(text: str, source: dict, ctx: dict) -> list[dict]:
         description = get(raw, "DESCRIPTION")
         location = get(raw, "LOCATION")
         town = town_from(location, ctx)
+        if looks_far(location, ctx):
+            continue  # e.g. an away game in another city
         place_parts = []
         for part in (p.strip() for p in location.split(",")):
             if not part or (town and part.lower() == town.lower()):
                 break
             place_parts.append(part)
         place = ", ".join(place_parts[:2])
-        common_args = dict(place=place, area=town or ctx["area"], note=description, link=get(raw, "URL"),
+        common_args = dict(place=place, area=town or source.get("area") or ctx["area"], note=description, link=get(raw, "URL"),
                            extra_text=get(raw, "CATEGORIES"))
 
         if "RRULE" in raw and "RECURRENCE-ID" not in raw:
@@ -308,6 +329,8 @@ def _ld_location(loc, ctx):
     """-> (place name, town, lat, lon, online_only)"""
     loc = _first(loc)
     if isinstance(loc, str):
+        if looks_far(loc, ctx):
+            return loc, loc.split(",")[0], None, None, False  # a town that isn't nearby: filtered out later
         return loc, town_from(loc, ctx), None, None, False
     if not isinstance(loc, dict):
         return "", "", None, None, False
@@ -375,7 +398,7 @@ def read_jsonld(page_html: str, page_url: str, source: dict, ctx: dict) -> list[
         uid = short_id(link, o.get("startDate"), title)
         events.append(make_event(
             source["key"], uid, title, start_dt, all_day, end_dt, place=place,
-            area=town if town else ctx["area"], note=o.get("description", ""), link=link,
+            area=town or source.get("area") or ctx["area"], note=o.get("description", ""), link=link,
             cost=_ld_cost(o.get("offers"), o.get("isAccessibleForFree")),
             tag=find_tag(title, "", ",".join(_types(o)))))
     return events
@@ -390,7 +413,8 @@ def read_tribe(source: dict, ctx: dict) -> list[dict]:
     first, last = window(ctx)
     events, page, pages = [], 1, 1
     while page <= min(pages, 12):
-        url = f"{source['url'].rstrip('/')}/wp-json/tribe/events/v1/events?start_date={first}&end_date={last} 23:59:59&per_page=50&page={page}"
+        url = f"{source['url'].rstrip('/')}/wp-json/tribe/events/v1/events?" + urllib.parse.urlencode(
+            {"start_date": str(first), "end_date": f"{last} 23:59:59", "per_page": 50, "page": page})
         try:
             data = fetch_json(url)
         except FetchError as err:
@@ -415,7 +439,7 @@ def read_tribe(source: dict, ctx: dict) -> list[dict]:
             events.append(make_event(
                 source["key"], str(e.get("id") or short_id(e.get("url"), e.get("start_date"))), title,
                 start[0], all_day, end[0] if end else None, place=clean_text(venue.get("venue", "")),
-                area=town or ctx["area"], note=e.get("description", ""), link=e.get("url", ""),
+                area=town or source.get("area") or ctx["area"], note=e.get("description", ""), link=e.get("url", ""),
                 cost=clean_text(e.get("cost", "")) or "", extra_text=cats))
         page += 1
     return events
@@ -456,7 +480,7 @@ def read_localist(source: dict, ctx: dict) -> list[dict]:
                 events.append(make_event(
                     source["key"], f"{e.get('id')}-{start[0]:%Y%m%d%H%M}", title, start[0], all_day,
                     end[0] if end else None, place=e.get("location_name") or e.get("address") or "",
-                    area=town or ctx["area"], note=e.get("description_text", ""),
+                    area=town or source.get("area") or ctx["area"], note=e.get("description_text", ""),
                     link=e.get("localist_url") or e.get("url") or "", cost=cost or "", extra_text=types))
         page += 1
     return events
@@ -486,7 +510,7 @@ def read_squarespace(source: dict, ctx: dict) -> list[dict]:
         events.append(make_event(
             source["key"], str(e.get("id") or short_id(title, e.get("startDate"))), title, start[0], False,
             end[0] if end else None, place=loc.get("addressTitle") or loc.get("addressLine1") or "",
-            area=town or ctx["area"], note=e.get("excerpt") or e.get("body") or "",
+            area=town or source.get("area") or ctx["area"], note=e.get("excerpt") or e.get("body") or "",
             link=urllib.parse.urljoin(page_url, e.get("fullUrl") or "")))
     return events
 
@@ -537,7 +561,7 @@ def read_ticketmaster(source: dict, ctx: dict) -> list[dict]:
                 cost = f"${lo:g}" if lo == hi else f"${lo:g}-${hi:g}"
             events.append(make_event(
                 source["key"], e.get("id", short_id(e.get("url"))), e.get("name", ""), start[0], start[1],
-                place=venue.get("name", ""), area=town or ctx["area"], note=e.get("info") or e.get("pleaseNote") or "",
+                place=venue.get("name", ""), area=town or source.get("area") or ctx["area"], note=e.get("info") or e.get("pleaseNote") or "",
                 link=e.get("url", ""), cost=cost, extra_text=cls))
         if page + 1 >= int((data.get("page") or {}).get("totalPages") or 1):
             break
@@ -601,7 +625,7 @@ def read_source(source: dict, ctx: dict) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 HREF_RE = re.compile(r"<a\b[^>]*?href=[\"']([^\"'#][^\"']*)[\"'][^>]*>(.*?)</a>", re.S | re.I)
-ICAL_HREF = re.compile(r"(\.ics(\?|$)|^webcal:|[?&](ical|ics)=1|/ical/?(\?|$)|outlook-ical|ical\.php|format=ical|/feed/ical|\.ical(\?|$))", re.I)
+ICAL_HREF = re.compile(r"(\.ics(\?|$)|^webcal:|[?&](ical|ics)=1|/ical/?(\?|$)|outlook-ical|ical\.php|format=ical|/feed/ical|\.ical(\?|$)|ical_subscribe|icalendar\.aspx|/ics/|mec-ical-feed|ics_feed)", re.I)
 EVENT_WORDS = re.compile(r"\b(events?|calendar|shows?|concerts?|what'?s[ -]?on|happenings|schedule|line-?up|upcoming|gigs|performances|programs|activities|live[ -]music|tickets)\b", re.I)
 SKIP_LINK = re.compile(r"\.(jpg|jpeg|png|gif|pdf|zip|mp3|mp4|docx?)(\?|$)|^(mailto|tel|javascript):", re.I)
 # Ticket sites whose venue pages carry hidden event tags.
@@ -653,6 +677,21 @@ def detect(page_url: str, page_html: str) -> tuple[list[dict], list[str]]:
         cands.append({"type": "jsonld", "url": page_url})
     if "tribe-events" in low or "the-events-calendar" in low:
         cands.append({"type": "tribe", "url": origin})
+    if "tribe-events" in low or "the-events-calendar" in low:
+        cands.append({"type": "ical", "url": origin + "/?post_type=tribe_events&ical=1&eventDisplay=list"})
+    if "sidearm" in low:  # college athletics sites
+        cands.append({"type": "ical", "url": origin + "/calendar.ashx/calendar.ics"})
+    if "modern-events-calendar" in low or "mec-events" in low:
+        cands.append({"type": "ical", "url": origin + "/?mec-ical-feed=1"})
+    if "/plugins/events-manager/" in low:
+        cands.append({"type": "ical", "url": origin + "/events.ics"})
+    if "ai1ec" in low:
+        cands.append({"type": "ical", "url": origin + "/?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events"})
+    for name in re.findall(r"data-tockify-calendar=[\"']([\w-]+)", page_html):
+        cands.append({"type": "ical", "url": f"https://tockify.com/api/feeds/ics/{name}"})
+    if "trumba" in low:
+        for name in re.findall(r"webName\s*:\s*[\"']([\w.-]+)[\"']", page_html):
+            cands.append({"type": "ical", "url": f"https://www.trumba.com/calendars/{name}.ics"})
     if "localist" in low and ("/api/2/" in low or "localist.com" in low or "localist-widget" in low):
         cands.append({"type": "localist", "url": origin})
     if "squarespace" in low and ("eventlist" in low or "sqs-events" in low):

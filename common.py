@@ -371,5 +371,6 @@ def city_context(city: dict, place: dict) -> dict:
         "lon": place["lon"],
         "radiusKm": float(city.get("radiusKm", 40)),
         "towns": place.get("towns", []),
+        "townPoints": place.get("townPoints", []),
         "area": place.get("town") or city["name"].split(",")[0],
     }
