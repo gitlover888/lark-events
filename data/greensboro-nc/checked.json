@@ -2,1301 +2,4063 @@
  "acespeedway.net": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: robots.txt asks bots not to read this page"
+  "note": "homepage: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "913whiskeybar.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "africanamericanatelier.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "amitybar.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "205collaborative.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "artshopnc.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "bar-s-ranch.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "amctheatres.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "barndinner.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: robots.txt asks bots not to read this page"
+  "note": "homepage: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "bensboyzfood.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "alamancelibraries.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "bitterssocial.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "alamancecc.edu": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "bluebourbonjacks.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [Errno -2] Name or service not known>"
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
  },
  "bonniestavern.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'bonniestavern.com'. (_ssl.c:1081)>"
+  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'bonniestavern.com'. (_ssl.c:1081)>",
+  "v": 2
  },
  "bennett.edu": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: tribe: events feed: HTTP 404; ical: not a calendar file",
+  "v": 2
  },
  "bryanpark.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "blandwood.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "breakoutgames.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "burmil.guilfordparks.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+  "note": "homepage: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
+  "v": 2
  },
  "1075kzl.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "artmongerz.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "calibers.net": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "amf.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "cable8.net": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "belovedcommunitycenter.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: not a calendar file; squarespace: not JSON",
+  "v": 2
  },
  "chophouze.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "centercitypark.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "celebrationstation.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "chuckecheese.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "bourbonbowl.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "circaloft.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "cityofgraham.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "burlingtonnc.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "c644c4a4d7fd.godaddysites.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "churchillscigarlounge.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "craftcitysipin.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "carolinatheatre.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "divebarnc.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "doggosparkandpub.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "dictatorrecordsshop.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "createme336.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "ctgso.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: not a calendar file",
+  "v": 2
  },
  "elmandbain.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "etcgso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "firehousetaproom.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "clubhousegso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "faintinggoatspirits.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "foundryartstudios.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "forsyth.cc": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "friendlyacres.info": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "elon.edu": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "no event listings found"
+  "found": 3,
+  "note": "",
+  "v": 2
  },
  "cozybrewcafe.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "gamingundergroundllc.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: robots.txt asks bots not to read this page"
+  "note": "homepage: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "flatirongso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "friendlypark.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "gatecitybilliards.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "furniturelibrary.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "goosesbnb.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "garagetaverngso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensboro-music.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greenhillnc.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "failed: ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "greensboro-nc.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "emeraldpointe.com": {
   "at": "2026-12-20",
-  "found": 60,
-  "note": ""
+  "found": 61,
+  "note": "",
+  "v": 2
  },
  "greensboro.grasshoppers.milb.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [Errno -2] Name or service not known>"
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
  },
  "grahamcinema.net": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "chsnc.org": {
   "at": "2026-12-20",
-  "found": 32,
-  "note": ""
+  "found": 33,
+  "note": "",
+  "v": 2
  },
  "greensboro.edu": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "no event listings found"
+  "found": 200,
+  "note": "",
+  "v": 2
  },
  "greensborobeautiful.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "greensborodowntownparks.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensboro.chemistrynightclub.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "artalliancegso.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "failed: ical: not a calendar file",
+  "v": 2
  },
  "greensborocc.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensboroelks602.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "goofyfoottaproom.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: not a calendar file",
+  "v": 2
  },
  "allianceconventioncenter.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 503"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensboroprojectspace.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensboroscience.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensboroshrineclub.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensborotaproom.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "amadaseniorcare.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: The read operation timed out"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensborotennis.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensboroice.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "gsopinball.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensborofencers.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "elonphoenix.com": {
   "at": "2026-12-20",
-  "found": 15,
-  "note": ""
+  "found": 45,
+  "note": "",
+  "v": 2
  },
  "guilfordnative.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "gtcinemas.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "guilfordcountync.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "hendrxxbleu.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "heritagehillbanquets.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "highpointarts.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "highpointnc.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "hangar1819.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "gsocomplex.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "gtcc.edu": {
   "at": "2026-12-20",
   "found": 10,
-  "note": ""
+  "note": "",
+  "v": 2
  },
  "hole19craftkitchensportsbar.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "hpbowl.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file",
+  "v": 2
  },
  "hamiltonlakes.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "idiotboxers.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "honeydewfilms.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "incendiarybrewing.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "interactiveresourcecenter.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "greensboroaquaticcenter.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "jamestownpubliclibrary.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "jerrysretailstores.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: robots.txt asks bots not to read this page"
+  "note": "homepage: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "kerseyvalley.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "khalifeventcenter.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "hiddengatebrewing.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "failed: ical: not a calendar file",
+  "v": 2
  },
  "joymongers.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "jamestown-nc.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "kravekava.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "leesbrasstaps.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "letsgameon.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "library.greensboro-nc.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "library.uncg.edu": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "no upcoming events found"
+  "found": 13,
+  "note": "",
+  "v": 2
  },
  "greensborocollegesports.com": {
   "at": "2026-12-20",
-  "found": 13,
-  "note": ""
+  "found": 48,
+  "note": "",
+  "v": 2
  },
  "kornersfolly.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "gvpgators.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "loadedgrape.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "locations.michaels.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "lockwoodtaverngso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "indigo-art-studio.com": {
   "at": "2026-12-20",
   "found": 2,
-  "note": ""
+  "note": "",
+  "v": 2
  },
  "mainevent.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "masonictemplegso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "littlebrotherbrew.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "littlepolisplay.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "meridianconvention.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "mclaurinfarms.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "mendenhallhomeplace.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "muddlecocktails.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "lostarkvideogames.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: not a calendar file",
+  "v": 2
  },
  "mbcmuseum.com": {
   "at": "2026-12-20",
-  "found": 16,
-  "note": ""
+  "found": 8,
+  "note": "",
+  "v": 2
  },
  "myguilford.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "greensborohistory.org": {
   "at": "2026-12-20",
-  "found": 8,
-  "note": ""
+  "found": 7,
+  "note": "",
+  "v": 2
  },
  "mylegion.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "moltenmakerspace.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "mycvagreensboro.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "nansdance.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "ncat.edu": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "alamance-nc.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: The read operation timed out"
+  "note": "homepage: The read operation timed out",
+  "v": 2
  },
  "musicarts.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "nattygreenes.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "nhfarmgso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [Errno -2] Name or service not known>"
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
  },
  "newarrivalsinstitute.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "obriengallery.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "neighborsgso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "nomadwineworks.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "ncparks.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: localist: events feed: HTTP 404",
+  "v": 2
  },
  "ondecktcg.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "onlyjustbe.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "onestepfurther.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "onsc.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "failed: ical: not a calendar file",
+  "v": 2
  },
  "outoftheboxgaming.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: robots.txt asks bots not to read this page"
+  "note": "homepage: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "kvparks.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file",
+  "v": 2
  },
  "pagespast.bizhosting.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "odenbrewing.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "peabodypark.uncg.edu": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "no upcoming events found"
+  "found": 12,
+  "note": "",
+  "v": 2
  },
  "physics.uncg.edu": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "no upcoming events found"
+  "found": 11,
+  "note": "",
+  "v": 2
  },
  "piedmontdragway.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "mooseintl.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: not a calendar file",
+  "v": 2
  },
  "pigpounder.com": {
   "at": "2026-12-20",
   "found": 1,
-  "note": ""
+  "note": "",
+  "v": 2
  },
  "piedmontwinterfest.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "pilgrimpro.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "preservationgreensboro.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "proehlificpark.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "historicsites.nc.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: localist: events feed: HTTP 404",
+  "v": 2
  },
  "parteeshack.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "proxy-gallery.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "ncataggies.com": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "no upcoming events found"
+  "found": 17,
+  "note": "",
+  "v": 2
  },
  "randolphlibrary.libguides.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "rainbowmagicalpacafarm.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "randysgolfcenterandrange.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [Errno -2] Name or service not known>"
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
  },
  "randolphlibrary.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "qubeinchildrensmuseum.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "picantetcg.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: not a calendar file; ical: not a calendar file",
+  "v": 2
  },
  "redoakbrewery.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "regmovies.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "revolutionmillgreensboro.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "failed: ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "pinetopneighborhoodresort.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "riojawinebar.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "recwell.uncg.edu": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "no upcoming events found"
+  "found": 11,
+  "note": "",
+  "v": 2
  },
  "lewisandelm.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "proskillsbasketball.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "randolph.edu": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "santikos.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "rockinghamcountync.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "shophipporecords.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [Errno -5] No address associated with hostname>"
+  "note": "homepage: <urlopen error [Errno -5] No address associated with hostname>",
+  "v": 2
  },
  "scuppernongbooks.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "skatelandusa.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "reservingroyalty.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "round1usa.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "smithhollowfarm.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "rock92.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "skyzone.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "southeastswimclub.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "southeastcinemas.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "oldeforest.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file",
+  "v": 2
  },
  "statestreetwinecompany.godaddysites.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "sportscenterathleticclub.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "stcbiblecollege.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: robots.txt asks bots not to read this page"
+  "note": "homepage: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "stitchpointonfriendly.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "sitinmovement.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "stumblestilskinsgso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 403"
+  "note": "homepage: HTTP 403",
+  "v": 2
  },
  "stores.barnesandnoble.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "stagelightstheater.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "summerfieldnc.gov": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "summerfieldfarms.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "terminaltap.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "sparetimeentertainment.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "tangercenter.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "tgpearsonaudubon.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "theabbeytaphouse.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "tastingroomgso.com": {
   "at": "2026-12-20",
   "found": 2,
-  "note": ""
+  "note": "",
+  "v": 2
  },
  "thebrewerskettle.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "southendbrewing.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "studio503gso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "failed: ical: not a calendar file",
+  "v": 2
  },
  "the-finch-house.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "theboxcarbar.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "themovegso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "themarconline.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "theogreensboro.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "thepyrle.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "thepicklr.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "thequartergso.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "gibsonvillelibrary.org": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "no event listings found"
+  "found": 39,
+  "note": "",
+  "v": 2
  },
  "therhinogreensboro.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "tinyhousesgreensboro.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [Errno -2] Name or service not known>"
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
  },
  "thespeakeasytaverngreensboro.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "trexcinema4.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "thecomedyzone.com": {
   "at": "2026-12-20",
   "found": 6,
-  "note": ""
+  "note": "",
+  "v": 2
  },
  "thelawndaleclub.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file",
+  "v": 2
  },
  "thesocialongarden.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "uncg.edu": {
   "at": "2026-12-20",
-  "found": 0,
-  "note": "homepage: HTTP 403"
+  "found": 15,
+  "note": "",
+  "v": 2
  },
  "themarshallmusegallery.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "sherwoodswimandracquet.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: not a calendar file; ical: not a calendar file; ical: not a calendar file",
+  "v": 2
  },
  "ultimate-kids.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: robots.txt asks bots not to read this page",
+  "v": 2
  },
  "truistpoint.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "urbanair.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "triadlanes.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "weatherspoonart.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: tribe: events feed: HTTP 404; ical: not a calendar file; ical: not a calendar file",
+  "v": 2
  },
  "westerwoodtavern.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "rockinghamcc.edu": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: HTTP 404; ical: not a calendar file",
+  "v": 2
  },
  "whatsupgenius.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "unfetteredbooks.com": {
   "at": "2026-12-20",
   "found": 2,
-  "note": ""
+  "note": "",
+  "v": 2
  },
  "visitalamance.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "woodsidefarm-nc.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "thecastlepresents.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "failed: ical: not a calendar file; ical: not a calendar file",
+  "v": 2
  },
  "your-song-sound-exchange.myshopify.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 404"
+  "note": "homepage: HTTP 404",
+  "v": 2
  },
  "wssu.edu": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "failed: ical: HTTP 410; ical: HTTP 410; ical: HTTP 410; ical: HTTP 410",
+  "v": 2
  },
  "wineanddesign.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "womenoftheshoahjp.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no upcoming events found"
+  "note": "no upcoming events found",
+  "v": 2
  },
  "ymcagreensboro.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "wesed.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+  "v": 2
  },
  "wqfs.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: HTTP 429"
+  "note": "no event listings found",
+  "v": 2
  },
  "nchistoricsites.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error timed out>"
+  "note": "homepage: <urlopen error timed out>",
+  "v": 2
  },
  "victoryjunction.org": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "no event listings found"
+  "note": "no event listings found",
+  "v": 2
  },
  "vpa.uncg.edu": {
   "at": "2026-12-20",
-  "found": 30,
-  "note": ""
+  "found": 26,
+  "note": "",
+  "v": 2
  },
  "redcinemas.com": {
   "at": "2026-12-20",
   "found": 0,
-  "note": "homepage: <urlopen error timed out>"
+  "note": "homepage: <urlopen error timed out>",
+  "v": 2
  },
  "hirschwellnessnetwork.org": {
   "at": "2026-12-20",
-  "found": 6,
-  "note": ""
+  "found": 61,
+  "note": "",
+  "v": 2
+ },
+ "1618west.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "1618midtown.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "1808craftvine.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "68indianbistro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "33andelmcoffeehouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "acropolisrestaurantgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "98asianbistro.net": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "adamsfarm.bluerockpizzatap.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "42-fry.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "ajifusion.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "agnikitchenandbar.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "achillesgrillgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "aladdinsshawarmashack.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "amigosrestaurantcantinagreensboro.toast.site": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "arigatos.net": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.arigatos.net'. (_ssl.c:1081)>",
+  "v": 2
+ },
+ "asahigreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "auntessoutherncuisine.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "akokocafe.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "awoocoffee.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "aspecialblend.org": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "baddaddysburgerbar.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "baobaokitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "banditobodega.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "bangkokcafegso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "basilleafthai.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "bellemeadebistro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "aymimadregrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bchristophers.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bejtaspizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "backtablegso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: HTTP 404; ical: not a calendar file",
+  "v": 2
+ },
+ "billspizzaonline.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bestdinernc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "bigburgerspot.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bistro150.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "biscuitville.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bellaciao-gso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "blackpowdersmokehouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "bluedenimgso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bonbonwings.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bitesandpintsgastropub.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bouldershp.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bobabeenc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "breakfastbrunchgso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bobopoke.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bravoitalian.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "boroughcoffeegso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "butcherbarnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cabogrillmexicanrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "browngardiner.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cafepasta.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cagneyskitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "brewed-bottled.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "caprispizza.weebly.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "casadesotoshp.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "caminoexpress01.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "captainscatchnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cava.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "casa-vallarta-mexican-and-seafood-grill.menu-world.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cedarsrestaurantpizzeria.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "bubblebearnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "carolinasdiner.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "chezgenese.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "chinacafegreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 429",
+  "v": 2
+ },
+ "chilis.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "chinacapitalrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 429",
+  "v": 2
+ },
+ "charbar7.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cheesecakesbyalex.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "chinawokgreensboronc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "chinagardenjamestown.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "chickenbee.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "chirhocoffee.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "cicis.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "chinagardengreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "chinaonenc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cincysnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "chwinery.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "citybbq.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "coffeecameras.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "commongroundsgso.square.site": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "crackerbarrel.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 429",
+  "v": 2
+ },
+ "crazymexicotate.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cornerslice.net": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "coffeeologygso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>",
+  "v": 2
+ },
+ "creekstonebarandgrille.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "crewcoffeegso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "dajerkmachine.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno 104] Connection reset by peer>",
+  "v": 2
+ },
+ "crosstiesrestaurantandcatering.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "crookedtailcatcafe.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "darryls.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "crustncraft.toast.site": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "danji-nc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "cuginoforno.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "deardadsrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "dareggaecafe.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "dineoncampus.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "debeenespresso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "drinkeatlisten.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "dutchbros.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "eastcoastwings.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "easylikesundaygreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "demeter-wine.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "elcaminoreal01.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "eatatcrafted.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "earlslanding.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "dugoutmenu.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "elizabethpizzabattleground.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "elizabethpizzawfriendly.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "elizabethpizzalawndale.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "emburfirefusion.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "empanadagrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno 111] Connection refused>",
+  "v": 2
+ },
+ "emmakeys.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "eatchinabuffet.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "fireandsticks.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "eatrenospizzas.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "fishbonesonline.net": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "delicious-cakes.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "firstwatch.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "epicchophouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "flemingssteakhouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "fatdogsgrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "friendlycenter.orderpoblanos.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "fujiasianfoodexpressnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "flamebroilerusa.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "elranchotacos.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "funderburkssoulfood.biz": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "fujisushi.uorder.io": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "fishersgrille.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "ghassans.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "fullmoonoysterbar.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "foodeist.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "glondashomestyle.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "getbanhmi.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "goldencorral.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "charliemike.org": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "gong-cha.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "giannoshp.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "grazecraze.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "gourmetchinagreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "ginzasteakhouse.website": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "greenjoes.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "goldendragongreensboronc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "giovannisnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "greensboromexicanfood.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "grapesandgrainstavern.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file; ical: not a calendar file",
+  "v": 2
+ },
+ "greystavern.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "greenvalleygrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "guisadosgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "gustopizzeriaforno.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "gyu-kaku.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "harboronecatering.godaddysites.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "herbiesdiner.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "gsbo.lacostenitanc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "happybowluncg.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "hibachifusionga.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "hibachicafegso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "harpersrestaurants.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "hibachibubble.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "hnpchinaking.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "hickorytreebbq.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "hilton.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "highpointussushi.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "hobagreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "hokkaidogreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "homeslicepizzaandsubs.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "hopsburgerbar.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "ichisushigreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "huangskitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "hptacoshop.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "imperialkoiasian.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "ihg.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "hooters.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "jakjinbistropho.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
+  "v": 2
+ },
+ "jade-garden-chinese-restaurant.business.site": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "isoisoramen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "jams-deli.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "jbutlers.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "jasonsdeli.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "jessescateringandevents.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "jerusalemarket.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "joeysburgerbar.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "jetspizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "jimnnicks.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "kabutosteakhouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "kapadokiagrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "joybarcoffee.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "kbjacks.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "kimberssteakhouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kimberssteakhouse.com'. (_ssl.c:1081)>",
+  "v": 2
+ },
+ "kinthaizabbrice.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "kobeofjapannc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "kobegrillofgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "kaugreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "kioscomexicangrill.squarespace.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "kimskafe.square.site": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "labambamexicangreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "leblonsteakhouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "kazokuuncg.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "kungfutea.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "lemonindiancuisinenc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "hurseysbarbecue.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "lahaciendanc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "lilscoffeebar.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "lindleyfillingstation.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "littleari.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "littletokyonc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "littlefootmatcha.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.7brew.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.cariboucoffee.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.carrabbas.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.bonefishgrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.blazepizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "locations.bonchon.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.dennys.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.mcalistersdeli.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.outback.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.pizzahut.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.modpizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "locations.wafflehouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "locations.thecheesecakefactory.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "logansroadhouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "longhornsteakhouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "lospatronesnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "locations.pfchangs.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "lubranospizzaitalian.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "luckychenskitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "luxesoulfoodnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "luigistogo.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "inkagrill.pe": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "madgreekgrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "lucky32.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "magnoliabluehighpoint.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.magnoliabluehighpoint.com'. (_ssl.c:1081)>",
+  "v": 2
+ },
+ "madisonriogrande.shoprockinghamcounty.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mamasitalianrestaurantmenu.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "machetegso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "marriott.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "mariosbigpizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mazatlanthomasville.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mamapordiosnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "meltgso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mellowmushroom.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "miambreakfasthouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mikesvegan.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "midoriexpress.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mannysuniversalcafe.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mediterraneopizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 301",
+  "v": 2
+ },
+ "mizumihibachi.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "mjs620.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "monterrey29.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mrtokyojapanese.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mimiscafe.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file; ical: not a calendar file",
+  "v": 2
+ },
+ "mrkirinjapanesekitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 429",
+  "v": 2
+ },
+ "myjakesdiner.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "mipueblomexgrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mysimplythai.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "mythosgrillnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "nagoyajapanrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "myqueenspizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "northitalia.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "nostrapizzagreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "newyorkpizzagreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "oakcrestfamilyrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "nypbattleground.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "norushlifestyle.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "odehsmediterraneankitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "oldtowndraught.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "olivegarden.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "onewokgreensboronc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "order.corelifeeatery.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: robots.txt asks bots not to read this page",
+  "v": 2
+ },
+ "orderamigosgrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "olympicfamilyrestaurant.net": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "osakajamestown.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "orderhenriquezpizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "osteriagso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "pangaeabistro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "parisbanhmigso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "greensborochinasbest.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error timed out>",
+  "v": 2
+ },
+ "parksidepullup.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "pavilionrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "pastabilitiesgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "pantryfriedchicken.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "petrahookahvapeandloungewestmarketstreet.business.site": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "palermopizzagreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "phohienvuong.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "noorgso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "phoenixgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "pioneerfamilyrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "peppermillcafe.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "pitadelite.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "pollopizzapasta.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "pizzavino2.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "porterhouseburgerco.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "popeyes.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "pokebowlnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "pressccc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "pokeonenc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "pleasantneighbors.com": {
+  "at": "2026-12-20",
+  "found": 1,
+  "note": "",
+  "v": 2
+ },
+ "qinjigreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "printworksbistro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "pryme.res-menu.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "redcrabseafood.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "realkitchenmarket.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "redlobster.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "rainbowfamilyrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "redrobin.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "restaurantlogin.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "restaurants.applebees.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "reelseafoodgrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "restaurants.ihop.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "riosummerfield.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "riograndemexicankitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "rixstergrill.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "rodystavern.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "restaurantelafiesta.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "romeitalianpizza.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "romeosveganburgers.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "rosamaescafe.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.rosamaescafe.com'. (_ssl.c:1081)>",
+  "v": 2
+ },
+ "saffronindiancuisine.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "rozaseafood.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "saintlouissaveurs.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "saltnpeppernc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "sakehp.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "salvinorestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "ruthschris.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sanluis2.godaddysites.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sammygtavern.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sanluisrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 409",
+  "v": 2
+ },
+ "sapporofantasy.net": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sarahskabobgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "scrambledgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "shinjukusushi.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "santafemexicanrestaurants.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "shrimplyd.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "shukkranaa.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "singhaiithaibistro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "siplabnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sixtysixgrillandtap.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "sheebarestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "saigoncuisinerestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "southernrootsfoods.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "solotaco.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "springgardenbakery.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "smittysgrille.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "mammamiasitalian.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error timed out>",
+  "v": 2
+ },
+ "stameys.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "starbucks.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sticksandstonesclayoven.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "steakstreet.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "stephaniesnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "macspeedshop.com": {
+  "at": "2026-12-20",
+  "found": 10,
+  "note": "",
+  "v": 2
+ },
+ "stokeridgetavern.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "strawberrybreakfast.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "stockandgrainhp.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "slicesbytony.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sumelarestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "sunrisedinernc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sweetoldbills.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "tacolopeznc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sweetdoughbakeshop.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "tacomamaonline.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "tampoporamenandhibachi.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sushirepublicgso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "taazabistro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "tasteoftroygrille.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "tatestreetcoffee.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: robots.txt asks bots not to read this page",
+  "v": 2
+ },
+ "taqueriaelazteca.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "texasroadhouse.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "thaibangkoknc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "teatimeboba.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 404",
+  "v": 2
+ },
+ "thaisquaregso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "thebistrob.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+  "v": 2
+ },
+ "theblendlocal.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "takaranoodle.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "theblendburlington.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "theboxseatgso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "thaicornerkitchenbattleground.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "thekpot.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "thecountrybarbeque.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "thehillbillyhideaway.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "themarisol.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "theoutwest.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "theonekbbq.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "thepodiumhp.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "thesagemule.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "tipsyztavern.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "thewhiteandwood.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "toastnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "tokyoexpressgreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 429",
+  "v": 2
+ },
+ "thevelvetpour.org": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "trattoriaitalians.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "toshiscafe.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "undercurrentrestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "universitykitchen.net": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "upperdecknc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "titospizzasubs.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "uptowncharlies.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "vesuvios.org": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [Errno -2] Name or service not known>",
+  "v": 2
+ },
+ "unioncoffeecogso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "villagetavern.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "vignettecoffee.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "villaitalian.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "vinospizzeriagreensboro.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "wallburgpizzeria.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "wasabicafe77.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: HTTP 403",
+  "v": 2
+ },
+ "wanderlustboardsnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "vybezkitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "west.mexicorestaurantonline.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "whiskeychasersgso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "vivachicken.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "us-sushi.biz": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "yumisushihp.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "zackshotdogs.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "homepage: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)>",
+  "v": 2
+ },
+ "yamatonc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "failed: ical: not a calendar file",
+  "v": 2
+ },
+ "yokaigso.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no upcoming events found",
+  "v": 2
+ },
+ "zetowines.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "vanloirestaurant.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "zeeyumkitchen.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "zaytoonfoodsgso.square.site": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "sushikingdomnc.com": {
+  "at": "2026-12-20",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
  }
 }

@@ -1,0 +1,6095 @@
+[
+ {
+  "site": "alamancecc.edu",
+  "url": "https://www.alamancecc.edu/",
+  "name": "Alamance Community College",
+  "kind": "amenity=college",
+  "town": "Graham",
+  "lat": 36.0665263,
+  "lon": -79.3575192
+ },
+ {
+  "site": "physics.uncg.edu",
+  "url": "https://physics.uncg.edu/tco/",
+  "name": "Three College Observatory",
+  "kind": "tourism=museum",
+  "town": "Graham",
+  "lat": 35.9449417,
+  "lon": -79.4067764
+ },
+ {
+  "site": "mammamiasitalian.com",
+  "url": "https://mammamiasitalian.com/",
+  "name": "Mamma Mia's Pizzeria",
+  "kind": "amenity=restaurant",
+  "town": "Winston-Salem",
+  "lat": 36.0245954,
+  "lon": -80.1626439
+ },
+ {
+  "site": "starbucks.com",
+  "url": "https://www.starbucks.com/store-locator/store/8152/pisgah-church-rd-n-elm-st-505-pisgah-church-road-greensboro-nc-274552523-us",
+  "name": "Starbucks",
+  "kind": "amenity=cafe",
+  "town": "Greensboro",
+  "lat": 36.1306729,
+  "lon": -79.7990406
+ },
+ {
+  "site": "westerwoodtavern.com",
+  "url": "https://www.westerwoodtavern.com/",
+  "name": "Westerwood Tavern",
+  "kind": "amenity=bar",
+  "town": "Greensboro",
+  "lat": 36.0757028,
+  "lon": -79.8004857
+ },
+ {
+  "site": "coffeeologygso.com",
+  "url": "https://coffeeologygso.com/",
+  "name": "Coffeeology",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0677427,
+  "lon": -79.8053086
+ },
+ {
+  "site": "weatherspoonart.org",
+  "url": "https://weatherspoonart.org/",
+  "name": "Weatherspoon Art Museum",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 36.066151,
+  "lon": -79.8058177
+ },
+ {
+  "site": "pavilionrestaurant.com",
+  "url": "https://www.pavilionrestaurant.com/",
+  "name": "The Pavilion Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0216628,
+  "lon": -79.8408408
+ },
+ {
+  "site": "myjakesdiner.com",
+  "url": "https://myjakesdiner.com/",
+  "name": "Jake's Diner",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0387707,
+  "lon": -79.8500729
+ },
+ {
+  "site": "bchristophers.com",
+  "url": "https://www.bchristophers.com/",
+  "name": "B. Christopher's Steakhouse",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0736313,
+  "lon": -79.7904185
+ },
+ {
+  "site": "cincysnc.com",
+  "url": "https://www.cincysnc.com/",
+  "name": "Cincy's Downtown",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0716155,
+  "lon": -79.7900093
+ },
+ {
+  "site": "churchillscigarlounge.com",
+  "url": "https://www.churchillscigarlounge.com/",
+  "name": "Churchill's On Elm",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.071213,
+  "lon": -79.7901917
+ },
+ {
+  "site": "greystavern.com",
+  "url": "https://www.greystavern.com",
+  "name": "Grey's Tavern",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0687224,
+  "lon": -79.7903896
+ },
+ {
+  "site": "nattygreenes.com",
+  "url": "https://www.nattygreenes.com/",
+  "name": "Natty Greene's Downtown",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 36.0686458,
+  "lon": -79.7903852
+ },
+ {
+  "site": "stumblestilskinsgso.com",
+  "url": "https://stumblestilskinsgso.com/",
+  "name": "Stumble Stilskins",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 36.0726923,
+  "lon": -79.7917369
+ },
+ {
+  "site": "lucky32.com",
+  "url": "https://www.lucky32.com/",
+  "name": "Lucky 32 Southern Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0907547,
+  "lon": -79.8147441
+ },
+ {
+  "site": "sportscenterathleticclub.com",
+  "url": "https://www.sportscenterathleticclub.com/",
+  "name": "Sportscenter Athletic Club",
+  "kind": "leisure=sports_centre",
+  "town": "High Point",
+  "lat": 36.0273638,
+  "lon": -79.9677808
+ },
+ {
+  "site": "logansroadhouse.com",
+  "url": "https://logansroadhouse.com/locations/us/nc/greensboro/1300-bridford-parkway/",
+  "name": "Logan's Roadhouse",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0546202,
+  "lon": -79.903186
+ },
+ {
+  "site": "shinjukusushi.com",
+  "url": "https://shinjukusushi.com/nc-highpoint",
+  "name": "Shinjuku Station Revolving Sushi Bar",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0341786,
+  "lon": -79.9618713
+ },
+ {
+  "site": "darryls.com",
+  "url": "https://www.darryls.com",
+  "name": "Darryl's Wood Fired Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0414608,
+  "lon": -79.8455259
+ },
+ {
+  "site": "osakajamestown.com",
+  "url": "https://osakajamestown.com/",
+  "name": "Osaka Japanese Express",
+  "kind": "amenity=restaurant",
+  "town": "Jamestown",
+  "lat": 36.0441707,
+  "lon": -79.9250446
+ },
+ {
+  "site": "madgreekgrill.com",
+  "url": "https://www.madgreekgrill.com/",
+  "name": "Mad Greek Grill",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0344087,
+  "lon": -79.9589606
+ },
+ {
+  "site": "tatestreetcoffee.com",
+  "url": "https://tatestreetcoffee.com/",
+  "name": "Tate Street Coffee",
+  "kind": "amenity=cafe",
+  "town": "Greensboro",
+  "lat": 36.0684222,
+  "lon": -79.8058356
+ },
+ {
+  "site": "foodeist.com",
+  "url": "https://foodeist.com/place/kihaofjapan",
+  "name": "Kiha of Japan",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1280954,
+  "lon": -79.9330239
+ },
+ {
+  "site": "agnikitchenandbar.com",
+  "url": "https://agnikitchenandbar.com/",
+  "name": "Agni Indian Kitchen & Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0739826,
+  "lon": -79.957458
+ },
+ {
+  "site": "pollopizzapasta.com",
+  "url": "http://www.pollopizzapasta.com/",
+  "name": "Pollo Pizza Pasta",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0724605,
+  "lon": -79.9573797
+ },
+ {
+  "site": "steakstreet.com",
+  "url": "https://www.steakstreet.com/",
+  "name": "Steak Street",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0612803,
+  "lon": -79.9631775
+ },
+ {
+  "site": "fireandsticks.com",
+  "url": "https://www.fireandsticks.com/",
+  "name": "Fire and Sticks",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0619432,
+  "lon": -79.9631824
+ },
+ {
+  "site": "artmongerz.com",
+  "url": "https://artmongerz.com/",
+  "name": "Artmongerz Gallery",
+  "kind": "shop=art",
+  "town": "Greensboro",
+  "lat": 36.0656327,
+  "lon": -79.7909603
+ },
+ {
+  "site": "hibachicafegso.com",
+  "url": "http://hibachicafegso.com/",
+  "name": "Hibachi Cafe",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0680928,
+  "lon": -79.7907705
+ },
+ {
+  "site": "c644c4a4d7fd.godaddysites.com",
+  "url": "https://c644c4a4d7fd.godaddysites.com/",
+  "name": "One Thirteen Brewhouse and Bar",
+  "kind": "amenity=pub",
+  "town": "Greensboro",
+  "lat": 36.0730793,
+  "lon": -79.7916478
+ },
+ {
+  "site": "goldencorral.com",
+  "url": "https://www.goldencorral.com/locations/location-detail/702/golden-corral-landview-drive/",
+  "name": "Golden Corral",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0578542,
+  "lon": -79.8975704
+ },
+ {
+  "site": "kabutosteakhouse.com",
+  "url": "https://www.kabutosteakhouse.com/",
+  "name": "Kabuto Japanese Steakhouse and Sushi Bar",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0548236,
+  "lon": -79.8921492
+ },
+ {
+  "site": "redcrabseafood.com",
+  "url": "https://redcrabseafood.com/locations/greensboro-nc/",
+  "name": "Red Crab",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0467651,
+  "lon": -79.8366662
+ },
+ {
+  "site": "mariosbigpizza.com",
+  "url": "https://mariosbigpizza.com/",
+  "name": "Mario's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0564528,
+  "lon": -79.8869057
+ },
+ {
+  "site": "locations.pizzahut.com",
+  "url": "https://locations.pizzahut.com/nc/thomasville/903-randolph-street",
+  "name": "Pizza Hut",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8699535,
+  "lon": -80.0729559
+ },
+ {
+  "site": "locations.wafflehouse.com",
+  "url": "https://locations.wafflehouse.com/archdale-nc-1119/",
+  "name": "Waffle House",
+  "kind": "amenity=restaurant",
+  "town": "Archdale",
+  "lat": 35.9049621,
+  "lon": -79.9575172
+ },
+ {
+  "site": "carolinasdiner.com",
+  "url": "https://carolinasdiner.com/",
+  "name": "Carolina's Diner",
+  "kind": "amenity=restaurant",
+  "town": "Archdale",
+  "lat": 35.9007859,
+  "lon": -79.9490306
+ },
+ {
+  "site": "eastcoastwings.com",
+  "url": "https://eastcoastwings.com",
+  "name": "East Coast Wings",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9962749,
+  "lon": -80.0322661
+ },
+ {
+  "site": "amctheatres.com",
+  "url": "https://www.amctheatres.com/movie-theatres/greensboro-nc/amc-high-point-8",
+  "name": "AMC",
+  "kind": "amenity=cinema",
+  "town": "High Point",
+  "lat": 35.9932834,
+  "lon": -80.0326591
+ },
+ {
+  "site": "thaibangkoknc.com",
+  "url": "https://thaibangkoknc.com/",
+  "name": "Thai Bangkok",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0332768,
+  "lon": -79.9627064
+ },
+ {
+  "site": "kioscomexicangrill.squarespace.com",
+  "url": "https://kioscomexicangrill.squarespace.com/",
+  "name": "Kiosco Mexican Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.062009,
+  "lon": -79.8427966
+ },
+ {
+  "site": "luckychenskitchen.com",
+  "url": "https://www.luckychenskitchen.com/",
+  "name": "Lucky Chen's Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8571425,
+  "lon": -80.0742813
+ },
+ {
+  "site": "kobeofjapannc.com",
+  "url": "https://www.kobeofjapannc.com/",
+  "name": "Kobe of Japan",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0568549,
+  "lon": -79.904274
+ },
+ {
+  "site": "lahaciendanc.com",
+  "url": "https://www.lahaciendanc.com/",
+  "name": "La Hacienda Mexican Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0564969,
+  "lon": -79.9047462
+ },
+ {
+  "site": "locations.michaels.com",
+  "url": "https://locations.michaels.com/nc/greensboro/3852",
+  "name": "Michaels",
+  "kind": "shop=craft",
+  "town": "Greensboro",
+  "lat": 36.0588002,
+  "lon": -79.9048947
+ },
+ {
+  "site": "fujiasianfoodexpressnc.com",
+  "url": "https://fujiasianfoodexpressnc.com/",
+  "name": "Fuji Asian Food Express",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1133429,
+  "lon": -79.8822291
+ },
+ {
+  "site": "caprispizza.weebly.com",
+  "url": "https://caprispizza.weebly.com/",
+  "name": "Capri's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8640395,
+  "lon": -80.069823
+ },
+ {
+  "site": "rainbowfamilyrestaurant.com",
+  "url": "http://www.rainbowfamilyrestaurant.com/",
+  "name": "Rainbow",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9479471,
+  "lon": -80.0330261
+ },
+ {
+  "site": "toshiscafe.com",
+  "url": "https://www.toshiscafe.com/",
+  "name": "Toshi's Café",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0168397,
+  "lon": -79.898363
+ },
+ {
+  "site": "amf.com",
+  "url": "https://www.amf.com/location/amf-all-star-lanes-nc",
+  "name": "AMF All Star Lanes",
+  "kind": "leisure=bowling_alley",
+  "town": "",
+  "lat": 36.0604655,
+  "lon": -79.8438478
+ },
+ {
+  "site": "cava.com",
+  "url": "https://cava.com/locations/greensboro-nc",
+  "name": "CAVA",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0883814,
+  "lon": -79.8394104
+ },
+ {
+  "site": "locations.cariboucoffee.com",
+  "url": "https://locations.cariboucoffee.com/us/nc/greensboro/3109-northline-avenue",
+  "name": "Caribou Coffee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0874211,
+  "lon": -79.8309739
+ },
+ {
+  "site": "harpersrestaurants.com",
+  "url": "https://www.harpersrestaurants.com/contact-greensboro",
+  "name": "Harper's Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0842614,
+  "lon": -79.8321063
+ },
+ {
+  "site": "us-sushi.biz",
+  "url": "https://us-sushi.biz",
+  "name": "US Sushi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0847569,
+  "lon": -79.831749
+ },
+ {
+  "site": "greenvalleygrill.com",
+  "url": "https://www.greenvalleygrill.com/",
+  "name": "Green Valley Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0866534,
+  "lon": -79.8266177
+ },
+ {
+  "site": "romeitalianpizza.com",
+  "url": "https://www.romeitalianpizza.com",
+  "name": "Rome Pizza",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9831639,
+  "lon": -80.0227326
+ },
+ {
+  "site": "vanloirestaurant.com",
+  "url": "http://vanloirestaurant.com/",
+  "name": "Van Loi II",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0369042,
+  "lon": -79.8574358
+ },
+ {
+  "site": "thaicornerkitchenbattleground.com",
+  "url": "https://www.thaicornerkitchenbattleground.com/",
+  "name": "Thai Corner Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1352746,
+  "lon": -79.8600778
+ },
+ {
+  "site": "stores.barnesandnoble.com",
+  "url": "https://stores.barnesandnoble.com/store/2795",
+  "name": "Barnes & Noble",
+  "kind": "shop=books",
+  "town": "",
+  "lat": 36.088073,
+  "lon": -79.8297204
+ },
+ {
+  "site": "chinagardengreensboro.com",
+  "url": "https://www.chinagardengreensboro.com",
+  "name": "China Garden",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.022096,
+  "lon": -79.8457125
+ },
+ {
+  "site": "sanluisrestaurant.com",
+  "url": "http://www.sanluisrestaurant.com",
+  "name": "San Luis",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0615846,
+  "lon": -79.8163541
+ },
+ {
+  "site": "titospizzasubs.com",
+  "url": "https://www.titospizzasubs.com/",
+  "name": "Tito's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0525628,
+  "lon": -79.8334507
+ },
+ {
+  "site": "jasonsdeli.com",
+  "url": "https://www.jasonsdeli.com/restaurants/greensboro-deli",
+  "name": "Jason's Deli",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0865865,
+  "lon": -79.836819
+ },
+ {
+  "site": "friendlycenter.orderpoblanos.com",
+  "url": "https://friendlycenter.orderpoblanos.com/",
+  "name": "Poblano's Mexican Bar & Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0865495,
+  "lon": -79.8295178
+ },
+ {
+  "site": "jade-garden-chinese-restaurant.business.site",
+  "url": "https://jade-garden-chinese-restaurant.business.site/",
+  "name": "Jade Garden",
+  "kind": "amenity=restaurant",
+  "town": "Winston-Salem",
+  "lat": 36.0692578,
+  "lon": -80.2266757
+ },
+ {
+  "site": "west.mexicorestaurantonline.com",
+  "url": "https://west.mexicorestaurantonline.com",
+  "name": "Mexico Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0697464,
+  "lon": -79.8702911
+ },
+ {
+  "site": "captainscatchnc.com",
+  "url": "https://www.captainscatchnc.com/",
+  "name": "The Captain's Catch",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0695452,
+  "lon": -79.866569
+ },
+ {
+  "site": "locations.dennys.com",
+  "url": "https://locations.dennys.com/NC/HAW-RIVER/248642",
+  "name": "Denny's",
+  "kind": "amenity=restaurant",
+  "town": "Haw River",
+  "lat": 36.0714017,
+  "lon": -79.3528473
+ },
+ {
+  "site": "arigatos.net",
+  "url": "https://www.arigatos.net/",
+  "name": "Arigato",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0565682,
+  "lon": -79.8427156
+ },
+ {
+  "site": "theblendlocal.com",
+  "url": "https://www.theblendlocal.com",
+  "name": "The Blend",
+  "kind": "amenity=cafe",
+  "town": "Thomasville",
+  "lat": 35.8569915,
+  "lon": -80.0739699
+ },
+ {
+  "site": "thebistrob.com",
+  "url": "https://www.thebistrob.com",
+  "name": "Bistro B",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1195934,
+  "lon": -80.0741051
+ },
+ {
+  "site": "stcbiblecollege.com",
+  "url": "https://www.stcbiblecollege.com",
+  "name": "STC Bible College",
+  "kind": "amenity=college",
+  "town": "Thomasville",
+  "lat": 35.8794038,
+  "lon": -80.0843491
+ },
+ {
+  "site": "sakehp.com",
+  "url": "https://www.sakehp.com/",
+  "name": "Sake",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9914766,
+  "lon": -80.0005526
+ },
+ {
+  "site": "tipsyztavern.com",
+  "url": "https://tipsyztavern.com/",
+  "name": "Tipsy'z Tavern",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9740129,
+  "lon": -80.0335153
+ },
+ {
+  "site": "debeenespresso.com",
+  "url": "https://debeenespresso.com/",
+  "name": "DeBeen Espresso",
+  "kind": "amenity=cafe",
+  "town": "High Point",
+  "lat": 35.9744505,
+  "lon": -80.0332174
+ },
+ {
+  "site": "hooters.com",
+  "url": "https://www.hooters.com/locations/1136-burlington-nc",
+  "name": "Hooters",
+  "kind": "amenity=restaurant",
+  "town": "Burlington",
+  "lat": 36.0683409,
+  "lon": -79.5000581
+ },
+ {
+  "site": "bonbonwings.com",
+  "url": "https://bonbonwings.com/",
+  "name": "Bon-Bon Wings & Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0161989,
+  "lon": -79.86358
+ },
+ {
+  "site": "chinawokgreensboronc.com",
+  "url": "https://www.chinawokgreensboronc.com/",
+  "name": "China Wok",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0170979,
+  "lon": -79.8636057
+ },
+ {
+  "site": "ichisushigreensboro.com",
+  "url": "https://www.ichisushigreensboro.com/",
+  "name": "Ichi Sushi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1119119,
+  "lon": -79.8784115
+ },
+ {
+  "site": "sapporofantasy.net",
+  "url": "http://www.sapporofantasy.net/",
+  "name": "Sapporo Fantasy Japanese Steak",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1141401,
+  "lon": -79.8348032
+ },
+ {
+  "site": "goldendragongreensboronc.com",
+  "url": "https://www.goldendragongreensboronc.com/",
+  "name": "Golden Dragon",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1123933,
+  "lon": -79.8342462
+ },
+ {
+  "site": "elizabethpizzawfriendly.com",
+  "url": "https://www.elizabethpizzawfriendly.com/",
+  "name": "Elizabeth's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0888026,
+  "lon": -79.8855492
+ },
+ {
+  "site": "homeslicepizzaandsubs.com",
+  "url": "https://homeslicepizzaandsubs.com/",
+  "name": "HomeSlice Pizza & Subs",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0875317,
+  "lon": -79.8896367
+ },
+ {
+  "site": "hnpchinaking.com",
+  "url": "https://hnpchinaking.com",
+  "name": "China King Super Buffet",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9916018,
+  "lon": -79.9988408
+ },
+ {
+  "site": "thespeakeasytaverngreensboro.com",
+  "url": "https://thespeakeasytaverngreensboro.com/",
+  "name": "The Speakeasy Tavern",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0917753,
+  "lon": -79.8127576
+ },
+ {
+  "site": "pastabilitiesgreensboro.com",
+  "url": "https://pastabilitiesgreensboro.com/",
+  "name": "Pastabilities",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0922439,
+  "lon": -79.813451
+ },
+ {
+  "site": "greensborotaproom.com",
+  "url": "https://www.greensborotaproom.com/",
+  "name": "Tap Room",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0925775,
+  "lon": -79.8137514
+ },
+ {
+  "site": "elizabethpizzalawndale.com",
+  "url": "https://www.elizabethpizzalawndale.com/",
+  "name": "Elizabeth's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0952276,
+  "lon": -79.815617
+ },
+ {
+  "site": "hopsburgerbar.com",
+  "url": "http://hopsburgerbar.com/",
+  "name": "Hops Burger Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0957015,
+  "lon": -79.8159189
+ },
+ {
+  "site": "greensborochinasbest.com",
+  "url": "http://greensborochinasbest.com/",
+  "name": "China's Best",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0959127,
+  "lon": -79.8160998
+ },
+ {
+  "site": "locations.outback.com",
+  "url": "https://locations.outback.com/north-carolina/greensboro/1611-westover-terrace",
+  "name": "Outback Steakhouse",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.096057,
+  "lon": -79.8180901
+ },
+ {
+  "site": "restaurants.ihop.com",
+  "url": "https://restaurants.ihop.com/en-us/nc/greensboro/breakfast-1609-westover-terrace-3512",
+  "name": "IHOP",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0958935,
+  "lon": -79.8180171
+ },
+ {
+  "site": "madisonriogrande.shoprockinghamcounty.com",
+  "url": "http://madisonriogrande.shoprockinghamcounty.com",
+  "name": "Rio Grande",
+  "kind": "amenity=restaurant",
+  "town": "Madison",
+  "lat": 36.3978924,
+  "lon": -79.9701136
+ },
+ {
+  "site": "cedarsrestaurantpizzeria.com",
+  "url": "https://www.cedarsrestaurantpizzeria.com/",
+  "name": "Cedar's Restaurant & Pizzeria",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0764732,
+  "lon": -79.9047284
+ },
+ {
+  "site": "vesuvios.org",
+  "url": "http://vesuvios.org",
+  "name": "Vesuvio's Pizzeria",
+  "kind": "amenity=restaurant",
+  "town": "Burlington",
+  "lat": 36.0801555,
+  "lon": -79.5088169
+ },
+ {
+  "site": "labambamexicangreensboro.com",
+  "url": "https://labambamexicangreensboro.com/",
+  "name": "La Bamba Mexican Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1012075,
+  "lon": -79.7830856
+ },
+ {
+  "site": "elranchotacos.com",
+  "url": "https://www.elranchotacos.com/",
+  "name": "El Rancho Taqueria",
+  "kind": "amenity=restaurant",
+  "town": "Winston-Salem",
+  "lat": 36.0689207,
+  "lon": -80.2264864
+ },
+ {
+  "site": "pioneerfamilyrestaurant.com",
+  "url": "https://www.pioneerfamilyrestaurant.com/",
+  "name": "Pioneer Family Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Archdale",
+  "lat": 35.9112448,
+  "lon": -79.9688541
+ },
+ {
+  "site": "cabogrillmexicanrestaurant.com",
+  "url": "https://cabogrillmexicanrestaurant.com/",
+  "name": "Cabo Grill",
+  "kind": "amenity=restaurant",
+  "town": "Archdale",
+  "lat": 35.9069868,
+  "lon": -79.9594286
+ },
+ {
+  "site": "gatecitybilliards.com",
+  "url": "https://www.gatecitybilliards.com/",
+  "name": "Gate City Billiards Club",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0520982,
+  "lon": -79.8915187
+ },
+ {
+  "site": "vinospizzeriagreensboro.com",
+  "url": "https://vinospizzeriagreensboro.com/",
+  "name": "Vino's Italian Cuisine",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0540044,
+  "lon": -79.8904516
+ },
+ {
+  "site": "vivachicken.com",
+  "url": "https://www.vivachicken.com/location-menu-details/greensboro-nc",
+  "name": "Viva Chicken",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0544957,
+  "lon": -79.9080286
+ },
+ {
+  "site": "baddaddysburgerbar.com",
+  "url": "https://www.baddaddysburgerbar.com/",
+  "name": "Bad Daddy's Burger Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0544988,
+  "lon": -79.9082524
+ },
+ {
+  "site": "giannoshp.com",
+  "url": "https://giannoshp.com",
+  "name": "Gianno's",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9926741,
+  "lon": -79.9977899
+ },
+ {
+  "site": "universitykitchen.net",
+  "url": "https://www.universitykitchen.net/",
+  "name": "University Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9816849,
+  "lon": -80.0217404
+ },
+ {
+  "site": "basilleafthai.com",
+  "url": "https://basilleafthai.com/high-point/",
+  "name": "The Basil Leaf",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0425258,
+  "lon": -79.9616163
+ },
+ {
+  "site": "riograndemexicankitchen.com",
+  "url": "https://www.riograndemexicankitchen.com/",
+  "name": "Rio Grande Mexican Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0823416,
+  "lon": -79.9299412
+ },
+ {
+  "site": "taqueriaelazteca.com",
+  "url": "http://www.taqueriaelazteca.com/restaurant/",
+  "name": "Taqueria El Azteca Mexican Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0888018,
+  "lon": -79.8853581
+ },
+ {
+  "site": "chuckecheese.com",
+  "url": "https://www.chuckecheese.com/greensboro-nc/",
+  "name": "Chuck E. Cheese",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0866141,
+  "lon": -79.8314758
+ },
+ {
+  "site": "ymcagreensboro.org",
+  "url": "https://www.ymcagreensboro.org/locations/kathleen-price-bryan-family-ymca",
+  "name": "Kathleen Price Bryan YMCA",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.072435,
+  "lon": -79.7967957
+ },
+ {
+  "site": "cornerslice.net",
+  "url": "http://cornerslice.net/",
+  "name": "The Corner Slice",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0799553,
+  "lon": -79.7893916
+ },
+ {
+  "site": "fishersgrille.com",
+  "url": "http://fishersgrille.com/",
+  "name": "Fishers Grille",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0801384,
+  "lon": -79.789457
+ },
+ {
+  "site": "bangkokcafegso.com",
+  "url": "https://www.bangkokcafegso.com/",
+  "name": "Bangkok Cafe",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0565631,
+  "lon": -79.8412237
+ },
+ {
+  "site": "hibachifusionga.com",
+  "url": "https://hibachifusionga.com",
+  "name": "Hibachi Fusion",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0860131,
+  "lon": -79.832151
+ },
+ {
+  "site": "leblonsteakhouse.com",
+  "url": "https://leblonsteakhouse.com/",
+  "name": "Leblon Churrascaria",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0708273,
+  "lon": -79.8484374
+ },
+ {
+  "site": "taazabistro.com",
+  "url": "https://taazabistro.com/locations/greensboro/",
+  "name": "Taaza Indian Bistro",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0568396,
+  "lon": -79.904627
+ },
+ {
+  "site": "oakcrestfamilyrestaurant.com",
+  "url": "http://www.oakcrestfamilyrestaurant.com",
+  "name": "Oakcrest Family Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1041471,
+  "lon": -79.8259429
+ },
+ {
+  "site": "sumelarestaurant.com",
+  "url": "https://www.sumelarestaurant.com/site/",
+  "name": "Sumela Turkish & Mediterranean Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9647202,
+  "lon": -80.0120007
+ },
+ {
+  "site": "bluebourbonjacks.com",
+  "url": "https://bluebourbonjacks.com",
+  "name": "Blue Bourbon Jack's",
+  "kind": "amenity=bar",
+  "town": "High Point",
+  "lat": 35.9727048,
+  "lon": -80.0168794
+ },
+ {
+  "site": "rixstergrill.com",
+  "url": "http://www.rixstergrill.com/",
+  "name": "Rixster Grill",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0281832,
+  "lon": -79.9695237
+ },
+ {
+  "site": "lubranospizzaitalian.com",
+  "url": "https://www.lubranospizzaitalian.com/",
+  "name": "Lubrano's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0304917,
+  "lon": -79.9697652
+ },
+ {
+  "site": "dareggaecafe.com",
+  "url": "https://dareggaecafe.com",
+  "name": "Da Reggae Cafe",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.054436,
+  "lon": -79.8323997
+ },
+ {
+  "site": "highpointussushi.com",
+  "url": "https://www.highpointussushi.com/",
+  "name": "US Sushi",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0305892,
+  "lon": -79.9696901
+ },
+ {
+  "site": "peppermillcafe.com",
+  "url": "https://www.peppermillcafe.com/",
+  "name": "The PepperMill Cafe",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9282035,
+  "lon": -79.9884648
+ },
+ {
+  "site": "jbutlers.com",
+  "url": "https://www.jbutlers.com/",
+  "name": "J. Butler's Bar & Grille",
+  "kind": "amenity=restaurant",
+  "town": "Archdale",
+  "lat": 35.9178388,
+  "lon": -79.9757759
+ },
+ {
+  "site": "eatchinabuffet.com",
+  "url": "http://eatchinabuffet.com/",
+  "name": "China Buffet",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0595022,
+  "lon": -79.8905243
+ },
+ {
+  "site": "locations.thecheesecakefactory.com",
+  "url": "https://locations.thecheesecakefactory.com/nc/greensboro-197",
+  "name": "The Cheesecake Factory",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0844925,
+  "lon": -79.8326743
+ },
+ {
+  "site": "fatdogsgrill.com",
+  "url": "https://www.fatdogsgrill.com/",
+  "name": "Fat Dog's Grille & Pub",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0617173,
+  "lon": -79.843799
+ },
+ {
+  "site": "triadlanes.com",
+  "url": "https://triadlanes.com/",
+  "name": "Triad Lanes",
+  "kind": "leisure=bowling_alley",
+  "town": "",
+  "lat": 36.0590609,
+  "lon": -79.8654095
+ },
+ {
+  "site": "furniturelibrary.com",
+  "url": "https://www.furniturelibrary.com/",
+  "name": "Bernice Bienenstock Furniture Library",
+  "kind": "amenity=library",
+  "town": "High Point",
+  "lat": 35.9682635,
+  "lon": -80.0149707
+ },
+ {
+  "site": "chinacapitalrestaurant.com",
+  "url": "https://www.chinacapitalrestaurant.com/",
+  "name": "China Capital",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9963704,
+  "lon": -80.0323427
+ },
+ {
+  "site": "imperialkoiasian.com",
+  "url": "https://imperialkoiasian.com/",
+  "name": "Imperial Koi Asian Bistro & Sushi Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1274276,
+  "lon": -79.8605014
+ },
+ {
+  "site": "drinkeatlisten.com",
+  "url": "https://www.drinkeatlisten.com/",
+  "name": "Gia",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1272928,
+  "lon": -79.8606543
+ },
+ {
+  "site": "nansdance.com",
+  "url": "https://www.nansdance.com/",
+  "name": "Nan's School of Dance",
+  "kind": "leisure=dance",
+  "town": "",
+  "lat": 36.1270734,
+  "lon": -79.8607732
+ },
+ {
+  "site": "scuppernongbooks.com",
+  "url": "https://www.scuppernongbooks.com/",
+  "name": "Scuppernong Books",
+  "kind": "shop=books",
+  "town": "Greensboro",
+  "lat": 36.0699654,
+  "lon": -79.7907488
+ },
+ {
+  "site": "sweetoldbills.com",
+  "url": "https://sweetoldbills.com/",
+  "name": "Sweet Old Bill's",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9714871,
+  "lon": -80.0160853
+ },
+ {
+  "site": "kinthaizabbrice.com",
+  "url": "https://kinthaizabbrice.com/",
+  "name": "Kin Thai Zabb",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0374474,
+  "lon": -79.9614886
+ },
+ {
+  "site": "jams-deli.com",
+  "url": "https://www.jams-deli.com/",
+  "name": "Jams Deli",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0893723,
+  "lon": -79.8873501
+ },
+ {
+  "site": "odehsmediterraneankitchen.com",
+  "url": "https://www.odehsmediterraneankitchen.com/",
+  "name": "Odeh's",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.027343,
+  "lon": -79.9701706
+ },
+ {
+  "site": "smittysgrille.com",
+  "url": "https://www.smittysgrille.com",
+  "name": "Smitty's Grille",
+  "kind": "amenity=restaurant",
+  "town": "Kernersville",
+  "lat": 36.1124459,
+  "lon": -80.0892542
+ },
+ {
+  "site": "redoakbrewery.com",
+  "url": "https://redoakbrewery.com",
+  "name": "Red Oak Lager Haus & Biergarten",
+  "kind": "amenity=pub",
+  "town": "Whitsett",
+  "lat": 36.0612811,
+  "lon": -79.5692167
+ },
+ {
+  "site": "delicious-cakes.com",
+  "url": "https://www.delicious-cakes.com/",
+  "name": "Delicious Bakery",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.084792,
+  "lon": -79.8058816
+ },
+ {
+  "site": "khalifeventcenter.com",
+  "url": "https://khalifeventcenter.com/",
+  "name": "Khalif Event Center",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0863149,
+  "lon": -79.7593561
+ },
+ {
+  "site": "riojawinebar.com",
+  "url": "https://riojawinebar.com/",
+  "name": "Rioja! A Wine Bar",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0894723,
+  "lon": -79.810576
+ },
+ {
+  "site": "ghassans.com",
+  "url": "https://ghassans.com/",
+  "name": "Ghassan's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0897034,
+  "lon": -79.8109672
+ },
+ {
+  "site": "macspeedshop.com",
+  "url": "https://macspeedshop.com/locations/greensboro/",
+  "name": "Mac's Speed Shop",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.085755,
+  "lon": -79.8054396
+ },
+ {
+  "site": "tacomamaonline.com",
+  "url": "https://tacomamaonline.com/",
+  "name": "Taco Mama",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0965909,
+  "lon": -79.8164941
+ },
+ {
+  "site": "honeydewfilms.com",
+  "url": "https://honeydewfilms.com",
+  "name": "HoneyDew Films",
+  "kind": "amenity=studio",
+  "town": "Greensboro",
+  "lat": 36.1305151,
+  "lon": -79.9092223
+ },
+ {
+  "site": "proskillsbasketball.com",
+  "url": "https://proskillsbasketball.com/locations/north-carolina/greensboro/",
+  "name": "Pro Skills Basketball - Greensboro",
+  "kind": "club=sport",
+  "town": "Greensboro",
+  "lat": 35.9747607,
+  "lon": -79.6966046
+ },
+ {
+  "site": "round1usa.com",
+  "url": "https://www.round1usa.com/locations/020fsm",
+  "name": "Round1",
+  "kind": "leisure=bowling_alley",
+  "town": "",
+  "lat": 36.0405161,
+  "lon": -79.8381396
+ },
+ {
+  "site": "firstwatch.com",
+  "url": "https://firstwatch.com/locations/wendover",
+  "name": "First Watch",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0544916,
+  "lon": -79.9077995
+ },
+ {
+  "site": "shophipporecords.com",
+  "url": "http://shophipporecords.com/",
+  "name": "Hippo Records",
+  "kind": "shop=music",
+  "town": "Greensboro",
+  "lat": 36.0633358,
+  "lon": -79.8395196
+ },
+ {
+  "site": "petrahookahvapeandloungewestmarketstreet.business.site",
+  "url": "https://petrahookahvapeandloungewestmarketstreet.business.site/",
+  "name": "Petra Hookah Vape and Lounge West Market St",
+  "kind": "amenity=cafe",
+  "town": "Greensboro",
+  "lat": 36.0714166,
+  "lon": -79.8633923
+ },
+ {
+  "site": "ruthschris.com",
+  "url": "https://ruthschris.com/greensboro",
+  "name": "Ruth's Chris Steak House",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0911998,
+  "lon": -79.8190301
+ },
+ {
+  "site": "caminoexpress01.com",
+  "url": "https://caminoexpress01.com/",
+  "name": "Camino Express",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8570145,
+  "lon": -80.0740103
+ },
+ {
+  "site": "realkitchenmarket.com",
+  "url": "https://realkitchenmarket.com/",
+  "name": "Real Kitchen & Market",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9733235,
+  "lon": -80.0192278
+ },
+ {
+  "site": "pantryfriedchicken.com",
+  "url": "https://pantryfriedchicken.com/high-point-pantry-fried-chicken/",
+  "name": "Pantry Fried Chicken",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9648301,
+  "lon": -79.9545068
+ },
+ {
+  "site": "billspizzaonline.com",
+  "url": "https://billspizzaonline.com/",
+  "name": "Bill's Pizza Pub",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 35.9291876,
+  "lon": -79.8132829
+ },
+ {
+  "site": "order.corelifeeatery.com",
+  "url": "https://order.corelifeeatery.com/menu/corelife-greensboro?showInfoModal=true",
+  "name": "CoreLife Eatery",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.092279,
+  "lon": -79.8146725
+ },
+ {
+  "site": "baobaokitchen.com",
+  "url": "https://baobaokitchen.com/",
+  "name": "BaoBao Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1028808,
+  "lon": -79.8248943
+ },
+ {
+  "site": "achillesgrillgreensboro.com",
+  "url": "https://achillesgrillgreensboro.com/",
+  "name": "Achilles Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1008671,
+  "lon": -79.8220466
+ },
+ {
+  "site": "myqueenspizza.com",
+  "url": "https://www.myqueenspizza.com/",
+  "name": "Queen's Pizza & Subs",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.103598,
+  "lon": -79.8255743
+ },
+ {
+  "site": "phohienvuong.com",
+  "url": "http://www.phohienvuong.com/",
+  "name": "Pho Hien Vuong",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0667706,
+  "lon": -79.867842
+ },
+ {
+  "site": "chinacafegreensboro.com",
+  "url": "https://www.chinacafegreensboro.com/",
+  "name": "China Cafe",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0645516,
+  "lon": -79.8329828
+ },
+ {
+  "site": "scrambledgreensboro.com",
+  "url": "https://www.scrambledgreensboro.com/",
+  "name": "Scrambled Southern Diner",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0638995,
+  "lon": -79.8333861
+ },
+ {
+  "site": "springgardenbakery.com",
+  "url": "https://www.springgardenbakery.com/",
+  "name": "Spring Garden Bakery and Coffeehouse",
+  "kind": "amenity=cafe",
+  "town": "Greensboro",
+  "lat": 36.0639924,
+  "lon": -79.8244305
+ },
+ {
+  "site": "getbanhmi.com",
+  "url": "https://www.getbanhmi.com/",
+  "name": "Bánh Mì Saigon",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0382806,
+  "lon": -79.8564879
+ },
+ {
+  "site": "saigoncuisinerestaurant.com",
+  "url": "https://saigoncuisinerestaurant.com/",
+  "name": "Saigon",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0365859,
+  "lon": -79.8618836
+ },
+ {
+  "site": "ginzasteakhouse.website",
+  "url": "https://ginzasteakhouse.website/",
+  "name": "Ginza Steakhouse",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0306399,
+  "lon": -79.8672869
+ },
+ {
+  "site": "your-song-sound-exchange.myshopify.com",
+  "url": "https://your-song-sound-exchange.myshopify.com",
+  "name": "Your Song Sound Exchange",
+  "kind": "shop=music",
+  "town": "",
+  "lat": 35.8836997,
+  "lon": -80.0810277
+ },
+ {
+  "site": "bitesandpintsgastropub.com",
+  "url": "https://bitesandpintsgastropub.com/",
+  "name": "Bites & Pints",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0638736,
+  "lon": -79.8343408
+ },
+ {
+  "site": "huangskitchen.com",
+  "url": "https://www.huangskitchen.com",
+  "name": "Huang's Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9928221,
+  "lon": -80.0320698
+ },
+ {
+  "site": "greensboromexicanfood.com",
+  "url": "https://greensboromexicanfood.com/",
+  "name": "Los Koras",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0130512,
+  "lon": -79.804091
+ },
+ {
+  "site": "rozaseafood.com",
+  "url": "https://rozaseafood.com/",
+  "name": "Mayflower Seafood",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0284074,
+  "lon": -79.8010513
+ },
+ {
+  "site": "stephaniesnc.com",
+  "url": "https://www.stephaniesnc.com/",
+  "name": "Stephanie's Restaurant II",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.031208,
+  "lon": -79.800596
+ },
+ {
+  "site": "midoriexpress.com",
+  "url": "https://www.midoriexpress.com/",
+  "name": "Midori Express",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0371217,
+  "lon": -79.799594
+ },
+ {
+  "site": "kobegrillofgreensboro.com",
+  "url": "https://kobegrillofgreensboro.com/",
+  "name": "Kobe Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1194601,
+  "lon": -79.8292837
+ },
+ {
+  "site": "charbar7.com",
+  "url": "https://charbar7.com/locations/greensboro/",
+  "name": "CharBar No. 7",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1194677,
+  "lon": -79.829427
+ },
+ {
+  "site": "1618west.com",
+  "url": "https://1618west.com/",
+  "name": "1618 West Seafood Grille",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0759282,
+  "lon": -79.815249
+ },
+ {
+  "site": "banditobodega.com",
+  "url": "https://www.banditobodega.com",
+  "name": "Bandito Bodega",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0746898,
+  "lon": -79.8141476
+ },
+ {
+  "site": "sushirepublicgso.com",
+  "url": "https://www.sushirepublicgso.com/",
+  "name": "Sushi Republic",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0688133,
+  "lon": -79.8054624
+ },
+ {
+  "site": "newyorkpizzagreensboro.com",
+  "url": "https://www.newyorkpizzagreensboro.com/",
+  "name": "New York Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0685235,
+  "lon": -79.8054529
+ },
+ {
+  "site": "wallburgpizzeria.com",
+  "url": "https://www.wallburgpizzeria.com/",
+  "name": "Wallburg Grill & Pizzeria",
+  "kind": "amenity=restaurant",
+  "town": "Winston-Salem",
+  "lat": 36.0262294,
+  "lon": -80.163424
+ },
+ {
+  "site": "chinaonenc.com",
+  "url": "https://www.chinaonenc.com/",
+  "name": "China One",
+  "kind": "amenity=restaurant",
+  "town": "Winston-Salem",
+  "lat": 36.0250882,
+  "lon": -80.163369
+ },
+ {
+  "site": "orderamigosgrill.com",
+  "url": "https://www.orderamigosgrill.com/",
+  "name": "Amigos Mexican Grill",
+  "kind": "amenity=restaurant",
+  "town": "Winston-Salem",
+  "lat": 36.0233777,
+  "lon": -80.1603636
+ },
+ {
+  "site": "littlebrotherbrew.com",
+  "url": "https://www.littlebrotherbrew.com/",
+  "name": "Little Brother Brewing",
+  "kind": "amenity=pub",
+  "town": "Greensboro",
+  "lat": 36.0686063,
+  "lon": -79.7907488
+ },
+ {
+  "site": "goofyfoottaproom.com",
+  "url": "https://goofyfoottaproom.com/",
+  "name": "Goofy Foot Tap Room",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0422771,
+  "lon": -79.9611268
+ },
+ {
+  "site": "chinagardenjamestown.com",
+  "url": "http://chinagardenjamestown.com/",
+  "name": "China Garden",
+  "kind": "amenity=restaurant",
+  "town": "Jamestown",
+  "lat": 35.9941123,
+  "lon": -79.9369167
+ },
+ {
+  "site": "bar-s-ranch.com",
+  "url": "https://www.bar-s-ranch.com",
+  "name": "Bar-S-Ranch",
+  "kind": "tourism=camp_site",
+  "town": "Reidsville",
+  "lat": 36.2828002,
+  "lon": -79.8046378
+ },
+ {
+  "site": "pitadelite.com",
+  "url": "https://www.pitadelite.com/pita-delite-uncg",
+  "name": "Pita Delite",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0628199,
+  "lon": -79.8101392
+ },
+ {
+  "site": "happybowluncg.com",
+  "url": "https://www.happybowluncg.com/",
+  "name": "Happy Bowl",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0627622,
+  "lon": -79.8107984
+ },
+ {
+  "site": "teatimeboba.com",
+  "url": "https://www.teatimeboba.com/",
+  "name": "Tea Time Boba Lounge",
+  "kind": "amenity=cafe",
+  "town": "High Point",
+  "lat": 35.9792259,
+  "lon": -80.0201863
+ },
+ {
+  "site": "98asianbistro.net",
+  "url": "https://www.98asianbistro.net/",
+  "name": "98 Asian Bistro",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9791795,
+  "lon": -80.0203126
+ },
+ {
+  "site": "magnoliabluehighpoint.com",
+  "url": "https://www.magnoliabluehighpoint.com/",
+  "name": "Magnolia Blue",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9783395,
+  "lon": -80.0207676
+ },
+ {
+  "site": "singhaiithaibistro.com",
+  "url": "https://www.singhaiithaibistro.com/",
+  "name": "Singha Thai Bistro",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0345626,
+  "lon": -79.9653008
+ },
+ {
+  "site": "slicesbytony.com",
+  "url": "https://slicesbytony.com/",
+  "name": "Slices By Tony",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0681989,
+  "lon": -79.8052924
+ },
+ {
+  "site": "woodsidefarm-nc.com",
+  "url": "https://woodsidefarm-nc.com",
+  "name": "Woodside Farm",
+  "kind": "amenity=events_venue",
+  "town": "Graham",
+  "lat": 36.0144729,
+  "lon": -79.3574556
+ },
+ {
+  "site": "thecastlepresents.com",
+  "url": "https://thecastlepresents.com",
+  "name": "Castle McCulloch",
+  "kind": "amenity=events_venue",
+  "town": "Jamestown",
+  "lat": 35.9609618,
+  "lon": -79.9267491
+ },
+ {
+  "site": "circaloft.com",
+  "url": "https://circaloft.com/",
+  "name": "Circa Loft",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 35.9560671,
+  "lon": -80.009822
+ },
+ {
+  "site": "sarahskabobgreensboro.com",
+  "url": "https://www.sarahskabobgreensboro.com/",
+  "name": "Sarah's Kabob Shop",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.073146,
+  "lon": -79.8855481
+ },
+ {
+  "site": "palermopizzagreensboro.com",
+  "url": "https://www.palermopizzagreensboro.com/",
+  "name": "Palermo Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0770397,
+  "lon": -79.8942747
+ },
+ {
+  "site": "dugoutmenu.com",
+  "url": "https://www.dugoutmenu.com/",
+  "name": "Dugout",
+  "kind": "amenity=restaurant",
+  "town": "Archdale",
+  "lat": 35.9139678,
+  "lon": -79.970422
+ },
+ {
+  "site": "artshopnc.com",
+  "url": "https://www.artshopnc.com/",
+  "name": "The Art Shop - Fine Art & Custom Framing",
+  "kind": "shop=art",
+  "town": "",
+  "lat": 36.0698481,
+  "lon": -79.8520519
+ },
+ {
+  "site": "nostrapizzagreensboro.com",
+  "url": "https://www.nostrapizzagreensboro.com/",
+  "name": "Nostra Pizza & Italian Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0698491,
+  "lon": -79.8522005
+ },
+ {
+  "site": "aspecialblend.org",
+  "url": "https://www.aspecialblend.org/location/a-special-blend/",
+  "name": "A Special Blend",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.069852,
+  "lon": -79.8522817
+ },
+ {
+  "site": "mythosgrillnc.com",
+  "url": "https://www.mythosgrillnc.com/west-market",
+  "name": "Mythos Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.069862,
+  "lon": -79.8525113
+ },
+ {
+  "site": "restaurantelafiesta.com",
+  "url": "https://www.restaurantelafiesta.com",
+  "name": "La Fiesta",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.027075,
+  "lon": -79.9703809
+ },
+ {
+  "site": "saltnpeppernc.com",
+  "url": "https://saltnpeppernc.com/",
+  "name": "Salt and Pepper",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.025168,
+  "lon": -79.9706544
+ },
+ {
+  "site": "thehillbillyhideaway.com",
+  "url": "https://www.thehillbillyhideaway.com/",
+  "name": "Hillbilly Hide-A-Way Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Walnut Cove",
+  "lat": 36.2684746,
+  "lon": -80.0891089
+ },
+ {
+  "site": "crookedtailcatcafe.com",
+  "url": "https://www.crookedtailcatcafe.com/",
+  "name": "Crooked Tail Cat Cafe",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0658336,
+  "lon": -79.7909514
+ },
+ {
+  "site": "lewisandelm.com",
+  "url": "https://lewisandelm.com/",
+  "name": "Lewis & Elm",
+  "kind": "amenity=bar",
+  "town": "Greensboro",
+  "lat": 36.065967,
+  "lon": -79.790929
+ },
+ {
+  "site": "southendbrewing.com",
+  "url": "https://southendbrewing.com/greensboro/",
+  "name": "South End Brewing Co.",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 36.0659068,
+  "lon": -79.7918476
+ },
+ {
+  "site": "faintinggoatspirits.com",
+  "url": "https://www.faintinggoatspirits.com/",
+  "name": "Fainting Goat Spirits",
+  "kind": "craft=distillery",
+  "town": "",
+  "lat": 36.0659438,
+  "lon": -79.7916596
+ },
+ {
+  "site": "cicis.com",
+  "url": "https://www.cicis.com/locations/nc-greensboro-3379-battleground-ave",
+  "name": "Cicis",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.121645,
+  "lon": -79.8459313
+ },
+ {
+  "site": "reelseafoodgrill.com",
+  "url": "https://www.reelseafoodgrill.com/",
+  "name": "Reel Seafood Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1275768,
+  "lon": -79.8583243
+ },
+ {
+  "site": "jetspizza.com",
+  "url": "https://www.jetspizza.com/stores/north-carolina/greensboro/1564c-highwoods-blvd/",
+  "name": "Jet's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1120826,
+  "lon": -79.8785935
+ },
+ {
+  "site": "aymimadregrill.com",
+  "url": "https://aymimadregrill.com/",
+  "name": "Ay mi Madre",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1114134,
+  "lon": -79.876859
+ },
+ {
+  "site": "skyzone.com",
+  "url": "https://www.skyzone.com/greensboro/",
+  "name": "Sky Zone",
+  "kind": "leisure=trampoline_park",
+  "town": "",
+  "lat": 36.110973,
+  "lon": -79.8780122
+ },
+ {
+  "site": "thebrewerskettle.com",
+  "url": "https://thebrewerskettle.com/",
+  "name": "The Brewer's Kettle",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 36.1177647,
+  "lon": -80.0687635
+ },
+ {
+  "site": "hiddengatebrewing.com",
+  "url": "https://hiddengatebrewing.com/",
+  "name": "Hidden Gate Brewing Company",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 36.0673523,
+  "lon": -79.7912412
+ },
+ {
+  "site": "theboxcarbar.com",
+  "url": "https://theboxcarbar.com/greensboro/",
+  "name": "Boxcar Bar + Arcade",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0663245,
+  "lon": -79.7915966
+ },
+ {
+  "site": "thekpot.com",
+  "url": "https://thekpot.com/location/greensboro-west-gate-city/",
+  "name": "KPOT Korean BBQ & Hot Pot",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0475267,
+  "lon": -79.8357251
+ },
+ {
+  "site": "greenjoes.com",
+  "url": "https://greenjoes.com/",
+  "name": "Green Joe's",
+  "kind": "amenity=cafe",
+  "town": "Greensboro",
+  "lat": 36.1127507,
+  "lon": -79.8330677
+ },
+ {
+  "site": "porterhouseburgerco.com",
+  "url": "https://porterhouseburgerco.com/",
+  "name": "Porter House Burger Company",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1312364,
+  "lon": -79.7968368
+ },
+ {
+  "site": "pizzavino2.com",
+  "url": "https://www.pizzavino2.com",
+  "name": "Pizza Vino 2",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9823546,
+  "lon": -80.0181443
+ },
+ {
+  "site": "mamasitalianrestaurantmenu.com",
+  "url": "https://www.mamasitalianrestaurantmenu.com/",
+  "name": "Mama's Italian Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Burlington",
+  "lat": 36.0779221,
+  "lon": -79.483181
+ },
+ {
+  "site": "gustopizzeriaforno.com",
+  "url": "https://www.gustopizzeriaforno.com/",
+  "name": "Gusto Pizzreria",
+  "kind": "amenity=restaurant",
+  "town": "Oak Ridge",
+  "lat": 36.1750087,
+  "lon": -79.9916993
+ },
+ {
+  "site": "joeysburgerbar.com",
+  "url": "https://www.joeysburgerbar.com/",
+  "name": "Joey's Burger Bar",
+  "kind": "amenity=restaurant",
+  "town": "Oak Ridge",
+  "lat": 36.1749221,
+  "lon": -79.9918227
+ },
+ {
+  "site": "lindleyfillingstation.com",
+  "url": "https://lindleyfillingstation.com",
+  "name": "Lindley Park Filling Station",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0685424,
+  "lon": -79.8283785
+ },
+ {
+  "site": "commongroundsgso.square.site",
+  "url": "https://commongroundsgso.square.site",
+  "name": "Common Grounds",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0683911,
+  "lon": -79.828293
+ },
+ {
+  "site": "sticksandstonesclayoven.com",
+  "url": "https://sticksandstonesclayoven.com",
+  "name": "Sticks and Stones",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.069065,
+  "lon": -79.8283892
+ },
+ {
+  "site": "emmakeys.com",
+  "url": "https://emmakeys.com",
+  "name": "Emma Key's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0689891,
+  "lon": -79.8285918
+ },
+ {
+  "site": "fishbonesonline.net",
+  "url": "https://fishbonesonline.net",
+  "name": "Fishbones",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.068631,
+  "lon": -79.8279364
+ },
+ {
+  "site": "yokaigso.com",
+  "url": "https://yokaigso.com",
+  "name": "Yokai",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0779907,
+  "lon": -79.7913586
+ },
+ {
+  "site": "stameys.com",
+  "url": "https://www.stameys.com",
+  "name": "Stamey’s Barbecue",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0591133,
+  "lon": -79.8280835
+ },
+ {
+  "site": "cuginoforno.com",
+  "url": "https://www.cuginoforno.com/location/greensboro/",
+  "name": "Cugino Forno",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0998773,
+  "lon": -79.7773134
+ },
+ {
+  "site": "gourmetchinagreensboro.com",
+  "url": "https://gourmetchinagreensboro.com/",
+  "name": "Gourmet China",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1297018,
+  "lon": -79.8569049
+ },
+ {
+  "site": "popeyes.com",
+  "url": "https://www.popeyes.com/",
+  "name": "Popeye's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0789511,
+  "lon": -79.4854121
+ },
+ {
+  "site": "pagespast.bizhosting.com",
+  "url": "http://www.pagespast.bizhosting.com/",
+  "name": "Pages Past",
+  "kind": "shop=books",
+  "town": "",
+  "lat": 36.0636683,
+  "lon": -79.8232538
+ },
+ {
+  "site": "elizabethpizzabattleground.com",
+  "url": "https://www.elizabethpizzabattleground.com/",
+  "name": "Elizabeth's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1451955,
+  "lon": -79.8691161
+ },
+ {
+  "site": "craftcitysipin.com",
+  "url": "https://craftcitysipin.com/",
+  "name": "Craft City Sip In",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1292647,
+  "lon": -79.8556706
+ },
+ {
+  "site": "machetegso.com",
+  "url": "https://machetegso.com/",
+  "name": "MACHETE",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0793954,
+  "lon": -79.7941409
+ },
+ {
+  "site": "thesagemule.com",
+  "url": "https://thesagemule.com/",
+  "name": "The Sage Mule",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0794849,
+  "lon": -79.7942858
+ },
+ {
+  "site": "unioncoffeecogso.com",
+  "url": "https://www.unioncoffeecogso.com/",
+  "name": "Union Coffee Co",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0737445,
+  "lon": -79.792338
+ },
+ {
+  "site": "kimberssteakhouse.com",
+  "url": "https://kimberssteakhouse.com/",
+  "name": "Kimbers Steak House",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1067089,
+  "lon": -79.543712
+ },
+ {
+  "site": "restaurantlogin.com",
+  "url": "https://www.restaurantlogin.com/ordering/restaurant/menu?restaurant_uid=c03ad9c2-3560-420f-a2e6-5f85df2cd7eb",
+  "name": "La Casa Dorada Mexican Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1063567,
+  "lon": -79.5428572
+ },
+ {
+  "site": "eatrenospizzas.com",
+  "url": "https://eatrenospizzas.com/",
+  "name": "Renos",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1057428,
+  "lon": -79.541307
+ },
+ {
+  "site": "kungfutea.com",
+  "url": "https://www.kungfutea.com/location/?l=high-point-20425943",
+  "name": "Kung Fu Tea",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0330529,
+  "lon": -79.9607559
+ },
+ {
+  "site": "santafemexicanrestaurants.com",
+  "url": "https://santafemexicanrestaurants.com/",
+  "name": "Santa Fe Mexican Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1309081,
+  "lon": -79.7967322
+ },
+ {
+  "site": "tinyhousesgreensboro.com",
+  "url": "https://www.tinyhousesgreensboro.com",
+  "name": "Tiny House Community Development",
+  "kind": "amenity=social_centre",
+  "town": "",
+  "lat": 36.0649128,
+  "lon": -79.7964889
+ },
+ {
+  "site": "allianceconventioncenter.com",
+  "url": "https://allianceconventioncenter.com/",
+  "name": "Alliance Convention Center",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0779908,
+  "lon": -79.4323121
+ },
+ {
+  "site": "thequartergso.com",
+  "url": "https://thequartergso.com/",
+  "name": "The Quarter",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0661993,
+  "lon": -79.7913067
+ },
+ {
+  "site": "bubblebearnc.com",
+  "url": "https://www.bubblebearnc.com/",
+  "name": "Bubble Bear",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.1204565,
+  "lon": -79.8454408
+ },
+ {
+  "site": "citybbq.com",
+  "url": "https://www.citybbq.com/location/greensboro/menu",
+  "name": "City Barbeque",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1037016,
+  "lon": -79.8197376
+ },
+ {
+  "site": "indigo-art-studio.com",
+  "url": "https://www.indigo-art-studio.com/",
+  "name": "Indigo Art Studio",
+  "kind": "shop=art",
+  "town": "",
+  "lat": 36.1297236,
+  "lon": -79.8566794
+ },
+ {
+  "site": "lockwoodtaverngso.com",
+  "url": "https://lockwoodtaverngso.com/",
+  "name": "Lockwood Tavern",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1299716,
+  "lon": -79.8560877
+ },
+ {
+  "site": "lemonindiancuisinenc.com",
+  "url": "https://www.lemonindiancuisinenc.com/",
+  "name": "Lemon Indian Cuisine",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1116611,
+  "lon": -79.8778818
+ },
+ {
+  "site": "cozybrewcafe.com",
+  "url": "https://cozybrewcafe.com/",
+  "name": "Cozy Brew Cafe",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.13053,
+  "lon": -79.8561534
+ },
+ {
+  "site": "friendlyacres.info",
+  "url": "https://www.friendlyacres.info/",
+  "name": "Friendly Acres Neighborhood Club",
+  "kind": "club=sport",
+  "town": "",
+  "lat": 36.1197873,
+  "lon": -79.861834
+ },
+ {
+  "site": "boroughcoffeegso.com",
+  "url": "https://www.boroughcoffeegso.com/double-oaks-location",
+  "name": "Borough Coffee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0745694,
+  "lon": -79.8022224
+ },
+ {
+  "site": "qinjigreensboro.com",
+  "url": "https://www.qinjigreensboro.com/",
+  "name": "Qinji Hawaiian BBQ & Ramen",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1035625,
+  "lon": -79.7824312
+ },
+ {
+  "site": "shrimplyd.com",
+  "url": "https://shrimplyd.com/",
+  "name": "Shrimply Delicious",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1023471,
+  "lon": -79.7825653
+ },
+ {
+  "site": "locations.blazepizza.com",
+  "url": "https://locations.blazepizza.com/nc/greensboro/4522-w.-wendover-ave.",
+  "name": "Blaze Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0544968,
+  "lon": -79.9083512
+ },
+ {
+  "site": "thaisquaregso.com",
+  "url": "https://www.thaisquaregso.com/",
+  "name": "Thai Square",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1211752,
+  "lon": -79.8462322
+ },
+ {
+  "site": "phoenixgreensboro.com",
+  "url": "https://www.phoenixgreensboro.com/",
+  "name": "Phoenix Asian Cuisine",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1181797,
+  "lon": -79.8739875
+ },
+ {
+  "site": "locations.mcalistersdeli.com",
+  "url": "https://locations.mcalistersdeli.com/nc/greensboro/1603-highwoods-blvd.",
+  "name": "McAlister's Deli",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1137279,
+  "lon": -79.8786952
+ },
+ {
+  "site": "longhornsteakhouse.com",
+  "url": "https://www.longhornsteakhouse.com/locations/nc/greensboro/greensboro-battle-ave/5062",
+  "name": "LongHorn Steakhouse",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1130343,
+  "lon": -79.8338441
+ },
+ {
+  "site": "chickenbee.com",
+  "url": "https://chickenbee.com/",
+  "name": "Chicken Bee",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0669264,
+  "lon": -79.8755974
+ },
+ {
+  "site": "gong-cha.com",
+  "url": "https://www.gong-cha.com/usa/us-en/store-finder?l=greensboro-super-g-mart-56146803",
+  "name": "Gong Cha",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0667123,
+  "lon": -79.8755562
+ },
+ {
+  "site": "vignettecoffee.com",
+  "url": "https://vignettecoffee.com/",
+  "name": "Vignette Coffee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0761971,
+  "lon": -79.8961564
+ },
+ {
+  "site": "urbanair.com",
+  "url": "https://www.urbanair.com/north-carolina-greensboro/",
+  "name": "Urban Air",
+  "kind": "leisure=trampoline_park",
+  "town": "",
+  "lat": 36.071521,
+  "lon": -79.8665843
+ },
+ {
+  "site": "jerusalemarket.com",
+  "url": "http://www.jerusalemarket.com/on-elm/",
+  "name": "Jerusalem Market on Elm",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0697489,
+  "lon": -79.7907297
+ },
+ {
+  "site": "littleari.com",
+  "url": "https://www.littleari.com",
+  "name": "Little Ari's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0678655,
+  "lon": -79.8682703
+ },
+ {
+  "site": "danji-nc.com",
+  "url": "https://danji-nc.com/",
+  "name": "Danji Korean Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0675897,
+  "lon": -79.8755702
+ },
+ {
+  "site": "yumisushihp.com",
+  "url": "https://www.yumisushihp.com/",
+  "name": "Yumi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 35.959377,
+  "lon": -80.0102495
+ },
+ {
+  "site": "highpointarts.org",
+  "url": "https://www.highpointarts.org/",
+  "name": "Centennial Station Arts Center",
+  "kind": "amenity=arts_centre",
+  "town": "",
+  "lat": 35.9575878,
+  "lon": -80.0001566
+ },
+ {
+  "site": "sammygtavern.com",
+  "url": "https://www.sammygtavern.com/",
+  "name": "Sammy G's Tavern",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0263919,
+  "lon": -79.9697782
+ },
+ {
+  "site": "jessescateringandevents.com",
+  "url": "https://jessescateringandevents.com/",
+  "name": "Jesse's Catering & Lakeside Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1530529,
+  "lon": -79.8119866
+ },
+ {
+  "site": "charliemike.org",
+  "url": "https://charliemike.org/",
+  "name": "The Commissary",
+  "kind": "amenity=cafe",
+  "town": "Graham",
+  "lat": 36.0696417,
+  "lon": -79.3998021
+ },
+ {
+  "site": "musicarts.com",
+  "url": "https://www.musicarts.com/",
+  "name": "Music & Arts",
+  "kind": "shop=music",
+  "town": "",
+  "lat": 36.1020713,
+  "lon": -79.8206748
+ },
+ {
+  "site": "jakjinbistropho.com",
+  "url": "https://www.jakjinbistropho.com/",
+  "name": "Jakjin Bistro",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1334461,
+  "lon": -79.8317602
+ },
+ {
+  "site": "villaitalian.com",
+  "url": "https://www.villaitalian.com/",
+  "name": "Villa Italian",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1188386,
+  "lon": -79.8284727
+ },
+ {
+  "site": "deardadsrestaurant.com",
+  "url": "https://www.deardadsrestaurant.com/",
+  "name": "Dear Dad's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.14538,
+  "lon": -79.869088
+ },
+ {
+  "site": "gsbo.lacostenitanc.com",
+  "url": "https://gsbo.lacostenitanc.com/",
+  "name": "La Costenita",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0700463,
+  "lon": -79.8658568
+ },
+ {
+  "site": "theogreensboro.com",
+  "url": "https://www.theogreensboro.com/",
+  "name": "the O",
+  "kind": "amenity=nightclub",
+  "town": "",
+  "lat": 36.0714011,
+  "lon": -79.863743
+ },
+ {
+  "site": "elcaminoreal01.com",
+  "url": "https://elcaminoreal01.com/",
+  "name": "El Camino Real",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0682691,
+  "lon": -79.8684293
+ },
+ {
+  "site": "zeeyumkitchen.com",
+  "url": "https://www.zeeyumkitchen.com/",
+  "name": "ZeeYum Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0714332,
+  "lon": -79.8630342
+ },
+ {
+  "site": "hokkaidogreensboro.com",
+  "url": "https://hokkaidogreensboro.com/",
+  "name": "Hokkaido Ramen & Sushi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0535814,
+  "lon": -79.8950495
+ },
+ {
+  "site": "highpointnc.gov",
+  "url": "https://www.highpointnc.gov/facilities/facility/details/Roy-B-Culler-Jr-Senior-Center-19",
+  "name": "Roy B. Culler, Jr. Senior Center",
+  "kind": "amenity=community_centre",
+  "town": "High Point",
+  "lat": 35.9911394,
+  "lon": -80.0056989
+ },
+ {
+  "site": "picantetcg.com",
+  "url": "https://picantetcg.com/",
+  "name": "Picante TCG",
+  "kind": "shop=games",
+  "town": "",
+  "lat": 36.0248691,
+  "lon": -79.876867
+ },
+ {
+  "site": "greensboroshrineclub.org",
+  "url": "https://www.greensboroshrineclub.org/",
+  "name": "Greensboro Shrine Club",
+  "kind": "amenity=community_centre",
+  "town": "",
+  "lat": 36.0241721,
+  "lon": -79.8776564
+ },
+ {
+  "site": "theboxseatgso.com",
+  "url": "https://theboxseatgso.com/",
+  "name": "Box Seat",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0255748,
+  "lon": -79.8769927
+ },
+ {
+  "site": "skatelandusa.com",
+  "url": "https://skatelandusa.com/Skateland_USA_North/West_Rink_Schedule.html",
+  "name": "Skateland USA West",
+  "kind": "club=sport",
+  "town": "",
+  "lat": 36.0796197,
+  "lon": -79.9121273
+ },
+ {
+  "site": "mooseintl.org",
+  "url": "https://www.mooseintl.org/location/1884-new-garden/",
+  "name": "New Garden Moose Family Center",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.1184054,
+  "lon": -79.8682385
+ },
+ {
+  "site": "stagelightstheater.com",
+  "url": "https://www.stagelightstheater.com/",
+  "name": "Stagelights",
+  "kind": "amenity=theatre",
+  "town": "",
+  "lat": 36.0695499,
+  "lon": -79.7920257
+ },
+ {
+  "site": "tampoporamenandhibachi.com",
+  "url": "https://www.tampoporamenandhibachi.com/",
+  "name": "Tampopo Ramen & Hibachi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0679702,
+  "lon": -79.8756089
+ },
+ {
+  "site": "bigburgerspot.com",
+  "url": "https://www.bigburgerspot.com/",
+  "name": "Big Burger Spot",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0604633,
+  "lon": -79.9106402
+ },
+ {
+  "site": "greensboroice.com",
+  "url": "https://greensboroice.com/",
+  "name": "Greensboro Ice House",
+  "kind": "leisure=ice_rink",
+  "town": "",
+  "lat": 36.0505,
+  "lon": -79.8984315
+ },
+ {
+  "site": "saffronindiancuisine.com",
+  "url": "https://www.saffronindiancuisine.com/",
+  "name": "Saffron Indian Cuisine",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0889692,
+  "lon": -79.8122497
+ },
+ {
+  "site": "moltenmakerspace.com",
+  "url": "https://moltenmakerspace.com/",
+  "name": "Molten Makerspace",
+  "kind": "shop=craft",
+  "town": "",
+  "lat": 36.0273093,
+  "lon": -79.9700736
+ },
+ {
+  "site": "hptacoshop.com",
+  "url": "https://www.hptacoshop.com/",
+  "name": "HP Taco Shop",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 35.9528954,
+  "lon": -79.9825311
+ },
+ {
+  "site": "barndinner.com",
+  "url": "https://www.barndinner.com/",
+  "name": "Barn Dinner Theater",
+  "kind": "amenity=theatre",
+  "town": "",
+  "lat": 36.0791269,
+  "lon": -79.9124484
+ },
+ {
+  "site": "isoisoramen.com",
+  "url": "https://www.isoisoramen.com/high-point",
+  "name": "ISO ISO Ramen & Boba",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0341662,
+  "lon": -79.961719
+ },
+ {
+  "site": "awoocoffee.com",
+  "url": "https://www.awoocoffee.com/",
+  "name": "Awoo Coffee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0705272,
+  "lon": -79.7906127
+ },
+ {
+  "site": "thewhiteandwood.com",
+  "url": "https://thewhiteandwood.com/",
+  "name": "White and Wood",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0710853,
+  "lon": -79.7902075
+ },
+ {
+  "site": "bluedenimgso.com",
+  "url": "https://www.bluedenimgso.com/",
+  "name": "Blue Denim",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0710369,
+  "lon": -79.7902081
+ },
+ {
+  "site": "saintlouissaveurs.com",
+  "url": "https://saintlouissaveurs.com/",
+  "name": "Saint Louis Saveurs",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.075274,
+  "lon": -79.814052
+ },
+ {
+  "site": "takaranoodle.com",
+  "url": "https://takaranoodle.com/",
+  "name": "Takara Noodle",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0684327,
+  "lon": -79.8053439
+ },
+ {
+  "site": "doggosparkandpub.com",
+  "url": "https://www.doggosparkandpub.com/",
+  "name": "Doggos Park & Pub",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0851409,
+  "lon": -79.8048786
+ },
+ {
+  "site": "pigpounder.com",
+  "url": "https://www.pigpounder.com/",
+  "name": "Pig Pounder Brewery",
+  "kind": "craft=brewery",
+  "town": "",
+  "lat": 36.0844889,
+  "lon": -79.8044723
+ },
+ {
+  "site": "crazymexicotate.com",
+  "url": "https://crazymexicotate.com/",
+  "name": "Crazy Mexico",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0685263,
+  "lon": -79.8058462
+ },
+ {
+  "site": "strawberrybreakfast.com",
+  "url": "https://www.strawberrybreakfast.com/",
+  "name": "Strawberry Breakfast House",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1126114,
+  "lon": -79.8332309
+ },
+ {
+  "site": "loadedgrape.com",
+  "url": "https://www.loadedgrape.com/",
+  "name": "Loaded Grape",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1125427,
+  "lon": -79.8333127
+ },
+ {
+  "site": "salvinorestaurant.com",
+  "url": "https://www.salvinorestaurant.com/",
+  "name": "Salvino Cucina Italiana",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1121287,
+  "lon": -79.8338303
+ },
+ {
+  "site": "kbjacks.com",
+  "url": "https://www.kbjacks.com/locations/greensboro-nc-battleground/",
+  "name": "Kickback Jack's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0898158,
+  "lon": -79.8097165
+ },
+ {
+  "site": "chsnc.org",
+  "url": "https://chsnc.org/",
+  "name": "Children's Home Society of North Carolina",
+  "kind": "amenity=community_centre",
+  "town": "Greensboro",
+  "lat": 36.092442,
+  "lon": -79.7786565
+ },
+ {
+  "site": "ondecktcg.com",
+  "url": "https://ondecktcg.com/",
+  "name": "On Deck",
+  "kind": "shop=games",
+  "town": "",
+  "lat": 36.1016592,
+  "lon": -79.8214255
+ },
+ {
+  "site": "1618midtown.com",
+  "url": "https://1618midtown.com/",
+  "name": "1618 Midtown",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0921296,
+  "lon": -79.813285
+ },
+ {
+  "site": "rodystavern.com",
+  "url": "https://www.rodystavern.com/",
+  "name": "Rody's Tavern",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1463844,
+  "lon": -79.8663995
+ },
+ {
+  "site": "bensboyzfood.com",
+  "url": "https://bensboyzfood.com/",
+  "name": "Ben's Boyz",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.086024,
+  "lon": -79.8319525
+ },
+ {
+  "site": "herbiesdiner.com",
+  "url": "https://www.herbiesdiner.com/",
+  "name": "Herbie's Place",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1193105,
+  "lon": -79.8403794
+ },
+ {
+  "site": "chezgenese.com",
+  "url": "https://www.chezgenese.com/",
+  "name": "Chez Genèse",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0654664,
+  "lon": -79.7909838
+ },
+ {
+  "site": "grapesandgrainstavern.com",
+  "url": "https://grapesandgrainstavern.com/",
+  "name": "Grapes & Grains",
+  "kind": "shop=wine",
+  "town": "",
+  "lat": 36.0994483,
+  "lon": -79.7770599
+ },
+ {
+  "site": "incendiarybrewing.com",
+  "url": "https://www.incendiarybrewing.com/about-5-1",
+  "name": "Incendiary Brewing Co.",
+  "kind": "craft=brewery",
+  "town": "",
+  "lat": 36.0994668,
+  "lon": -79.7767781
+ },
+ {
+  "site": "kaugreensboro.com",
+  "url": "https://www.kaugreensboro.com/",
+  "name": "Kau",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0986106,
+  "lon": -79.7774795
+ },
+ {
+  "site": "undercurrentrestaurant.com",
+  "url": "https://www.undercurrentrestaurant.com/",
+  "name": "Undercurrent",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0762697,
+  "lon": -79.7923322
+ },
+ {
+  "site": "ctgso.org",
+  "url": "https://ctgso.org/",
+  "name": "ctg",
+  "kind": "amenity=theatre",
+  "town": "",
+  "lat": 36.0665906,
+  "lon": -79.7910007
+ },
+ {
+  "site": "romeosveganburgers.com",
+  "url": "https://www.romeosveganburgers.com/greensboro.html",
+  "name": "Romeo's Vegan Burgers",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0678716,
+  "lon": -79.8053159
+ },
+ {
+  "site": "amadaseniorcare.com",
+  "url": "https://www.amadaseniorcare.com/greensboro-senior-care/location-information/",
+  "name": "Amada Senior Care",
+  "kind": "amenity=social_centre",
+  "town": "",
+  "lat": 36.1099132,
+  "lon": -79.881518
+ },
+ {
+  "site": "gsopinball.com",
+  "url": "https://gsopinball.com/",
+  "name": "Greensboro Pinball Museum",
+  "kind": "leisure=amusement_arcade",
+  "town": "",
+  "lat": 36.0651841,
+  "lon": -79.8605233
+ },
+ {
+  "site": "sparetimeentertainment.com",
+  "url": "https://www.sparetimeentertainment.com/greensboro/",
+  "name": "Spare Time Entertainment",
+  "kind": "leisure=bowling_alley",
+  "town": "",
+  "lat": 36.0608955,
+  "lon": -79.9118825
+ },
+ {
+  "site": "emburfirefusion.com",
+  "url": "https://emburfirefusion.com/",
+  "name": "Embur Fire Fusion",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0747181,
+  "lon": -79.815366
+ },
+ {
+  "site": "printworksbistro.com",
+  "url": "https://www.printworksbistro.com/",
+  "name": "Print Works Bistro",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0889099,
+  "lon": -79.821462
+ },
+ {
+  "site": "stitchpointonfriendly.com",
+  "url": "https://stitchpointonfriendly.com/",
+  "name": "Stitch Point",
+  "kind": "shop=craft",
+  "town": "",
+  "lat": 36.0757188,
+  "lon": -79.8149089
+ },
+ {
+  "site": "1808craftvine.com",
+  "url": "https://www.1808craftvine.com/",
+  "name": "1808 Craft & Vine",
+  "kind": "shop=wine",
+  "town": "",
+  "lat": 36.0862861,
+  "lon": -79.8368288
+ },
+ {
+  "site": "greensboroelks602.com",
+  "url": "https://www.greensboroelks602.com/",
+  "name": "Elks Lodge",
+  "kind": "amenity=social_centre",
+  "town": "",
+  "lat": 36.0960618,
+  "lon": -79.8196428
+ },
+ {
+  "site": "zaytoonfoodsgso.square.site",
+  "url": "https://zaytoonfoodsgso.square.site/",
+  "name": "Zaytoon Mediterranean Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0730557,
+  "lon": -79.7899548
+ },
+ {
+  "site": "pryme.res-menu.com",
+  "url": "https://pryme.res-menu.com/",
+  "name": "PRYME",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0707905,
+  "lon": -79.7901471
+ },
+ {
+  "site": "monterrey29.com",
+  "url": "http://monterrey29.com/",
+  "name": "Monterrey Mexican Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1338432,
+  "lon": -79.8558708
+ },
+ {
+  "site": "northitalia.com",
+  "url": "https://www.northitalia.com/locations/north-italia-greensboro-nc/",
+  "name": "North Italia",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0850522,
+  "lon": -79.8326617
+ },
+ {
+  "site": "southernrootsfoods.com",
+  "url": "https://www.southernrootsfoods.com/",
+  "name": "Southern Roots Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Jamestown",
+  "lat": 35.9951432,
+  "lon": -79.9355738
+ },
+ {
+  "site": "wqfs.org",
+  "url": "http://www.wqfs.org",
+  "name": "WQFS 90.9 FM",
+  "kind": "amenity=studio",
+  "town": "Greensboro",
+  "lat": 36.0943054,
+  "lon": -79.8879409
+ },
+ {
+  "site": "mjs620.com",
+  "url": "https://www.mjs620.com/",
+  "name": "MJ's Restaurant and Catering",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0885045,
+  "lon": -79.8842878
+ },
+ {
+  "site": "thepicklr.com",
+  "url": "https://thepicklr.com/location/greensboro/",
+  "name": "The Picklr Greensboro",
+  "kind": "club=sport",
+  "town": "Greensboro",
+  "lat": 36.1123779,
+  "lon": -79.8766484
+ },
+ {
+  "site": "lilscoffeebar.com",
+  "url": "https://www.lilscoffeebar.com/",
+  "name": "Lil's Coffee Bar",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 35.9579902,
+  "lon": -80.0104754
+ },
+ {
+  "site": "nomadwineworks.com",
+  "url": "https://www.nomadwineworks.com/",
+  "name": "Nomad Wine Works",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 35.9628102,
+  "lon": -80.0086419
+ },
+ {
+  "site": "earlslanding.com",
+  "url": "https://earlslanding.com/",
+  "name": "Earl's Landing",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 35.958196,
+  "lon": -80.0101583
+ },
+ {
+  "site": "divebarnc.com",
+  "url": "https://www.divebarnc.com/locations/dive-bar-high-point",
+  "name": "Dive Bar",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 35.9604509,
+  "lon": -80.0103482
+ },
+ {
+  "site": "stockandgrainhp.com",
+  "url": "https://stockandgrainhp.com/merchant/caras-coffee-and-cookies/",
+  "name": "Cara's Cookies + Coffee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 35.959252,
+  "lon": -80.0103647
+ },
+ {
+  "site": "rock92.com",
+  "url": "https://www.rock92.com/",
+  "name": "Rock 92",
+  "kind": "amenity=studio",
+  "town": "",
+  "lat": 36.0656483,
+  "lon": -79.7898046
+ },
+ {
+  "site": "heritagehillbanquets.com",
+  "url": "https://heritagehillbanquets.com/",
+  "name": "Heritage Hill Banquets",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.1829822,
+  "lon": -79.7878996
+ },
+ {
+  "site": "thecomedyzone.com",
+  "url": "https://thecomedyzone.com/",
+  "name": "The Comedy Zone",
+  "kind": "amenity=nightclub",
+  "town": "",
+  "lat": 36.0580878,
+  "lon": -79.8428753
+ },
+ {
+  "site": "bobopoke.com",
+  "url": "https://bobopoke.com/",
+  "name": "Bobo Cafe",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0956778,
+  "lon": -79.8178441
+ },
+ {
+  "site": "upperdecknc.com",
+  "url": "https://upperdecknc.com/",
+  "name": "The Upper Deck",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0685057,
+  "lon": -79.8052717
+ },
+ {
+  "site": "santikos.com",
+  "url": "https://www.santikos.com/greensboro/amstar-four-seasons-station/theater-info",
+  "name": "AmStar Four Seasons Station",
+  "kind": "amenity=cinema",
+  "town": "",
+  "lat": 36.037115,
+  "lon": -79.843791
+ },
+ {
+  "site": "mikesvegan.com",
+  "url": "https://www.mikesvegan.com/",
+  "name": "Mike's Vegan Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0553013,
+  "lon": -79.8308231
+ },
+ {
+  "site": "odenbrewing.com",
+  "url": "https://odenbrewing.com/",
+  "name": "Oden Brewing Company",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0640731,
+  "lon": -79.8034992
+ },
+ {
+  "site": "gamingundergroundllc.com",
+  "url": "https://www.gamingundergroundllc.com/",
+  "name": "Gaming Underground, LLC",
+  "kind": "shop=games",
+  "town": "",
+  "lat": 35.9177211,
+  "lon": -79.9758801
+ },
+ {
+  "site": "mrkirinjapanesekitchen.com",
+  "url": "https://mrkirinjapanesekitchen.com/",
+  "name": "Mr. Kirin Japanese Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1167191,
+  "lon": -79.8285843
+ },
+ {
+  "site": "hobagreensboro.com",
+  "url": "https://www.hobagreensboro.com/",
+  "name": "Hoba Sushi & Hibachi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0028465,
+  "lon": -79.7935971
+ },
+ {
+  "site": "meltgso.com",
+  "url": "https://www.meltgso.com/",
+  "name": "Melt Kitchen and Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1274269,
+  "lon": -79.860332
+ },
+ {
+  "site": "osteriagso.com",
+  "url": "https://www.osteriagso.com/",
+  "name": "Osteria",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0893422,
+  "lon": -79.8130599
+ },
+ {
+  "site": "aladdinsshawarmashack.com",
+  "url": "https://aladdinsshawarmashack.com/",
+  "name": "Aladdin's Shawarma",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0682055,
+  "lon": -79.8776959
+ },
+ {
+  "site": "flamebroilerusa.com",
+  "url": "https://flamebroilerusa.com/locations/nc/greensboro/3606-h-north-elm-street",
+  "name": "Flame Broiler",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1332521,
+  "lon": -79.7971117
+ },
+ {
+  "site": "greensboroprojectspace.com",
+  "url": "https://www.greensboroprojectspace.com/",
+  "name": "Greensboro Project Space",
+  "kind": "tourism=gallery",
+  "town": "",
+  "lat": 36.0715965,
+  "lon": -79.7898787
+ },
+ {
+  "site": "yamatonc.com",
+  "url": "https://www.yamatonc.com/",
+  "name": "Yamato",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0350849,
+  "lon": -79.9597218
+ },
+ {
+  "site": "thepodiumhp.com",
+  "url": "https://thepodiumhp.com/",
+  "name": "The Podium",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0342537,
+  "lon": -79.9604878
+ },
+ {
+  "site": "chwinery.com",
+  "url": "https://chwinery.com/locations/greensboro-nc",
+  "name": "Cooper's Hawk",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.085605,
+  "lon": -79.8314282
+ },
+ {
+  "site": "brewed-bottled.com",
+  "url": "https://brewed-bottled.com/",
+  "name": "Brewed & Bottled",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.126969,
+  "lon": -79.8327128
+ },
+ {
+  "site": "harboronecatering.godaddysites.com",
+  "url": "https://harboronecatering.godaddysites.com/",
+  "name": "Harbor One",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 35.9643697,
+  "lon": -80.0110953
+ },
+ {
+  "site": "kimskafe.square.site",
+  "url": "https://kimskafe.square.site/",
+  "name": "Kim's Kafe",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0858629,
+  "lon": -79.8874695
+ },
+ {
+  "site": "mediterraneopizza.com",
+  "url": "https://mediterraneopizza.com/",
+  "name": "Mediterraneo",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1308507,
+  "lon": -79.7934935
+ },
+ {
+  "site": "guisadosgreensboro.com",
+  "url": "https://guisadosgreensboro.com/",
+  "name": "Guisados Homestyle Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0770273,
+  "lon": -79.8940175
+ },
+ {
+  "site": "interactiveresourcecenter.org",
+  "url": "https://www.interactiveresourcecenter.org/",
+  "name": "Interactive Resource Center",
+  "kind": "amenity=community_centre",
+  "town": "",
+  "lat": 36.0703331,
+  "lon": -79.7841843
+ },
+ {
+  "site": "theabbeytaphouse.com",
+  "url": "https://www.theabbeytaphouse.com/",
+  "name": "The Abbey Taphouse",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 36.0710433,
+  "lon": -79.786139
+ },
+ {
+  "site": "asahigreensboro.com",
+  "url": "https://www.asahigreensboro.com/",
+  "name": "Asahi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0704538,
+  "lon": -79.8595915
+ },
+ {
+  "site": "kerseyvalley.com",
+  "url": "https://kerseyvalley.com/",
+  "name": "Kersey Valley Attractions",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 35.9301757,
+  "lon": -79.935757
+ },
+ {
+  "site": "themarisol.com",
+  "url": "https://www.themarisol.com/",
+  "name": "Marisol",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0115382,
+  "lon": -79.9007032
+ },
+ {
+  "site": "giovannisnc.com",
+  "url": "https://giovannisnc.com/",
+  "name": "Giovanni's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0112489,
+  "lon": -79.8994934
+ },
+ {
+  "site": "mamapordiosnc.com",
+  "url": "https://mamapordiosnc.com/",
+  "name": "Mama Por Dios",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0853102,
+  "lon": -79.8062735
+ },
+ {
+  "site": "mainevent.com",
+  "url": "https://www.mainevent.com/locations/north-carolina/greensboro/",
+  "name": "Main Event",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0650508,
+  "lon": -79.9034935
+ },
+ {
+  "site": "gsocomplex.com",
+  "url": "https://www.gsocomplex.com/venues/detail/piedmont-hall",
+  "name": "Piedmont Hall",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0561428,
+  "lon": -79.8294314
+ },
+ {
+  "site": "mizumihibachi.com",
+  "url": "https://www.mizumihibachi.com/",
+  "name": "Mizumi Hibachi and Sushi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1013263,
+  "lon": -79.7849473
+ },
+ {
+  "site": "cafepasta.com",
+  "url": "https://cafepasta.com/",
+  "name": "Cafe Pasta & Grille",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1013698,
+  "lon": -79.785345
+ },
+ {
+  "site": "theoutwest.com",
+  "url": "https://www.theoutwest.com/",
+  "name": "Out West",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0988689,
+  "lon": -80.0604334
+ },
+ {
+  "site": "mclaurinfarms.com",
+  "url": "https://mclaurinfarms.com/",
+  "name": "McLaurin Farms",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.1966079,
+  "lon": -79.7875017
+ },
+ {
+  "site": "mrtokyojapanese.com",
+  "url": "https://www.mrtokyojapanese.com/",
+  "name": "Mr. Tokyo",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0472677,
+  "lon": -79.8362742
+ },
+ {
+  "site": "sushikingdomnc.com",
+  "url": "https://www.sushikingdomnc.com/",
+  "name": "Sushi Kingdom",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0377408,
+  "lon": -79.9617799
+ },
+ {
+  "site": "noorgso.com",
+  "url": "https://noorgso.com/",
+  "name": "Noor Kitchen & Cocktails",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0593942,
+  "lon": -79.8911599
+ },
+ {
+  "site": "onewokgreensboronc.com",
+  "url": "https://www.onewokgreensboronc.com/",
+  "name": "One Wok Chinese Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0873919,
+  "lon": -79.8896458
+ },
+ {
+  "site": "empanadagrill.com",
+  "url": "https://empanadagrill.com/",
+  "name": "Empanada Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1253912,
+  "lon": -79.9064708
+ },
+ {
+  "site": "luxesoulfoodnc.com",
+  "url": "https://www.luxesoulfoodnc.com/",
+  "name": "Luxe Soulfood & Cocktails",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0779697,
+  "lon": -79.7901812
+ },
+ {
+  "site": "913whiskeybar.com",
+  "url": "https://www.913whiskeybar.com/",
+  "name": "913 Whiskey Bar & Southern Kitchen",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0632283,
+  "lon": -79.8236325
+ },
+ {
+  "site": "neighborsgso.com",
+  "url": "https://neighborsgso.com/",
+  "name": "Neighbors",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0788494,
+  "lon": -79.7929682
+ },
+ {
+  "site": "backtablegso.com",
+  "url": "https://backtablegso.com/",
+  "name": "Back Table",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0626924,
+  "lon": -79.7917182
+ },
+ {
+  "site": "tastingroomgso.com",
+  "url": "https://www.tastingroomgso.com/",
+  "name": "Tasting Room",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0635491,
+  "lon": -79.823585
+ },
+ {
+  "site": "tasteoftroygrille.com",
+  "url": "https://www.tasteoftroygrille.com/",
+  "name": "Taste of Troy Grille",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0399785,
+  "lon": -79.9210926
+ },
+ {
+  "site": "shukkranaa.com",
+  "url": "https://shukkranaa.com/",
+  "name": "Shukkranaa Indian Cuisine",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0705379,
+  "lon": -79.9580938
+ },
+ {
+  "site": "33andelmcoffeehouse.com",
+  "url": "https://33andelmcoffeehouse.com/",
+  "name": "33 & Elm Coffee House",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0635981,
+  "lon": -79.8070257
+ },
+ {
+  "site": "smithhollowfarm.com",
+  "url": "https://www.smithhollowfarm.com/",
+  "name": "Smith Hollow Farm",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0962553,
+  "lon": -80.1138047
+ },
+ {
+  "site": "bejtaspizza.com",
+  "url": "https://www.bejtaspizza.com/",
+  "name": "Bejta's Pizza and Subs",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0871378,
+  "lon": -79.7281921
+ },
+ {
+  "site": "bitterssocial.com",
+  "url": "https://bitterssocial.com/",
+  "name": "Bitters Social House",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1013594,
+  "lon": -79.7850778
+ },
+ {
+  "site": "creekstonebarandgrille.com",
+  "url": "https://creekstonebarandgrille.com/",
+  "name": "Creek Stone Bar & Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0563715,
+  "lon": -79.89622
+ },
+ {
+  "site": "greensboro.chemistrynightclub.com",
+  "url": "https://greensboro.chemistrynightclub.com/",
+  "name": "Chemistry Nightclub",
+  "kind": "amenity=nightclub",
+  "town": "",
+  "lat": 36.0630182,
+  "lon": -79.8404989
+ },
+ {
+  "site": "gyu-kaku.com",
+  "url": "https://www.gyu-kaku.com/greensboro/",
+  "name": "Gyu-Kaku",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1368152,
+  "lon": -79.8586113
+ },
+ {
+  "site": "greensborocc.org",
+  "url": "https://greensborocc.org/",
+  "name": "Greensboro Country Club",
+  "kind": "club=sport",
+  "town": "",
+  "lat": 36.0974028,
+  "lon": -79.7957621
+ },
+ {
+  "site": "parteeshack.com",
+  "url": "https://parteeshack.com/greensboro/",
+  "name": "ParTee Shack",
+  "kind": "leisure=amusement_arcade",
+  "town": "",
+  "lat": 36.0083454,
+  "lon": -79.8384299
+ },
+ {
+  "site": "akokocafe.com",
+  "url": "https://www.akokocafe.com/",
+  "name": "Akoko",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0365135,
+  "lon": -79.8567733
+ },
+ {
+  "site": "newarrivalsinstitute.org",
+  "url": "https://newarrivalsinstitute.org/",
+  "name": "New Arrivals Institute",
+  "kind": "amenity=community_centre",
+  "town": "",
+  "lat": 36.0751912,
+  "lon": -79.8306122
+ },
+ {
+  "site": "bonniestavern.com",
+  "url": "https://bonniestavern.com/",
+  "name": "Bonnie's Tavern",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0731392,
+  "lon": -79.7987918
+ },
+ {
+  "site": "stokeridgetavern.com",
+  "url": "https://stokeridgetavern.com/",
+  "name": "StokeRidge Tavern & Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.2106937,
+  "lon": -79.9902887
+ },
+ {
+  "site": "reservingroyalty.com",
+  "url": "https://www.reservingroyalty.com/",
+  "name": "Reserving Royalty",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0281924,
+  "lon": -79.9676401
+ },
+ {
+  "site": "sweetdoughbakeshop.com",
+  "url": "https://www.sweetdoughbakeshop.com/",
+  "name": "Sweet Dough Coffee & Bake Shop",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.199415,
+  "lon": -79.8451982
+ },
+ {
+  "site": "rainbowmagicalpacafarm.com",
+  "url": "https://www.rainbowmagicalpacafarm.com/",
+  "name": "Rainbow Magic Alpaca Farm",
+  "kind": "tourism=zoo",
+  "town": "",
+  "lat": 36.1353554,
+  "lon": -79.8949729
+ },
+ {
+  "site": "casa-vallarta-mexican-and-seafood-grill.menu-world.com",
+  "url": "https://casa-vallarta-mexican-and-seafood-grill.menu-world.com/",
+  "name": "Casa Vallarta Mexican and Seafood Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1430437,
+  "lon": -79.8673483
+ },
+ {
+  "site": "greensboro-music.com",
+  "url": "https://www.greensboro-music.com/",
+  "name": "Greensboro Music Company",
+  "kind": "shop=music",
+  "town": "",
+  "lat": 36.0777748,
+  "lon": -79.790914
+ },
+ {
+  "site": "therhinogreensboro.com",
+  "url": "https://therhinogreensboro.com/",
+  "name": "Rhino Club",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0696873,
+  "lon": -79.7915011
+ },
+ {
+  "site": "idiotboxers.com",
+  "url": "https://www.idiotboxers.com/",
+  "name": "The Idiot Box Comedy Club",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0780777,
+  "lon": -79.7913371
+ },
+ {
+  "site": "vybezkitchen.com",
+  "url": "https://vybezkitchen.com/",
+  "name": "Vybez Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0961436,
+  "lon": -79.7436374
+ },
+ {
+  "site": "hickorytreebbq.com",
+  "url": "https://www.hickorytreebbq.com/",
+  "name": "Hickory Tree Turkey BBQ",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0206711,
+  "lon": -79.8044547
+ },
+ {
+  "site": "whiskeychasersgso.com",
+  "url": "https://whiskeychasersgso.com/",
+  "name": "Whiskey Chasers",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0683021,
+  "lon": -79.79077
+ },
+ {
+  "site": "littletokyonc.com",
+  "url": "http://littletokyonc.com/",
+  "name": "Little Tokyo",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0397129,
+  "lon": -79.960444
+ },
+ {
+  "site": "easylikesundaygreensboro.com",
+  "url": "https://easylikesundaygreensboro.com/",
+  "name": "Easy Like Sunday",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0855222,
+  "lon": -79.8050113
+ },
+ {
+  "site": "vpa.uncg.edu",
+  "url": "https://vpa.uncg.edu/theatre/productions/",
+  "name": "School of Theatre",
+  "kind": "amenity=theatre",
+  "town": "",
+  "lat": 36.0673263,
+  "lon": -79.8061506
+ },
+ {
+  "site": "fujisushi.uorder.io",
+  "url": "https://fujisushi.uorder.io/",
+  "name": "Fuji Sushi Hibachi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1311565,
+  "lon": -79.7970066
+ },
+ {
+  "site": "thepyrle.com",
+  "url": "https://www.thepyrle.com/",
+  "name": "The Pyrle",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0706251,
+  "lon": -79.7907606
+ },
+ {
+  "site": "ajifusion.com",
+  "url": "https://ajifusion.com/",
+  "name": "Aji Fusion",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0919034,
+  "lon": -79.8129411
+ },
+ {
+  "site": "kazokuuncg.com",
+  "url": "https://kazokuuncg.com/",
+  "name": "Kazoku Sushi & Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0684192,
+  "lon": -79.8052674
+ },
+ {
+  "site": "pangaeabistro.com",
+  "url": "https://pangaeabistro.com/",
+  "name": "Pangaea Bistro & Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0707292,
+  "lon": -79.7906858
+ },
+ {
+  "site": "themarshallmusegallery.com",
+  "url": "https://www.themarshallmusegallery.com/",
+  "name": "The Marshall Muse Gallery",
+  "kind": "tourism=gallery",
+  "town": "",
+  "lat": 36.0776407,
+  "lon": -79.7867043
+ },
+ {
+  "site": "demeter-wine.com",
+  "url": "https://www.demeter-wine.com/",
+  "name": "Demeter",
+  "kind": "shop=wine",
+  "town": "",
+  "lat": 36.0757072,
+  "lon": -79.8000465
+ },
+ {
+  "site": "zetowines.com",
+  "url": "https://www.zetowines.com/",
+  "name": "Zeto Wine Shop",
+  "kind": "shop=wine",
+  "town": "",
+  "lat": 36.0766077,
+  "lon": -79.7926306
+ },
+ {
+  "site": "dajerkmachine.com",
+  "url": "https://dajerkmachine.com/",
+  "name": "Da'Jerk Machine",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1223514,
+  "lon": -79.7942237
+ },
+ {
+  "site": "miambreakfasthouse.com",
+  "url": "https://www.miambreakfasthouse.com/miamgreensboro",
+  "name": "Miam Breakfast House",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1010474,
+  "lon": -79.8190194
+ },
+ {
+  "site": "bellaciao-gso.com",
+  "url": "https://www.bellaciao-gso.com/",
+  "name": "Bella Ciao",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0612283,
+  "lon": -79.8538781
+ },
+ {
+  "site": "bobabeenc.com",
+  "url": "https://www.bobabeenc.com/",
+  "name": "Boba Bee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0681834,
+  "lon": -79.805844
+ },
+ {
+  "site": "hibachibubble.com",
+  "url": "https://hibachibubble.com/",
+  "name": "Hibachi Grill & Bubble Tea",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.04582,
+  "lon": -79.9281224
+ },
+ {
+  "site": "uptowncharlies.com",
+  "url": "https://uptowncharlies.com/",
+  "name": "Uptown Charlie's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.217253,
+  "lon": -79.7860441
+ },
+ {
+  "site": "hole19craftkitchensportsbar.com",
+  "url": "https://hole19craftkitchensportsbar.com/",
+  "name": "Hole 19 Craft Kitchen Sports Bar",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1334734,
+  "lon": -79.7971205
+ },
+ {
+  "site": "studio503gso.com",
+  "url": "https://www.studio503gso.com/",
+  "name": "Studio 503",
+  "kind": "amenity=arts_centre",
+  "town": "",
+  "lat": 36.0702758,
+  "lon": -79.7823597
+ },
+ {
+  "site": "205collaborative.org",
+  "url": "https://www.205collaborative.org/",
+  "name": "205 Collaborative",
+  "kind": "amenity=arts_centre",
+  "town": "",
+  "lat": 36.0710758,
+  "lon": -79.7851852
+ },
+ {
+  "site": "nhfarmgso.com",
+  "url": "https://www.nhfarmgso.com/",
+  "name": "NH Farm",
+  "kind": "tourism=zoo",
+  "town": "",
+  "lat": 36.0591928,
+  "lon": -79.7327984
+ },
+ {
+  "site": "browngardiner.com",
+  "url": "http://browngardiner.com/",
+  "name": "Brown-Gardiner",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1018622,
+  "lon": -79.7882886
+ },
+ {
+  "site": "foundryartstudios.com",
+  "url": "https://www.foundryartstudios.com/",
+  "name": "Foundry Studios & Gallery",
+  "kind": "amenity=studio",
+  "town": "",
+  "lat": 36.066822,
+  "lon": -79.7955593
+ },
+ {
+  "site": "onestepfurther.com",
+  "url": "https://www.onestepfurther.com/",
+  "name": "One Step Further",
+  "kind": "amenity=social_centre",
+  "town": "",
+  "lat": 36.0668417,
+  "lon": -79.7960255
+ },
+ {
+  "site": "muddlecocktails.com",
+  "url": "https://www.muddlecocktails.com/",
+  "name": "Muddle",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0656974,
+  "lon": -79.7906115
+ },
+ {
+  "site": "terminaltap.com",
+  "url": "http://terminaltap.com/",
+  "name": "Terminal Tap",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1055689,
+  "lon": -79.8186585
+ },
+ {
+  "site": "siplabnc.com",
+  "url": "https://www.siplabnc.com/",
+  "name": "SIP LAB",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0893647,
+  "lon": -79.8103842
+ },
+ {
+  "site": "belovedcommunitycenter.org",
+  "url": "https://belovedcommunitycenter.org/",
+  "name": "Beloved Community Center",
+  "kind": "amenity=community_centre",
+  "town": "",
+  "lat": 36.0663264,
+  "lon": -79.7889797
+ },
+ {
+  "site": "pleasantneighbors.com",
+  "url": "https://pleasantneighbors.com/",
+  "name": "Pleasant Neighbors",
+  "kind": "shop=wine",
+  "town": "",
+  "lat": 35.966628,
+  "lon": -79.7642435
+ },
+ {
+  "site": "42-fry.com",
+  "url": "https://42-fry.com/",
+  "name": "42 Fry",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0631336,
+  "lon": -79.8037983
+ },
+ {
+  "site": "nagoyajapanrestaurant.com",
+  "url": "https://nagoyajapanrestaurant.com/",
+  "name": "Nagoya Japan",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1251825,
+  "lon": -79.9046807
+ },
+ {
+  "site": "bouldershp.com",
+  "url": "https://bouldershp.com/",
+  "name": "Boulder's Bar & Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0417718,
+  "lon": -79.9611162
+ },
+ {
+  "site": "tokyoexpressgreensboro.com",
+  "url": "https://www.tokyoexpressgreensboro.com/",
+  "name": "Tokyo Express",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1338534,
+  "lon": -79.8550833
+ },
+ {
+  "site": "crustncraft.toast.site",
+  "url": "https://crustncraft.toast.site/",
+  "name": "Crust & Craft",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0917898,
+  "lon": -79.8146163
+ },
+ {
+  "site": "greensboro-nc.gov",
+  "url": "https://www.greensboro-nc.gov/departments/parks-recreation/recreation-centers/lindley-center",
+  "name": "Lindley Community Recreation Center",
+  "kind": "amenity=community_centre",
+  "town": "",
+  "lat": 36.065308,
+  "lon": -79.8419314
+ },
+ {
+  "site": "mannysuniversalcafe.com",
+  "url": "https://www.mannysuniversalcafe.com/",
+  "name": "Manny's Cafe & Smoothies",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0662407,
+  "lon": -79.7875334
+ },
+ {
+  "site": "pilgrimpro.com",
+  "url": "https://www.pilgrimpro.com/",
+  "name": "Pilgrimage Professional Development Group",
+  "kind": "amenity=social_centre",
+  "town": "",
+  "lat": 36.0658474,
+  "lon": -79.7882581
+ },
+ {
+  "site": "littlepolisplay.com",
+  "url": "https://www.littlepolisplay.com/",
+  "name": "Little Poli's Playroom & Boutique",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0706413,
+  "lon": -79.7902498
+ },
+ {
+  "site": "proxy-gallery.com",
+  "url": "https://www.proxy-gallery.com/",
+  "name": "Proxy Gallery",
+  "kind": "tourism=gallery",
+  "town": "",
+  "lat": 36.0686561,
+  "lon": -79.7891575
+ },
+ {
+  "site": "butcherbarnc.com",
+  "url": "https://butcherbarnc.com/",
+  "name": "Battleground Butcher Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0805951,
+  "lon": -79.80083
+ },
+ {
+  "site": "mylegion.org",
+  "url": "https://mylegion.org/personifyebusiness/Post-Detail?@IP_IDENTITY_MCID=00036038600L",
+  "name": "American Legion Hall",
+  "kind": "amenity=social_centre",
+  "town": "",
+  "lat": 36.1069176,
+  "lon": -79.774099
+ },
+ {
+  "site": "locations.7brew.com",
+  "url": "https://locations.7brew.com/nc/greensboro/2420-battleground-avenue",
+  "name": "7 Brew",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.1043132,
+  "lon": -79.8248395
+ },
+ {
+  "site": "chophouze.com",
+  "url": "https://www.chophouze.com/",
+  "name": "Chophouze Studios",
+  "kind": "amenity=studio",
+  "town": "Greensboro",
+  "lat": 36.0591864,
+  "lon": -79.8231735
+ },
+ {
+  "site": "funderburkssoulfood.biz",
+  "url": "https://www.funderburkssoulfood.biz/",
+  "name": "Funderburk's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1141131,
+  "lon": -79.7797171
+ },
+ {
+  "site": "hendrxxbleu.com",
+  "url": "https://www.hendrxxbleu.com/",
+  "name": "Hendrxx Bleu",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1052977,
+  "lon": -79.8245784
+ },
+ {
+  "site": "pressccc.com",
+  "url": "https://pressccc.com/",
+  "name": "Press",
+  "kind": "amenity=cafe",
+  "town": "Graham",
+  "lat": 36.0704275,
+  "lon": -79.4001433
+ },
+ {
+  "site": "adamsfarm.bluerockpizzatap.com",
+  "url": "https://adamsfarm.bluerockpizzatap.com/",
+  "name": "Blue Rock Pizza & Tap",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.016787,
+  "lon": -79.8967837
+ },
+ {
+  "site": "letsgameon.com",
+  "url": "https://letsgameon.com/",
+  "name": "Game On",
+  "kind": "leisure=amusement_arcade",
+  "town": "",
+  "lat": 36.1142491,
+  "lon": -80.0596868
+ },
+ {
+  "site": "southeastswimclub.org",
+  "url": "https://southeastswimclub.org/",
+  "name": "Southeast Swim Club",
+  "kind": "club=sport",
+  "town": "",
+  "lat": 35.9819389,
+  "lon": -79.6968179
+ },
+ {
+  "site": "meridianconvention.com",
+  "url": "https://meridianconvention.com/",
+  "name": "Meridian Convention Center",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0406272,
+  "lon": -79.7993702
+ },
+ {
+  "site": "breakoutgames.com",
+  "url": "https://breakoutgames.com/greensboro",
+  "name": "Breakout Games",
+  "kind": "leisure=escape_game",
+  "town": "",
+  "lat": 36.06155,
+  "lon": -79.8825386
+ },
+ {
+  "site": "hangar1819.com",
+  "url": "https://hangar1819.com",
+  "name": "Hangar 1819",
+  "kind": "amenity=events_venue",
+  "town": "Greensboro",
+  "lat": 36.063348,
+  "lon": -79.8225676
+ },
+ {
+  "site": "guilfordnative.com",
+  "url": "https://www.guilfordnative.com/gnaa-art-gallery",
+  "name": "Guilford Native American Art Gallery",
+  "kind": "tourism=gallery",
+  "town": "",
+  "lat": 36.0739499,
+  "lon": -79.7882523
+ },
+ {
+  "site": "cable8.net",
+  "url": "https://cable8.net/",
+  "name": "Greensboro Community TV",
+  "kind": "amenity=studio",
+  "town": "",
+  "lat": 36.0736521,
+  "lon": -79.7884673
+ },
+ {
+  "site": "greenhillnc.org",
+  "url": "https://www.greenhillnc.org/",
+  "name": "GreenHill Center for NC Art",
+  "kind": "tourism=gallery",
+  "town": "",
+  "lat": 36.0741278,
+  "lon": -79.7883855
+ },
+ {
+  "site": "artalliancegso.org",
+  "url": "https://www.artalliancegso.org/",
+  "name": "Art Alliance",
+  "kind": "amenity=arts_centre",
+  "town": "",
+  "lat": 36.0739841,
+  "lon": -79.7881454
+ },
+ {
+  "site": "mycvagreensboro.org",
+  "url": "https://www.mycvagreensboro.org/",
+  "name": "Center for Visual Arts",
+  "kind": "amenity=arts_centre",
+  "town": "",
+  "lat": 36.0740973,
+  "lon": -79.788223
+ },
+ {
+  "site": "africanamericanatelier.org",
+  "url": "https://www.africanamericanatelier.org/",
+  "name": "African American Atelier",
+  "kind": "tourism=gallery",
+  "town": "",
+  "lat": 36.0738619,
+  "lon": -79.7882588
+ },
+ {
+  "site": "lostarkvideogames.com",
+  "url": "https://lostarkvideogames.com/arcadiamanor/",
+  "name": "Arcadia Manor",
+  "kind": "leisure=amusement_arcade",
+  "town": "",
+  "lat": 36.0635313,
+  "lon": -79.8195092
+ },
+ {
+  "site": "kravekava.com",
+  "url": "https://www.kravekava.com/",
+  "name": "Krave Kava Bar",
+  "kind": "amenity=bar",
+  "town": "Greensboro",
+  "lat": 36.0695149,
+  "lon": -79.792241
+ },
+ {
+  "site": "inkagrill.pe",
+  "url": "https://www.inkagrill.pe/",
+  "name": "Inka Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0710804,
+  "lon": -79.7906159
+ },
+ {
+  "site": "eatatcrafted.com",
+  "url": "http://www.eatatcrafted.com",
+  "name": "Crafted: The Art of the Taco",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0709217,
+  "lon": -79.7906289
+ },
+ {
+  "site": "locations.modpizza.com",
+  "url": "https://locations.modpizza.com/usa/nc/burlington/2760-s.-church-st",
+  "name": "MOD Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0803482,
+  "lon": -79.486353
+ },
+ {
+  "site": "obriengallery.com",
+  "url": "https://www.obriengallery.com/",
+  "name": "O'Brien Art Gallery",
+  "kind": "tourism=gallery",
+  "town": "",
+  "lat": 36.080721,
+  "lon": -79.7937931
+ },
+ {
+  "site": "solotaco.com",
+  "url": "https://www.solotaco.com/",
+  "name": "Solo Taco",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0992994,
+  "lon": -79.7764106
+ },
+ {
+  "site": "sheebarestaurant.com",
+  "url": "https://sheebarestaurant.com/",
+  "name": "Sheeba",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0694741,
+  "lon": -79.8789989
+ },
+ {
+  "site": "toastnc.com",
+  "url": "https://www.toastnc.com/",
+  "name": "Toast Bar & Grille",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0670373,
+  "lon": -79.7922184
+ },
+ {
+  "site": "marriott.com",
+  "url": "https://www.marriott.com/en-us/hotels/gsodt-marriott-greensboro-downtown/dining/#bistro-40",
+  "name": "Bistro 40",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0762488,
+  "lon": -79.790441
+ },
+ {
+  "site": "luigistogo.com",
+  "url": "https://www.luigistogo.com/",
+  "name": "Luigi's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1992177,
+  "lon": -79.846053
+ },
+ {
+  "site": "riosummerfield.com",
+  "url": "https://www.riosummerfield.com/",
+  "name": "Rio Grande",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1991921,
+  "lon": -79.8463371
+ },
+ {
+  "site": "hilton.com",
+  "url": "https://www.hilton.com/en/hotels/gsphpdt-doubletree-greensboro/dining/",
+  "name": "Gate City Sports Grille",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.046167,
+  "lon": -79.8395249
+ },
+ {
+  "site": "ihg.com",
+  "url": "https://www.ihg.com/holidayinn/hotels/us/en/greensboro/gsohi/hoteldetail/dining",
+  "name": "JK'S Bar and Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0478491,
+  "lon": -79.8349637
+ },
+ {
+  "site": "glondashomestyle.com",
+  "url": "https://glondashomestyle.com/",
+  "name": "Glonda's Homestyle",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0702069,
+  "lon": -79.8582706
+ },
+ {
+  "site": "clubhousegso.com",
+  "url": "https://www.clubhousegso.com/",
+  "name": "Clubhouse",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1311224,
+  "lon": -79.7939658
+ },
+ {
+  "site": "garagetaverngso.com",
+  "url": "https://garagetaverngso.com/",
+  "name": "Garage Tavern",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0694762,
+  "lon": -79.8814212
+ },
+ {
+  "site": "statestreetwinecompany.godaddysites.com",
+  "url": "https://statestreetwinecompany.godaddysites.com/",
+  "name": "State Street Wine Company",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1010804,
+  "lon": -79.7846678
+ },
+ {
+  "site": "dutchbros.com",
+  "url": "https://www.dutchbros.com/locations/nc/greensboro/1405-sunset-dr",
+  "name": "Dutch Bros. Coffee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0947344,
+  "lon": -79.8151663
+ },
+ {
+  "site": "unfetteredbooks.com",
+  "url": "https://www.unfetteredbooks.com/",
+  "name": "Unfettered Books",
+  "kind": "shop=books",
+  "town": "",
+  "lat": 36.0687192,
+  "lon": -79.789143
+ },
+ {
+  "site": "coffeecameras.com",
+  "url": "https://coffeecameras.com/",
+  "name": "Coffee. Cameras. Creators",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0767321,
+  "lon": -79.787023
+ },
+ {
+  "site": "kapadokiagrill.com",
+  "url": "https://kapadokiagrill.com/kapadokiagrillmediterraneanturkish",
+  "name": "Kapadokia Grill Mediterranean Turkish",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0134783,
+  "lon": -79.8987604
+ },
+ {
+  "site": "bellemeadebistro.com",
+  "url": "https://bellemeadebistro.com/",
+  "name": "Bellemeade Bistro",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0755354,
+  "lon": -79.7909565
+ },
+ {
+  "site": "wasabicafe77.com",
+  "url": "https://www.wasabicafe77.com/",
+  "name": "Wasabi Cafe 77",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0539251,
+  "lon": -79.8324759
+ },
+ {
+  "site": "breakfastbrunchgso.com",
+  "url": "https://breakfastbrunchgso.com/",
+  "name": "Breakfast Brunch",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0308034,
+  "lon": -79.8659017
+ },
+ {
+  "site": "parisbanhmigso.com",
+  "url": "https://www.parisbanhmigso.com/",
+  "name": "Paris Bánh Mì",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0518856,
+  "lon": -79.8325913
+ },
+ {
+  "site": "littlefootmatcha.com",
+  "url": "https://littlefootmatcha.com/",
+  "name": "Littleftoot Matcha Cafe",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0629166,
+  "lon": -79.8093858
+ },
+ {
+  "site": "jerrysretailstores.com",
+  "url": "https://www.jerrysretailstores.com/",
+  "name": "Jerry's Artarama",
+  "kind": "shop=art",
+  "town": "",
+  "lat": 36.0329929,
+  "lon": -79.8076591
+ },
+ {
+  "site": "jimnnicks.com",
+  "url": "https://www.jimnnicks.com/locations/nc/high-point/4013-andres-avenue",
+  "name": "Jim 'N Nick's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0320466,
+  "lon": -79.9570076
+ },
+ {
+  "site": "norushlifestyle.com",
+  "url": "https://www.norushlifestyle.com/",
+  "name": "No Rush",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0736559,
+  "lon": -79.7868921
+ },
+ {
+  "site": "grazecraze.com",
+  "url": "https://www.grazecraze.com/locations/greensboro-nc",
+  "name": "Graze Craze",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0902786,
+  "lon": -79.810444
+ },
+ {
+  "site": "wanderlustboardsnc.com",
+  "url": "https://www.wanderlustboardsnc.com/",
+  "name": "Wanderlust Boards",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0667565,
+  "lon": -79.7903876
+ },
+ {
+  "site": "amigosrestaurantcantinagreensboro.toast.site",
+  "url": "https://amigosrestaurantcantinagreensboro.toast.site/",
+  "name": "Amigos Restaurant & Cantina",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 35.9743453,
+  "lon": -79.7124773
+ },
+ {
+  "site": "pokeonenc.com",
+  "url": "https://www.pokeonenc.com/",
+  "name": "Poke one",
+  "kind": "amenity=restaurant",
+  "town": "Jamestown",
+  "lat": 36.0446699,
+  "lon": -79.9240209
+ },
+ {
+  "site": "greensboroscience.org",
+  "url": "https://www.greensboroscience.org/experience/skywild/",
+  "name": "SKYWILD",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.1310238,
+  "lon": -79.8331336
+ },
+ {
+  "site": "cagneyskitchen.com",
+  "url": "https://www.cagneyskitchen.com/greensboro",
+  "name": "Cagney's Kitchen & Pizzeria",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0855851,
+  "lon": -79.9300619
+ },
+ {
+  "site": "epicchophouse.com",
+  "url": "https://epicchophouse.com/greensboro-location/",
+  "name": "Epic Chophouse",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1317168,
+  "lon": -79.7941663
+ },
+ {
+  "site": "acropolisrestaurantgreensboro.com",
+  "url": "https://acropolisrestaurantgreensboro.com/",
+  "name": "Acropolis",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0774817,
+  "lon": -79.7935793
+ },
+ {
+  "site": "fullmoonoysterbar.com",
+  "url": "https://www.fullmoonoysterbar.com/",
+  "name": "The Full Moon Oyster Bar",
+  "kind": "amenity=restaurant",
+  "town": "Jamestown",
+  "lat": 35.9938561,
+  "lon": -79.9356669
+ },
+ {
+  "site": "amitybar.com",
+  "url": "https://amitybar.com/",
+  "name": "Amity",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.0651009,
+  "lon": -79.7934467
+ },
+ {
+  "site": "revolutionmillgreensboro.com",
+  "url": "https://revolutionmillgreensboro.com/history-gallery/",
+  "name": "The Fabric of Memory",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 36.0989989,
+  "lon": -79.7778586
+ },
+ {
+  "site": "calibers.net",
+  "url": "https://calibers.net/locations/greensboro/",
+  "name": "Calibers",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.0832107,
+  "lon": -79.9288152
+ },
+ {
+  "site": "summerfieldfarms.com",
+  "url": "https://summerfieldfarms.com/weddings-and-events/barn-wedding-venue-nc/",
+  "name": "Summerfield Farms",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.1916448,
+  "lon": -79.9052914
+ },
+ {
+  "site": "leesbrasstaps.com",
+  "url": "https://www.leesbrasstaps.com/",
+  "name": "Lee's Brass Taps",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1058151,
+  "lon": -79.8255653
+ },
+ {
+  "site": "thevelvetpour.org",
+  "url": "https://www.thevelvetpour.org/",
+  "name": "The Velvet Pour Express",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.0915123,
+  "lon": -79.8140732
+ },
+ {
+  "site": "lospatronesnc.com",
+  "url": "https://lospatronesnc.com/",
+  "name": "Los Patrones Mexican Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0170298,
+  "lon": -79.8980622
+ },
+ {
+  "site": "trattoriaitalians.com",
+  "url": "https://trattoriaitalians.com/",
+  "name": "Trattoria Italia",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1279083,
+  "lon": -79.9328763
+ },
+ {
+  "site": "elmandbain.com",
+  "url": "https://www.elmandbain.com/",
+  "name": "Elm & Bain",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0651777,
+  "lon": -79.7910509
+ },
+ {
+  "site": "wineanddesign.com",
+  "url": "https://www.wineanddesign.com/greensboro-nc/",
+  "name": "Wine & Design",
+  "kind": "shop=craft",
+  "town": "",
+  "lat": 36.093385,
+  "lon": -79.8132605
+ },
+ {
+  "site": "themovegso.com",
+  "url": "https://www.themovegso.com/",
+  "name": "THE MOVE",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0665137,
+  "lon": -79.7905369
+ },
+ {
+  "site": "womenoftheshoahjp.com",
+  "url": "https://www.womenoftheshoahjp.com/",
+  "name": "Women of the Shoah",
+  "kind": "tourism=gallery",
+  "town": "",
+  "lat": 36.0666864,
+  "lon": -79.7905235
+ },
+ {
+  "site": "crewcoffeegso.com",
+  "url": "https://www.crewcoffeegso.com/",
+  "name": "Crew Coffee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 36.1293823,
+  "lon": -79.8448239
+ },
+ {
+  "site": "mellowmushroom.com",
+  "url": "https://www.mellowmushroom.com/locations/nc/greensboro/609-s-elm-st",
+  "name": "Mellow Mushroom",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0655792,
+  "lon": -79.790631
+ },
+ {
+  "site": "bourbonbowl.com",
+  "url": "https://www.bourbonbowl.com/",
+  "name": "Bourbon Bowl",
+  "kind": "leisure=bowling_alley",
+  "town": "Greensboro",
+  "lat": 36.066249,
+  "lon": -79.7905634
+ },
+ {
+  "site": "locations.bonchon.com",
+  "url": "https://locations.bonchon.com/locations/nc/greensboro/607-a-s-elm-street",
+  "name": "Bonchon Chicken",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0657495,
+  "lon": -79.7906147
+ },
+ {
+  "site": "1075kzl.com",
+  "url": "https://www.1075kzl.com/",
+  "name": "107.5 KZL",
+  "kind": "amenity=studio",
+  "town": "",
+  "lat": 36.0657644,
+  "lon": -79.7897928
+ },
+ {
+  "site": "dictatorrecordsshop.com",
+  "url": "https://www.dictatorrecordsshop.com/",
+  "name": "Dictator Records",
+  "kind": "shop=music",
+  "town": "",
+  "lat": 36.0856446,
+  "lon": -79.7704783
+ },
+ {
+  "site": "greensboro.edu",
+  "url": "https://www.greensboro.edu/academics/arts/theatre/theatre-facilities/",
+  "name": "Gail Brower Huggins Performance Center",
+  "kind": "amenity=theatre",
+  "town": "",
+  "lat": 36.0712128,
+  "lon": -79.8016621
+ },
+ {
+  "site": "joybarcoffee.com",
+  "url": "https://www.joybarcoffee.com/",
+  "name": "Joy Bar Coffee Co",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 35.9705549,
+  "lon": -80.0154621
+ },
+ {
+  "site": "bistro150.com",
+  "url": "https://www.bistro150.com/",
+  "name": "Bistro 150",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1748032,
+  "lon": -79.991867
+ },
+ {
+  "site": "piedmontwinterfest.com",
+  "url": "https://www.piedmontwinterfest.com/",
+  "name": "Piedmont Winterfest",
+  "kind": "leisure=ice_rink",
+  "town": "",
+  "lat": 36.0744885,
+  "lon": -79.7885765
+ },
+ {
+  "site": "createme336.org",
+  "url": "https://www.createme336.org/",
+  "name": "Create Me",
+  "kind": "amenity=community_centre",
+  "town": "",
+  "lat": 36.10527,
+  "lon": -79.8266545
+ },
+ {
+  "site": "chirhocoffee.com",
+  "url": "https://www.chirhocoffee.com/",
+  "name": "Chi Rho Coffee",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 35.9873859,
+  "lon": -80.0052559
+ },
+ {
+  "site": "thesocialongarden.com",
+  "url": "https://thesocialongarden.com/TheReserve",
+  "name": "The Reserve",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0676436,
+  "lon": -79.7958642
+ },
+ {
+  "site": "auntessoutherncuisine.com",
+  "url": "https://www.auntessoutherncuisine.com/",
+  "name": "Aunt E's Southern Cuisine",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1041608,
+  "lon": -79.8181206
+ },
+ {
+  "site": "greensborofencers.com",
+  "url": "https://www.greensborofencers.com/",
+  "name": "Greensboro Fencing Academy",
+  "kind": "club=sport",
+  "town": "",
+  "lat": 36.0875231,
+  "lon": -79.759474
+ },
+ {
+  "site": "redcinemas.com",
+  "url": "https://www.redcinemas.com/",
+  "name": "RED Cinemas",
+  "kind": "amenity=cinema",
+  "town": "Greensboro",
+  "lat": 36.0861658,
+  "lon": -79.8078047
+ },
+ {
+  "site": "hirschwellnessnetwork.org",
+  "url": "https://www.hirschwellnessnetwork.org/",
+  "name": "Hirsch Wellness Network",
+  "kind": "amenity=arts_centre",
+  "town": "",
+  "lat": 36.0998799,
+  "lon": -79.7762954
+ },
+ {
+  "site": "whatsupgenius.com",
+  "url": "https://whatsupgenius.com/products/venue-space-greensboro-nc",
+  "name": "Genius Creations",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 36.0206869,
+  "lon": -79.8047746
+ },
+ {
+  "site": "myguilford.com",
+  "url": "http://www.myguilford.com/parks/gibson-park/",
+  "name": "Gibson Park",
+  "kind": "leisure=park",
+  "town": "High Point",
+  "lat": 36.0301359,
+  "lon": -79.9439024
+ },
+ {
+  "site": "nchistoricsites.org",
+  "url": "http://www.nchistoricsites.org/alamance/",
+  "name": "Historic Alamance Battleground",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 36.0098783,
+  "lon": -79.5218077
+ },
+ {
+  "site": "recwell.uncg.edu",
+  "url": "https://recwell.uncg.edu/outdoor-adventures/piney-lake/",
+  "name": "UNCG Piney Lake",
+  "kind": "leisure=park",
+  "town": "Greensboro",
+  "lat": 36.0031415,
+  "lon": -79.763373
+ },
+ {
+  "site": "guilfordcountync.gov",
+  "url": "https://www.guilfordcountync.gov/our-county/county-parks/parks/hagan-stone-park",
+  "name": "Hagan Stone Park",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 35.9545121,
+  "lon": -79.7316521
+ },
+ {
+  "site": "greensboro.grasshoppers.milb.com",
+  "url": "http://greensboro.grasshoppers.milb.com/index.jsp?sid=t477",
+  "name": "First National Bank Field",
+  "kind": "leisure=stadium",
+  "town": "Greensboro",
+  "lat": 36.0764668,
+  "lon": -79.7951641
+ },
+ {
+  "site": "onlyjustbe.com",
+  "url": "https://onlyjustbe.com/",
+  "name": "Just Be",
+  "kind": "shop=art",
+  "town": "Greensboro",
+  "lat": 36.0683747,
+  "lon": -79.7908463
+ },
+ {
+  "site": "sitinmovement.org",
+  "url": "https://www.sitinmovement.org/",
+  "name": "International Civil Rights Center & Museum",
+  "kind": "tourism=museum",
+  "town": "Greensboro",
+  "lat": 36.0717573,
+  "lon": -79.7907161
+ },
+ {
+  "site": "centercitypark.org",
+  "url": "http://www.centercitypark.org/",
+  "name": "Center City Park",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 36.073924,
+  "lon": -79.7895418
+ },
+ {
+  "site": "pokebowlnc.com",
+  "url": "https://www.pokebowlnc.com/",
+  "name": "Poke Bowl",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0731143,
+  "lon": -79.7898968
+ },
+ {
+  "site": "cheesecakesbyalex.com",
+  "url": "http://www.cheesecakesbyalex.com/",
+  "name": "Cheesecakes by Alex",
+  "kind": "amenity=cafe",
+  "town": "Greensboro",
+  "lat": 36.0696378,
+  "lon": -79.7902622
+ },
+ {
+  "site": "carolinatheatre.com",
+  "url": "https://www.carolinatheatre.com/",
+  "name": "Carolina Theatre",
+  "kind": "amenity=theatre",
+  "town": "Greensboro",
+  "lat": 36.0697676,
+  "lon": -79.7922396
+ },
+ {
+  "site": "elon.edu",
+  "url": "https://www.elon.edu/e-web/law/",
+  "name": "Elon University School of Law",
+  "kind": "amenity=university",
+  "town": "Greensboro",
+  "lat": 36.0738482,
+  "lon": -79.7918158
+ },
+ {
+  "site": "restaurants.applebees.com",
+  "url": "https://restaurants.applebees.com/en-us/nc/burlington/3103-garden-road-86015",
+  "name": "Applebee's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0698667,
+  "lon": -79.4960505
+ },
+ {
+  "site": "celebrationstation.com",
+  "url": "https://celebrationstation.com/celebration-station-greensboro-homepage/",
+  "name": "Celebration Station",
+  "kind": "tourism=theme_park",
+  "town": "Greensboro",
+  "lat": 36.0587958,
+  "lon": -79.8931475
+ },
+ {
+  "site": "biscuitville.com",
+  "url": "https://www.biscuitville.com/",
+  "name": "Biscuitville",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0828196,
+  "lon": -79.4592094
+ },
+ {
+  "site": "alamance-nc.com",
+  "url": "https://www.alamance-nc.com/recreation/parks/great-bend-park-at-glencoe/",
+  "name": "Great Bend Park",
+  "kind": "leisure=park",
+  "town": "Burlington",
+  "lat": 36.1402243,
+  "lon": -79.4301035
+ },
+ {
+  "site": "regmovies.com",
+  "url": "https://www.regmovies.com/theatres/regal-palladium-1870",
+  "name": "Regal Palladium Cinema",
+  "kind": "amenity=cinema",
+  "town": "High Point",
+  "lat": 36.0349068,
+  "lon": -79.9589364
+ },
+ {
+  "site": "greensborotennis.com",
+  "url": "https://www.greensborotennis.com/",
+  "name": "J. Spencer Love Tennis Center",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.1200814,
+  "lon": -79.8353735
+ },
+ {
+  "site": "burmil.guilfordparks.com",
+  "url": "https://burmil.guilfordparks.com",
+  "name": "Bur-Mill Park",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 36.1666351,
+  "lon": -79.8725515
+ },
+ {
+  "site": "bravoitalian.com",
+  "url": "https://www.bravoitalian.com/locations/friendly-center/",
+  "name": "Bravo! Italian Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0861038,
+  "lon": -79.8382967
+ },
+ {
+  "site": "mimiscafe.com",
+  "url": "https://www.mimiscafe.com/locations/greensboro/",
+  "name": "Mimi's Cafe",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0856665,
+  "lon": -79.8369066
+ },
+ {
+  "site": "locations.pfchangs.com",
+  "url": "https://locations.pfchangs.com/nc/greensboro/3338-w-friendly-ave.html",
+  "name": "P.F. Chang's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0862337,
+  "lon": -79.8388209
+ },
+ {
+  "site": "gvpgators.com",
+  "url": "https://gvpgators.com/",
+  "name": "Green Valley Swim & Tennis Club",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.0963771,
+  "lon": -79.8358833
+ },
+ {
+  "site": "mazatlanthomasville.com",
+  "url": "http://mazatlanthomasville.com/",
+  "name": "Mazatlan Family Mexican Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8699861,
+  "lon": -80.0746854
+ },
+ {
+  "site": "sunrisedinernc.com",
+  "url": "https://www.sunrisedinernc.com/",
+  "name": "Sunrise Diner",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8660117,
+  "lon": -80.0726319
+ },
+ {
+  "site": "locations.carrabbas.com",
+  "url": "https://locations.carrabbas.com/north-carolina/greensboro/3200-west-gate-city-blvd",
+  "name": "Carrabba's Italian Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0427318,
+  "lon": -79.8435713
+ },
+ {
+  "site": "orderhenriquezpizza.com",
+  "url": "https://www.orderhenriquezpizza.com/",
+  "name": "Henriquez Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8754213,
+  "lon": -80.0777076
+ },
+ {
+  "site": "crosstiesrestaurantandcatering.com",
+  "url": "https://crosstiesrestaurantandcatering.com/",
+  "name": "Cross Ties",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8827216,
+  "lon": -80.0806416
+ },
+ {
+  "site": "rosamaescafe.com",
+  "url": "https://www.rosamaescafe.com",
+  "name": "Rosa Mae's",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8986933,
+  "lon": -80.0671899
+ },
+ {
+  "site": "casadesotoshp.com",
+  "url": "https://casadesotoshp.com/",
+  "name": "Casa de Soto's",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 35.9442812,
+  "lon": -80.034514
+ },
+ {
+  "site": "burlingtonnc.gov",
+  "url": "https://www.burlingtonnc.gov/index.aspx?NID=219",
+  "name": "Paramount Theater",
+  "kind": "amenity=cinema",
+  "town": "Burlington",
+  "lat": 36.0935826,
+  "lon": -79.4360831
+ },
+ {
+  "site": "alamancelibraries.org",
+  "url": "https://www.alamancelibraries.org/",
+  "name": "May Memorial Library",
+  "kind": "amenity=library",
+  "town": "Burlington",
+  "lat": 36.0927844,
+  "lon": -79.4364616
+ },
+ {
+  "site": "dineoncampus.com",
+  "url": "https://dineoncampus.com/uncg",
+  "name": "Fountain View Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0693505,
+  "lon": -79.8093377
+ },
+ {
+  "site": "library.uncg.edu",
+  "url": "https://library.uncg.edu/",
+  "name": "Jackson Library",
+  "kind": "amenity=library",
+  "town": "",
+  "lat": 36.0681988,
+  "lon": -79.809715
+ },
+ {
+  "site": "oldtowndraught.com",
+  "url": "https://oldtowndraught.com/",
+  "name": "Old Town Draught House Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0656691,
+  "lon": -79.8106715
+ },
+ {
+  "site": "gtcinemas.com",
+  "url": "https://gtcinemas.com",
+  "name": "Golden Ticket Cinemas",
+  "kind": "amenity=cinema",
+  "town": "Greensboro",
+  "lat": 36.129199,
+  "lon": -79.85842
+ },
+ {
+  "site": "proehlificpark.com",
+  "url": "https://proehlificpark.com/",
+  "name": "Proehlific Park",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.139852,
+  "lon": -79.8874507
+ },
+ {
+  "site": "olympicfamilyrestaurant.net",
+  "url": "https://www.olympicfamilyrestaurant.net/",
+  "name": "Olympic Family Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1041534,
+  "lon": -79.9907716
+ },
+ {
+  "site": "redrobin.com",
+  "url": "https://www.redrobin.com/locations/nc/greensboro/greensboro-569",
+  "name": "Red Robin",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.111795,
+  "lon": -79.8805086
+ },
+ {
+  "site": "chilis.com",
+  "url": "https://www.chilis.com/locations/us/north-carolina/greensboro/new-garden",
+  "name": "Chili's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1145963,
+  "lon": -79.8796183
+ },
+ {
+  "site": "villagetavern.com",
+  "url": "https://www.villagetavern.com/location-greensboro",
+  "name": "Village Tavern",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1193086,
+  "lon": -79.844401
+ },
+ {
+  "site": "nypbattleground.com",
+  "url": "https://www.nypbattleground.com/",
+  "name": "NY Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.1104763,
+  "lon": -79.8295573
+ },
+ {
+  "site": "texasroadhouse.com",
+  "url": "https://www.texasroadhouse.com/locations/439-greensboronc",
+  "name": "Texas Roadhouse",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.1037495,
+  "lon": -79.8242901
+ },
+ {
+  "site": "flemingssteakhouse.com",
+  "url": "https://www.flemingssteakhouse.com/locations/nc/greensboro",
+  "name": "Fleming's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0868258,
+  "lon": -79.8401876
+ },
+ {
+  "site": "masonictemplegso.com",
+  "url": "https://www.masonictemplegso.com/",
+  "name": "Greensboro Masonic Temple",
+  "kind": "club=freemasonry",
+  "town": "Greensboro",
+  "lat": 36.0730894,
+  "lon": -79.7952442
+ },
+ {
+  "site": "preservationgreensboro.org",
+  "url": "https://www.preservationgreensboro.org/blandwood-museum",
+  "name": "Blandwood Mansion",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 36.0697406,
+  "lon": -79.7958546
+ },
+ {
+  "site": "blandwood.org",
+  "url": "http://www.blandwood.org/blandwood.html",
+  "name": "The Blandwood Gardens",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 36.0697983,
+  "lon": -79.7957224
+ },
+ {
+  "site": "crackerbarrel.com",
+  "url": "https://www.crackerbarrel.com/Locations/States/nc/greensboro/107/",
+  "name": "Cracker Barrel",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0572653,
+  "lon": -79.8964576
+ },
+ {
+  "site": "olivegarden.com",
+  "url": "https://www.olivegarden.com/locations/nc/greensboro/greensboro/1177",
+  "name": "Olive Garden",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0491185,
+  "lon": -79.8359571
+ },
+ {
+  "site": "greensboroaquaticcenter.com",
+  "url": "https://greensboroaquaticcenter.com/",
+  "name": "Greensboro Aquatic Center",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.057408,
+  "lon": -79.8277169
+ },
+ {
+  "site": "redlobster.com",
+  "url": "https://www.redlobster.com/seafood-restaurants/locations/nc/greensboro/4415-w-wendover-ave/",
+  "name": "Red Lobster",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.054915,
+  "lon": -79.8973509
+ },
+ {
+  "site": "mipueblomexgrill.com",
+  "url": "https://www.mipueblomexgrill.com",
+  "name": "Mi Pueblo",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0292112,
+  "lon": -79.9679896
+ },
+ {
+  "site": "locations.bonefishgrill.com",
+  "url": "https://locations.bonefishgrill.com/north-carolina/greensboro/2100-koury-boulevard",
+  "name": "Bonefish Grill",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0421391,
+  "lon": -79.8377705
+ },
+ {
+  "site": "jamestown-nc.gov",
+  "url": "https://www.jamestown-nc.gov/",
+  "name": "Town of Jamestown, NC Town Hall",
+  "kind": "amenity=townhall",
+  "town": "Jamestown",
+  "lat": 35.9973316,
+  "lon": -79.9352277
+ },
+ {
+  "site": "outoftheboxgaming.com",
+  "url": "https://www.outoftheboxgaming.com/",
+  "name": "Out of the Box Gaming",
+  "kind": "shop=games",
+  "town": "Thomasville",
+  "lat": 35.8829439,
+  "lon": -80.0831232
+ },
+ {
+  "site": "the-finch-house.com",
+  "url": "https://www.the-finch-house.com/",
+  "name": "Finch House",
+  "kind": "amenity=events_venue",
+  "town": "Thomasville",
+  "lat": 35.8828715,
+  "lon": -80.0798614
+ },
+ {
+  "site": "jamestownpubliclibrary.com",
+  "url": "https://www.jamestownpubliclibrary.com/",
+  "name": "Jamestown Public Library",
+  "kind": "amenity=library",
+  "town": "Jamestown",
+  "lat": 35.9931648,
+  "lon": -79.9391569
+ },
+ {
+  "site": "hurseysbarbecue.com",
+  "url": "https://hurseysbarbecue.com/",
+  "name": "Hursey’s Pig Pickin’ Bar–B–Q",
+  "kind": "amenity=restaurant",
+  "town": "Burlington",
+  "lat": 36.0822151,
+  "lon": -79.4628061
+ },
+ {
+  "site": "wesed.org",
+  "url": "https://www.wesed.org/fine-arts",
+  "name": "Joel W. Farlow Center for Excellence",
+  "kind": "amenity=theatre",
+  "town": "High Point",
+  "lat": 35.9861827,
+  "lon": -80.0015657
+ },
+ {
+  "site": "visitalamance.com",
+  "url": "https://www.visitalamance.com/location/red-slide-park/",
+  "name": "Red Slide Park",
+  "kind": "leisure=park",
+  "town": "Haw River",
+  "lat": 36.0901039,
+  "lon": -79.3703005
+ },
+ {
+  "site": "thecountrybarbeque.com",
+  "url": "https://thecountrybarbeque.com/country-bbq-greensboro/",
+  "name": "Country Barbeque",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0602023,
+  "lon": -79.8826354
+ },
+ {
+  "site": "library.greensboro-nc.gov",
+  "url": "https://library.greensboro-nc.gov/locations/central-library",
+  "name": "Greensboro Public Library",
+  "kind": "amenity=library",
+  "town": "Greensboro",
+  "lat": 36.0748776,
+  "lon": -79.7872318
+ },
+ {
+  "site": "onsc.org",
+  "url": "https://onsc.org/",
+  "name": "Scouting America Old North State Council",
+  "kind": "club=scout",
+  "town": "",
+  "lat": 36.0894477,
+  "lon": -79.8154366
+ },
+ {
+  "site": "flatirongso.com",
+  "url": "https://flatirongso.com/",
+  "name": "Flat Iron",
+  "kind": "amenity=bar",
+  "town": "Greensboro",
+  "lat": 36.0766387,
+  "lon": -79.7872354
+ },
+ {
+  "site": "greensborohistory.org",
+  "url": "https://greensborohistory.org/",
+  "name": "Greensboro History Museum",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 36.0754855,
+  "lon": -79.7879073
+ },
+ {
+  "site": "mbcmuseum.com",
+  "url": "https://mbcmuseum.com/",
+  "name": "Miriam P. Brenner Children's Museum",
+  "kind": "tourism=museum",
+  "town": "Greensboro",
+  "lat": 36.0752287,
+  "lon": -79.7860845
+ },
+ {
+  "site": "oldeforest.com",
+  "url": "https://www.oldeforest.com/",
+  "name": "Olde Forest Racquet Club",
+  "kind": "leisure=sports_centre",
+  "town": "Elon",
+  "lat": 36.0897381,
+  "lon": -79.5191466
+ },
+ {
+  "site": "randysgolfcenterandrange.com",
+  "url": "http://www.randysgolfcenterandrange.com/",
+  "name": "Randy's Golf Center & Range",
+  "kind": "leisure=sports_centre",
+  "town": "Graham",
+  "lat": 36.0578074,
+  "lon": -79.4218144
+ },
+ {
+  "site": "southeastcinemas.com",
+  "url": "https://southeastcinemas.com/location/11059/Alamance-Crossing-Stadium-16-Showtimes",
+  "name": "Carousel Cinemas at Alamance Crossing",
+  "kind": "amenity=cinema",
+  "town": "Burlington",
+  "lat": 36.0696307,
+  "lon": -79.5107813
+ },
+ {
+  "site": "greensborobeautiful.org",
+  "url": "https://greensborobeautiful.org/gardens/gateway_gardens.php",
+  "name": "Gateway Gardens",
+  "kind": "leisure=park",
+  "town": "Greensboro",
+  "lat": 36.0567008,
+  "lon": -79.7490637
+ },
+ {
+  "site": "bestdinernc.com",
+  "url": "https://www.bestdinernc.com/",
+  "name": "Best Diner",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0722173,
+  "lon": -79.8856411
+ },
+ {
+  "site": "uncg.edu",
+  "url": "https://www.uncg.edu/",
+  "name": "University of North Carolina - Greensboro",
+  "kind": "amenity=university",
+  "town": "Greensboro",
+  "lat": 36.068373,
+  "lon": -79.8107408
+ },
+ {
+  "site": "ncataggies.com",
+  "url": "https://ncataggies.com/facilities/world-war-memorial-stadium/7",
+  "name": "World War Memorial Stadium",
+  "kind": "leisure=stadium",
+  "town": "",
+  "lat": 36.0797873,
+  "lon": -79.7778397
+ },
+ {
+  "site": "bennett.edu",
+  "url": "https://www.bennett.edu/",
+  "name": "Bennett College",
+  "kind": "amenity=college",
+  "town": "",
+  "lat": 36.0675749,
+  "lon": -79.7796995
+ },
+ {
+  "site": "trexcinema4.com",
+  "url": "https://trexcinema4.com/",
+  "name": "Countryside Cinema",
+  "kind": "amenity=cinema",
+  "town": "",
+  "lat": 36.130244,
+  "lon": -80.0648153
+ },
+ {
+  "site": "kornersfolly.org",
+  "url": "https://kornersfolly.org/",
+  "name": "Körner's Folly",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 36.115224,
+  "lon": -80.0788121
+ },
+ {
+  "site": "emeraldpointe.com",
+  "url": "https://emeraldpointe.com/",
+  "name": "Wet 'n Wild Emerald Pointe Water Park",
+  "kind": "leisure=water_park",
+  "town": "Greensboro",
+  "lat": 36.0064088,
+  "lon": -79.8395607
+ },
+ {
+  "site": "historicsites.nc.gov",
+  "url": "https://historicsites.nc.gov/all-sites/charlotte-hawkins-brown-museum",
+  "name": "Charlotte Hawkings Brown",
+  "kind": "tourism=museum",
+  "town": "Gibsonville",
+  "lat": 36.0679018,
+  "lon": -79.6242316
+ },
+ {
+  "site": "grahamcinema.net",
+  "url": "https://www.grahamcinema.net/",
+  "name": "Graham Cinema",
+  "kind": "amenity=cinema",
+  "town": "",
+  "lat": 36.0701495,
+  "lon": -79.3999911
+ },
+ {
+  "site": "peabodypark.uncg.edu",
+  "url": "https://peabodypark.uncg.edu/",
+  "name": "Peabody Park",
+  "kind": "leisure=park",
+  "town": "Greensboro",
+  "lat": 36.071676,
+  "lon": -79.8090193
+ },
+ {
+  "site": "joymongers.com",
+  "url": "https://joymongers.com/",
+  "name": "Joymongers Brewing Co",
+  "kind": "craft=brewery",
+  "town": "Greensboro",
+  "lat": 36.0785136,
+  "lon": -79.7931637
+ },
+ {
+  "site": "victoryjunction.org",
+  "url": "https://victoryjunction.org/camp/",
+  "name": "Victory Junction Camp",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 35.8623633,
+  "lon": -79.7724782
+ },
+ {
+  "site": "kvparks.com",
+  "url": "https://kvparks.com/parks/kernersville-mountain-bike-park/",
+  "name": "Kernersville Mountain Bike Park",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 36.1253231,
+  "lon": -80.0426275
+ },
+ {
+  "site": "sixtysixgrillandtap.com",
+  "url": "https://www.sixtysixgrillandtap.com/",
+  "name": "Sixty Six Grill and Taphouse",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8624277,
+  "lon": -80.0717643
+ },
+ {
+  "site": "themarconline.org",
+  "url": "https://www.themarconline.org/index.html",
+  "name": "Museum and Archives of Rockingham County",
+  "kind": "tourism=museum",
+  "town": "Reidsville",
+  "lat": 36.3981968,
+  "lon": -79.7709843
+ },
+ {
+  "site": "68indianbistro.com",
+  "url": "https://www.68indianbistro.com/",
+  "name": "68 Indian Bistro",
+  "kind": "amenity=restaurant",
+  "town": "High Point",
+  "lat": 36.0633111,
+  "lon": -79.9617594
+ },
+ {
+  "site": "truistpoint.com",
+  "url": "https://truistpoint.com/",
+  "name": "Truist Point",
+  "kind": "leisure=stadium",
+  "town": "",
+  "lat": 35.9592993,
+  "lon": -80.0117401
+ },
+ {
+  "site": "theonekbbq.com",
+  "url": "https://www.theonekbbq.com/",
+  "name": "The One Korean BBQ + Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0338116,
+  "lon": -79.959971
+ },
+ {
+  "site": "randolph.edu",
+  "url": "https://www.randolph.edu/",
+  "name": "Randolph Community College",
+  "kind": "amenity=college",
+  "town": "",
+  "lat": 35.8932701,
+  "lon": -79.934052
+ },
+ {
+  "site": "zackshotdogs.com",
+  "url": "https://zackshotdogs.com/",
+  "name": "Zacks Hot Dogs",
+  "kind": "amenity=restaurant",
+  "town": "Burlington",
+  "lat": 36.0940467,
+  "lon": -79.4381625
+ },
+ {
+  "site": "piedmontdragway.com",
+  "url": "https://piedmontdragway.com/",
+  "name": "Piedmont Dragway",
+  "kind": "leisure=stadium",
+  "town": "Julian",
+  "lat": 35.993102,
+  "lon": -79.5892141
+ },
+ {
+  "site": "sanluis2.godaddysites.com",
+  "url": "https://sanluis2.godaddysites.com/",
+  "name": "San Luis 2",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0361745,
+  "lon": -79.8622119
+ },
+ {
+  "site": "gtcc.edu",
+  "url": "https://www.gtcc.edu/about/campuses/greensboro.php",
+  "name": "Guilford Technical Community College",
+  "kind": "amenity=college",
+  "town": "",
+  "lat": 36.0901698,
+  "lon": -79.7279803
+ },
+ {
+  "site": "rockinghamcc.edu",
+  "url": "https://www.rockinghamcc.edu/",
+  "name": "Rockingham Community College",
+  "kind": "amenity=college",
+  "town": "Wentworth",
+  "lat": 36.3866364,
+  "lon": -79.7596889
+ },
+ {
+  "site": "acespeedway.net",
+  "url": "https://acespeedway.net/",
+  "name": "Ace Speedway",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.1938197,
+  "lon": -79.4995369
+ },
+ {
+  "site": "greensborocollegesports.com",
+  "url": "https://greensborocollegesports.com/facilities/jamieson-stadium/3",
+  "name": "Robert B. Jamieson Stadium",
+  "kind": "leisure=stadium",
+  "town": "",
+  "lat": 36.0857716,
+  "lon": -79.8165522
+ },
+ {
+  "site": "mendenhallhomeplace.com",
+  "url": "https://mendenhallhomeplace.com/",
+  "name": "Mendenhall Homeplace",
+  "kind": "tourism=museum",
+  "town": "Jamestown",
+  "lat": 35.992758,
+  "lon": -79.9487787
+ },
+ {
+  "site": "ncat.edu",
+  "url": "https://www.ncat.edu/caes/university-farm/index.php",
+  "name": "North Carolina A&T State University Farm",
+  "kind": "amenity=university",
+  "town": "",
+  "lat": 36.063481,
+  "lon": -79.7401578
+ },
+ {
+  "site": "randolphlibrary.org",
+  "url": "https://www.randolphlibrary.org",
+  "name": "Archdale Public Library",
+  "kind": "amenity=library",
+  "town": "Archdale",
+  "lat": 35.893246,
+  "lon": -79.9377905
+ },
+ {
+  "site": "etcgso.com",
+  "url": "https://www.etcgso.com/",
+  "name": "etc. Greensboro",
+  "kind": "amenity=community_centre",
+  "town": "Greensboro",
+  "lat": 36.053345,
+  "lon": -79.814203
+ },
+ {
+  "site": "hpbowl.com",
+  "url": "https://hpbowl.com/",
+  "name": "High Point Bowling Center",
+  "kind": "leisure=bowling_alley",
+  "town": "High Point",
+  "lat": 35.92286,
+  "lon": -79.9874775
+ },
+ {
+  "site": "theblendburlington.com",
+  "url": "https://www.theblendburlington.com/",
+  "name": "The Blend Burlington",
+  "kind": "amenity=cafe",
+  "town": "Burlington",
+  "lat": 36.0932607,
+  "lon": -79.4364408
+ },
+ {
+  "site": "mysimplythai.com",
+  "url": "https://mysimplythai.com/",
+  "name": "Simply Thai",
+  "kind": "amenity=restaurant",
+  "town": "Jamestown",
+  "lat": 35.9952013,
+  "lon": -79.9347451
+ },
+ {
+  "site": "tangercenter.com",
+  "url": "https://www.tangercenter.com/",
+  "name": "Steven Tanger Center for the Performing Arts",
+  "kind": "amenity=theatre",
+  "town": "Greensboro",
+  "lat": 36.0755415,
+  "lon": -79.7895685
+ },
+ {
+  "site": "parksidepullup.com",
+  "url": "https://www.parksidepullup.com/",
+  "name": "Parkside Pull-up",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.0750284,
+  "lon": -79.7886711
+ },
+ {
+  "site": "cityofgraham.com",
+  "url": "https://www.cityofgraham.com/historical-museum/",
+  "name": "Graham Historical Museum",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 36.0695608,
+  "lon": -79.4016808
+ },
+ {
+  "site": "goosesbnb.com",
+  "url": "https://goosesbnb.com/",
+  "name": "Goose's Barrel and Bottle",
+  "kind": "craft=brewery",
+  "town": "",
+  "lat": 36.0690843,
+  "lon": -79.4012108
+ },
+ {
+  "site": "tacolopeznc.com",
+  "url": "https://www.tacolopeznc.com/",
+  "name": "Taco Lopez",
+  "kind": "amenity=restaurant",
+  "town": "Thomasville",
+  "lat": 35.8845924,
+  "lon": -80.0841068
+ },
+ {
+  "site": "firehousetaproom.com",
+  "url": "https://firehousetaproom.com/",
+  "name": "Firehouse Tap Room",
+  "kind": "amenity=bar",
+  "town": "Archdale",
+  "lat": 35.9059306,
+  "lon": -79.9574539
+ },
+ {
+  "site": "forsyth.cc",
+  "url": "https://forsyth.cc/library/Carver/default.aspx",
+  "name": "Carver School Road Branch Library",
+  "kind": "amenity=library",
+  "town": "Winston-Salem",
+  "lat": 36.1503542,
+  "lon": -80.2123107
+ },
+ {
+  "site": "greensborodowntownparks.org",
+  "url": "https://www.greensborodowntownparks.org/visit",
+  "name": "LeBauer Park",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.0745615,
+  "lon": -79.7879437
+ },
+ {
+  "site": "gibsonvillelibrary.org",
+  "url": "http://www.gibsonvillelibrary.org/",
+  "name": "Gibsonville Public Library",
+  "kind": "amenity=library",
+  "town": "Gibsonville",
+  "lat": 36.1094759,
+  "lon": -79.5444318
+ },
+ {
+  "site": "blackpowdersmokehouse.com",
+  "url": "https://www.blackpowdersmokehouse.com/",
+  "name": "Black Powder Smokehouse",
+  "kind": "amenity=restaurant",
+  "town": "Jamestown",
+  "lat": 35.9966084,
+  "lon": -79.9347867
+ },
+ {
+  "site": "summerfieldnc.gov",
+  "url": "https://www.summerfieldnc.gov/",
+  "name": "Summerfield Town Hall",
+  "kind": "amenity=townhall",
+  "town": "",
+  "lat": 36.2082797,
+  "lon": -79.9063242
+ },
+ {
+  "site": "randolphlibrary.libguides.com",
+  "url": "https://randolphlibrary.libguides.com/randleman",
+  "name": "Randleman Public Library",
+  "kind": "amenity=library",
+  "town": "Randleman",
+  "lat": 35.8184809,
+  "lon": -79.805797
+ },
+ {
+  "site": "rockinghamcountync.gov",
+  "url": "https://rockinghamcountync.gov/library",
+  "name": "Madison-Mayodan Public Library",
+  "kind": "amenity=library",
+  "town": "Madison",
+  "lat": 36.400583,
+  "lon": -79.9726033
+ },
+ {
+  "site": "elonphoenix.com",
+  "url": "https://elonphoenix.com/facilities/rhodes-stadium/15",
+  "name": "Rhodes Stadium",
+  "kind": "leisure=stadium",
+  "town": "",
+  "lat": 36.1101151,
+  "lon": -79.5077912
+ },
+ {
+  "site": "ultimate-kids.com",
+  "url": "https://ultimate-kids.com/Rock-Wall.html",
+  "name": "The Ultimate Climbing Gym",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.0830702,
+  "lon": -79.9278886
+ },
+ {
+  "site": "thelawndaleclub.com",
+  "url": "https://thelawndaleclub.com/",
+  "name": "Lawndale Swim & Tennis Club",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.11728,
+  "lon": -79.815861
+ },
+ {
+  "site": "sherwoodswimandracquet.com",
+  "url": "https://sherwoodswimandracquet.com/",
+  "name": "Sherwood Swim & Racquet Club",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.1092692,
+  "lon": -79.7892265
+ },
+ {
+  "site": "hamiltonlakes.org",
+  "url": "https://www.hamiltonlakes.org/",
+  "name": "Hamilton Lakes Swim & Tennis Club",
+  "kind": "leisure=sports_centre",
+  "town": "",
+  "lat": 36.0801682,
+  "lon": -79.868251
+ },
+ {
+  "site": "tgpearsonaudubon.org",
+  "url": "https://www.tgpearsonaudubon.org/",
+  "name": "T. Gilbert Pearson Audubon Natural Area",
+  "kind": "leisure=nature_reserve",
+  "town": "",
+  "lat": 36.0954012,
+  "lon": -79.7851657
+ },
+ {
+  "site": "friendlypark.com",
+  "url": "https://www.friendlypark.com/",
+  "name": "Friendly Swim & Tennis",
+  "kind": "club=sport",
+  "town": "",
+  "lat": 36.0836117,
+  "lon": -79.8212095
+ },
+ {
+  "site": "qubeinchildrensmuseum.org",
+  "url": "https://www.qubeinchildrensmuseum.org/",
+  "name": "Nido & Mariana Qubein Children's Museum",
+  "kind": "tourism=museum",
+  "town": "High Point",
+  "lat": 35.9662998,
+  "lon": -80.0100436
+ },
+ {
+  "site": "pinetopneighborhoodresort.com",
+  "url": "https://pinetopneighborhoodresort.com/",
+  "name": "Pinetop Neighborhood Resort",
+  "kind": "club=sport",
+  "town": "",
+  "lat": 36.1104747,
+  "lon": -79.8629328
+ },
+ {
+  "site": "bryanpark.com",
+  "url": "https://www.bryanpark.com/",
+  "name": "Bryan Park",
+  "kind": "leisure=park",
+  "town": "Greensboro",
+  "lat": 36.1765575,
+  "lon": -79.7392395
+ },
+ {
+  "site": "ncparks.gov",
+  "url": "https://www.ncparks.gov/haw-river-state-park",
+  "name": "Haw River State Park",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 36.2463863,
+  "lon": -79.7965819
+ },
+ {
+  "site": "wssu.edu",
+  "url": "https://www.wssu.edu",
+  "name": "Winston-Salem State University",
+  "kind": "amenity=university",
+  "town": "Winston-Salem",
+  "lat": 36.0901127,
+  "lon": -80.2252627
+ }
+]

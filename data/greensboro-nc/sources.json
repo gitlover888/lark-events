@@ -1,36 +1,99 @@
 {
  "city": "Greensboro, NC",
  "note": "Found by scout.py. Rebuilt every week. To add a source by hand, put it in cities/<city>.json under \"extra\".",
- "scoutedAt": "2026-12-20T22:07:10+00:00",
- "sitesOnMap": 260,
- "sitesVisited": 260,
+ "scoutedAt": "2026-12-20T22:16:11+00:00",
+ "sitesOnMap": 677,
+ "sitesVisited": 677,
  "sources": [
   {
-   "key": "emeraldpointe-com-ical",
-   "name": "Wet 'n Wild Emerald Pointe Water Park",
+   "key": "trumba-com-calendars-gc-main-ics-ical",
+   "name": "Gail Brower Huggins Performance Center",
    "type": "ical",
-   "url": "https://emeraldpointe.com/events/?ical=1",
-   "site": "emeraldpointe.com",
-   "kind": "leisure=water_park",
-   "found": 30
+   "url": "https://www.trumba.com/calendars/gc-main.ics",
+   "site": "greensboro.edu",
+   "kind": "amenity=theatre",
+   "area": "Greensboro",
+   "found": 200
   },
   {
-   "key": "emeraldpointe-com-ical-2",
+   "key": "emeraldpointe-com-tribe",
    "name": "Wet 'n Wild Emerald Pointe Water Park",
-   "type": "ical",
-   "url": "https://emeraldpointe.com/events/photo/?shortcode=b41cf23c&ical=1",
+   "type": "tribe",
+   "url": "https://emeraldpointe.com",
    "site": "emeraldpointe.com",
    "kind": "leisure=water_park",
-   "found": 30
+   "area": "Greensboro",
+   "found": 61
   },
   {
-   "key": "chsnc-org-ical",
+   "key": "hirschwellnessnetwork-org-tribe",
+   "name": "Hirsch Wellness Network",
+   "type": "tribe",
+   "url": "https://www.hirschwellnessnetwork.org",
+   "site": "hirschwellnessnetwork.org",
+   "kind": "amenity=arts_centre",
+   "area": "Greensboro",
+   "found": 61
+  },
+  {
+   "key": "giblib-org-events-ics-ical",
+   "name": "Gibsonville Public Library",
+   "type": "ical",
+   "url": "https://www.giblib.org/events.ics",
+   "site": "gibsonvillelibrary.org",
+   "kind": "amenity=library",
+   "area": "Gibsonville",
+   "found": 39
+  },
+  {
+   "key": "greensborocollegesports-com-ical",
+   "name": "Robert B. Jamieson Stadium",
+   "type": "ical",
+   "url": "https://greensborocollegesports.com/calendar.ashx/calendar.ics",
+   "site": "greensborocollegesports.com",
+   "kind": "leisure=stadium",
+   "area": "Greensboro",
+   "found": 35
+  },
+  {
+   "key": "chsnc-org-tribe",
    "name": "Children's Home Society of North Carolina",
-   "type": "ical",
-   "url": "https://chsnc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "type": "tribe",
+   "url": "https://chsnc.org",
    "site": "chsnc.org",
    "kind": "amenity=community_centre",
+   "area": "Greensboro",
+   "found": 33
+  },
+  {
+   "key": "elonphoenix-com-ical",
+   "name": "Rhodes Stadium",
+   "type": "ical",
+   "url": "https://elonphoenix.com/calendar.ashx/calendar.ics",
+   "site": "elonphoenix.com",
+   "kind": "leisure=stadium",
+   "area": "Elon",
    "found": 30
+  },
+  {
+   "key": "ncataggies-com-ical",
+   "name": "World War Memorial Stadium",
+   "type": "ical",
+   "url": "https://ncataggies.com/calendar.ashx/calendar.ics",
+   "site": "ncataggies.com",
+   "kind": "leisure=stadium",
+   "area": "Greensboro",
+   "found": 17
+  },
+  {
+   "key": "vpa-uncg-edu-tribe",
+   "name": "School of Theatre",
+   "type": "tribe",
+   "url": "https://vpa.uncg.edu",
+   "site": "vpa.uncg.edu",
+   "kind": "amenity=theatre",
+   "area": "Greensboro",
+   "found": 15
   },
   {
    "key": "elonphoenix-com-jsonld",
@@ -39,24 +102,7 @@
    "url": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "site": "elonphoenix.com",
    "kind": "leisure=stadium",
-   "found": 15
-  },
-  {
-   "key": "vpa-uncg-edu-ical",
-   "name": "School of Theatre",
-   "type": "ical",
-   "url": "https://vpa.uncg.edu/?post_type=tribe_events&ical=1&eventDisplay=list",
-   "site": "vpa.uncg.edu",
-   "kind": "amenity=theatre",
-   "found": 15
-  },
-  {
-   "key": "vpa-uncg-edu-ical-2",
-   "name": "School of Theatre",
-   "type": "ical",
-   "url": "https://vpa.uncg.edu/events/list/?ical=1",
-   "site": "vpa.uncg.edu",
-   "kind": "amenity=theatre",
+   "area": "Elon",
    "found": 15
   },
   {
@@ -66,7 +112,68 @@
    "url": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "site": "greensborocollegesports.com",
    "kind": "leisure=stadium",
+   "area": "Greensboro",
    "found": 13
+  },
+  {
+   "key": "vpa-uncg-edu-tribe-2",
+   "name": "School of Theatre",
+   "type": "tribe",
+   "url": "https://www.uncg.edu",
+   "site": "vpa.uncg.edu",
+   "kind": "amenity=theatre",
+   "area": "Greensboro",
+   "found": 11
+  },
+  {
+   "key": "library-uncg-edu-tribe",
+   "name": "Jackson Library",
+   "type": "tribe",
+   "url": "https://www.uncg.edu",
+   "site": "library.uncg.edu",
+   "kind": "amenity=library",
+   "area": "Greensboro",
+   "found": 11
+  },
+  {
+   "key": "physics-uncg-edu-tribe",
+   "name": "Three College Observatory",
+   "type": "tribe",
+   "url": "https://www.uncg.edu",
+   "site": "physics.uncg.edu",
+   "kind": "tourism=museum",
+   "area": "Graham",
+   "found": 11
+  },
+  {
+   "key": "peabodypark-uncg-edu-tribe",
+   "name": "Peabody Park",
+   "type": "tribe",
+   "url": "https://www.uncg.edu",
+   "site": "peabodypark.uncg.edu",
+   "kind": "leisure=park",
+   "area": "Greensboro",
+   "found": 11
+  },
+  {
+   "key": "recwell-uncg-edu-tribe",
+   "name": "UNCG Piney Lake",
+   "type": "tribe",
+   "url": "https://www.uncg.edu",
+   "site": "recwell.uncg.edu",
+   "kind": "leisure=park",
+   "area": "Greensboro",
+   "found": 11
+  },
+  {
+   "key": "uncg-edu-tribe",
+   "name": "University of North Carolina - Greensboro",
+   "type": "tribe",
+   "url": "https://www.uncg.edu",
+   "site": "uncg.edu",
+   "kind": "amenity=university",
+   "area": "Greensboro",
+   "found": 11
   },
   {
    "key": "gtcc-edu-ical",
@@ -75,6 +182,17 @@
    "url": "https://www.gtcc.edu/events/_data/current.ics",
    "site": "gtcc.edu",
    "kind": "amenity=college",
+   "area": "Greensboro",
+   "found": 10
+  },
+  {
+   "key": "macspeedshop-com-tribe",
+   "name": "Mac's Speed Shop",
+   "type": "tribe",
+   "url": "https://macspeedshop.com",
+   "site": "macspeedshop.com",
+   "kind": "amenity=restaurant",
+   "area": "Greensboro",
    "found": 10
   },
   {
@@ -84,25 +202,8 @@
    "url": "https://mbcmuseum.com/events/?ical=1",
    "site": "mbcmuseum.com",
    "kind": "tourism=museum",
+   "area": "Greensboro",
    "found": 8
-  },
-  {
-   "key": "mbcmuseum-com-jsonld",
-   "name": "Miriam P. Brenner Children's Museum",
-   "type": "jsonld",
-   "url": "https://mbcmuseum.com/events/",
-   "site": "mbcmuseum.com",
-   "kind": "tourism=museum",
-   "found": 8
-  },
-  {
-   "key": "hirschwellnessnetwork-org-jsonld",
-   "name": "Hirsch Wellness Network",
-   "type": "jsonld",
-   "url": "https://www.hirschwellnessnetwork.org/",
-   "site": "hirschwellnessnetwork.org",
-   "kind": "amenity=arts_centre",
-   "found": 6
   },
   {
    "key": "thecomedyzone-com-jsonld",
@@ -111,6 +212,7 @@
    "url": "https://thecomedyzone.com/events/122432",
    "site": "thecomedyzone.com",
    "kind": "amenity=nightclub",
+   "area": "Greensboro",
    "found": 5
   },
   {
@@ -120,43 +222,48 @@
    "url": "https://greensborohistory.org/events/list/?ical=1",
    "site": "greensborohistory.org",
    "kind": "tourism=museum",
+   "area": "Greensboro",
    "found": 4
   },
   {
-   "key": "greensborohistory-org-ical-2",
+   "key": "uncg-edu-tribe-2",
+   "name": "University of North Carolina - Greensboro",
+   "type": "tribe",
+   "url": "https://alumni.uncg.edu",
+   "site": "uncg.edu",
+   "kind": "amenity=university",
+   "area": "Greensboro",
+   "found": 4
+  },
+  {
+   "key": "greensborohistory-org-tribe",
    "name": "Greensboro History Museum",
-   "type": "ical",
-   "url": "https://greensborohistory.org/events/list/?outlook-ical=1",
+   "type": "tribe",
+   "url": "https://greensborohistory.org",
    "site": "greensborohistory.org",
    "kind": "tourism=museum",
-   "found": 4
+   "area": "Greensboro",
+   "found": 3
   },
   {
-   "key": "chsnc-org-ical-2",
-   "name": "Children's Home Society of North Carolina",
+   "key": "trumba-com-calendars-master-event-calendar-ics-ical",
+   "name": "Elon University School of Law",
    "type": "ical",
-   "url": "https://chsnc.org/events/?ical=1",
-   "site": "chsnc.org",
-   "kind": "amenity=community_centre",
+   "url": "https://www.trumba.com/calendars/Master-Event-calendar.ics",
+   "site": "elon.edu",
+   "kind": "amenity=university",
+   "area": "Greensboro",
+   "found": 3
+  },
+  {
+   "key": "library-uncg-edu-tribe-2",
+   "name": "Jackson Library",
+   "type": "tribe",
+   "url": "https://library.uncg.edu",
+   "site": "library.uncg.edu",
+   "kind": "amenity=library",
+   "area": "Greensboro",
    "found": 2
-  },
-  {
-   "key": "indigo-art-studio-com-jsonld",
-   "name": "Indigo Art Studio",
-   "type": "jsonld",
-   "url": "https://www.indigo-art-studio.com/event-details/bob-ross-inspired-acrylic-painting-course-part-1-7",
-   "site": "indigo-art-studio.com",
-   "kind": "shop=art",
-   "found": 1
-  },
-  {
-   "key": "indigo-art-studio-com-jsonld-2",
-   "name": "Indigo Art Studio",
-   "type": "jsonld",
-   "url": "https://www.indigo-art-studio.com/event-details/desert-winter-5",
-   "site": "indigo-art-studio.com",
-   "kind": "shop=art",
-   "found": 1
   },
   {
    "key": "pigpounder-com-jsonld",
@@ -165,6 +272,7 @@
    "url": "https://www.pigpounder.com/event-details/pig-pounder-sunday-walk-run-club-2027-01-03-13-00",
    "site": "pigpounder.com",
    "kind": "craft=brewery",
+   "area": "Greensboro",
    "found": 1
   },
   {
@@ -174,6 +282,7 @@
    "url": "https://www.tastingroomgso.com/events/59djd93tj2sarzp-ech6m-j73dm-ybayk-xyh9t-m9hnl-7x7a2-a3bz4-yayk4-tr25t-nne58-fnwf7-kz43a-6j9ng-jfrff-cx5k5-2safh-d6w2a-bbmr7-zkpnf-emgeg-6d3hk-88ceg-c3nj6-k34xp-jmft3-96wdg-rprfs?format=ical",
    "site": "tastingroomgso.com",
    "kind": "amenity=bar",
+   "area": "Greensboro",
    "found": 1
   },
   {
@@ -183,15 +292,27 @@
    "url": "https://www.tastingroomgso.com/events/59djd93tj2sarzp-ech6m-j73dm-ybayk-xyh9t-m9hnl-7x7a2-a3bz4-yayk4-tr25t-nne58-fnwf7-kz43a-6j9ng-jfrff-cx5k5-2safh-d6w2a-bbmr7-zkpnf-emgeg-6d3hk-88ceg-c3nj6-k34xp-jmft3-96wdg-rprfs-2pxrd?format=ical",
    "site": "tastingroomgso.com",
    "kind": "amenity=bar",
+   "area": "Greensboro",
    "found": 1
   },
   {
-   "key": "thecomedyzone-com-jsonld-2",
-   "name": "The Comedy Zone",
+   "key": "indigo-art-studio-com-jsonld",
+   "name": "Indigo Art Studio",
    "type": "jsonld",
-   "url": "https://thecomedyzone.com/shows/365885",
-   "site": "thecomedyzone.com",
-   "kind": "amenity=nightclub",
+   "url": "https://www.indigo-art-studio.com/event-details/bob-ross-inspired-acrylic-painting-course-part-1-7",
+   "site": "indigo-art-studio.com",
+   "kind": "shop=art",
+   "area": "Greensboro",
+   "found": 1
+  },
+  {
+   "key": "indigo-art-studio-com-jsonld-2",
+   "name": "Indigo Art Studio",
+   "type": "jsonld",
+   "url": "https://www.indigo-art-studio.com/event-details/desert-winter-5",
+   "site": "indigo-art-studio.com",
+   "kind": "shop=art",
+   "area": "Greensboro",
    "found": 1
   },
   {
@@ -201,6 +322,7 @@
    "url": "https://www.unfetteredbooks.com/events/lisas-birthday?format=ical",
    "site": "unfetteredbooks.com",
    "kind": "shop=books",
+   "area": "Greensboro",
    "found": 1
   },
   {
@@ -210,6 +332,37 @@
    "url": "https://www.unfetteredbooks.com/events/store-closed-for-christmas?format=ical",
    "site": "unfetteredbooks.com",
    "kind": "shop=books",
+   "area": "Greensboro",
+   "found": 1
+  },
+  {
+   "key": "thecomedyzone-com-jsonld-2",
+   "name": "The Comedy Zone",
+   "type": "jsonld",
+   "url": "https://thecomedyzone.com/shows/365885",
+   "site": "thecomedyzone.com",
+   "kind": "amenity=nightclub",
+   "area": "Greensboro",
+   "found": 1
+  },
+  {
+   "key": "peabodypark-uncg-edu-tribe-2",
+   "name": "Peabody Park",
+   "type": "tribe",
+   "url": "https://sustainability.uncg.edu",
+   "site": "peabodypark.uncg.edu",
+   "kind": "leisure=park",
+   "area": "Greensboro",
+   "found": 1
+  },
+  {
+   "key": "pleasantneighbors-com-tribe",
+   "name": "Pleasant Neighbors",
+   "type": "tribe",
+   "url": "https://pleasantneighbors.com",
+   "site": "pleasantneighbors.com",
+   "kind": "shop=wine",
+   "area": "Pleasant Garden",
    "found": 1
   }
  ]
