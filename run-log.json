@@ -1,16 +1,10 @@
 [
  {
-  "at": "2026-12-20T16:33:58",
-  "saved": 11,
-  "sources": {
-   "uncg": {
-    "ok": true,
-    "found": 36
-   },
-   "uncg-uc": {
-    "ok": true,
-    "found": 7
-   }
+  "at": "2026-12-20T17:07:12",
+  "saved": 151,
+  "sources": 25,
+  "failed": {
+   "uncg": "HTTP 403"
   }
  }
 ]

@@ -1,0 +1,216 @@
+{
+ "city": "Greensboro, NC",
+ "note": "Found by scout.py. Rebuilt every week. To add a source by hand, put it in cities/<city>.json under \"extra\".",
+ "scoutedAt": "2026-12-20T22:07:10+00:00",
+ "sitesOnMap": 260,
+ "sitesVisited": 260,
+ "sources": [
+  {
+   "key": "emeraldpointe-com-ical",
+   "name": "Wet 'n Wild Emerald Pointe Water Park",
+   "type": "ical",
+   "url": "https://emeraldpointe.com/events/?ical=1",
+   "site": "emeraldpointe.com",
+   "kind": "leisure=water_park",
+   "found": 30
+  },
+  {
+   "key": "emeraldpointe-com-ical-2",
+   "name": "Wet 'n Wild Emerald Pointe Water Park",
+   "type": "ical",
+   "url": "https://emeraldpointe.com/events/photo/?shortcode=b41cf23c&ical=1",
+   "site": "emeraldpointe.com",
+   "kind": "leisure=water_park",
+   "found": 30
+  },
+  {
+   "key": "chsnc-org-ical",
+   "name": "Children's Home Society of North Carolina",
+   "type": "ical",
+   "url": "https://chsnc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "site": "chsnc.org",
+   "kind": "amenity=community_centre",
+   "found": 30
+  },
+  {
+   "key": "elonphoenix-com-jsonld",
+   "name": "Rhodes Stadium",
+   "type": "jsonld",
+   "url": "https://elonphoenix.com/sports/mens-basketball/schedule",
+   "site": "elonphoenix.com",
+   "kind": "leisure=stadium",
+   "found": 15
+  },
+  {
+   "key": "vpa-uncg-edu-ical",
+   "name": "School of Theatre",
+   "type": "ical",
+   "url": "https://vpa.uncg.edu/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "site": "vpa.uncg.edu",
+   "kind": "amenity=theatre",
+   "found": 15
+  },
+  {
+   "key": "vpa-uncg-edu-ical-2",
+   "name": "School of Theatre",
+   "type": "ical",
+   "url": "https://vpa.uncg.edu/events/list/?ical=1",
+   "site": "vpa.uncg.edu",
+   "kind": "amenity=theatre",
+   "found": 15
+  },
+  {
+   "key": "greensborocollegesports-com-jsonld",
+   "name": "Robert B. Jamieson Stadium",
+   "type": "jsonld",
+   "url": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
+   "site": "greensborocollegesports.com",
+   "kind": "leisure=stadium",
+   "found": 13
+  },
+  {
+   "key": "gtcc-edu-ical",
+   "name": "Guilford Technical Community College",
+   "type": "ical",
+   "url": "https://www.gtcc.edu/events/_data/current.ics",
+   "site": "gtcc.edu",
+   "kind": "amenity=college",
+   "found": 10
+  },
+  {
+   "key": "mbcmuseum-com-ical",
+   "name": "Miriam P. Brenner Children's Museum",
+   "type": "ical",
+   "url": "https://mbcmuseum.com/events/?ical=1",
+   "site": "mbcmuseum.com",
+   "kind": "tourism=museum",
+   "found": 8
+  },
+  {
+   "key": "mbcmuseum-com-jsonld",
+   "name": "Miriam P. Brenner Children's Museum",
+   "type": "jsonld",
+   "url": "https://mbcmuseum.com/events/",
+   "site": "mbcmuseum.com",
+   "kind": "tourism=museum",
+   "found": 8
+  },
+  {
+   "key": "hirschwellnessnetwork-org-jsonld",
+   "name": "Hirsch Wellness Network",
+   "type": "jsonld",
+   "url": "https://www.hirschwellnessnetwork.org/",
+   "site": "hirschwellnessnetwork.org",
+   "kind": "amenity=arts_centre",
+   "found": 6
+  },
+  {
+   "key": "thecomedyzone-com-jsonld",
+   "name": "The Comedy Zone",
+   "type": "jsonld",
+   "url": "https://thecomedyzone.com/events/122432",
+   "site": "thecomedyzone.com",
+   "kind": "amenity=nightclub",
+   "found": 5
+  },
+  {
+   "key": "greensborohistory-org-ical",
+   "name": "Greensboro History Museum",
+   "type": "ical",
+   "url": "https://greensborohistory.org/events/list/?ical=1",
+   "site": "greensborohistory.org",
+   "kind": "tourism=museum",
+   "found": 4
+  },
+  {
+   "key": "greensborohistory-org-ical-2",
+   "name": "Greensboro History Museum",
+   "type": "ical",
+   "url": "https://greensborohistory.org/events/list/?outlook-ical=1",
+   "site": "greensborohistory.org",
+   "kind": "tourism=museum",
+   "found": 4
+  },
+  {
+   "key": "chsnc-org-ical-2",
+   "name": "Children's Home Society of North Carolina",
+   "type": "ical",
+   "url": "https://chsnc.org/events/?ical=1",
+   "site": "chsnc.org",
+   "kind": "amenity=community_centre",
+   "found": 2
+  },
+  {
+   "key": "indigo-art-studio-com-jsonld",
+   "name": "Indigo Art Studio",
+   "type": "jsonld",
+   "url": "https://www.indigo-art-studio.com/event-details/bob-ross-inspired-acrylic-painting-course-part-1-7",
+   "site": "indigo-art-studio.com",
+   "kind": "shop=art",
+   "found": 1
+  },
+  {
+   "key": "indigo-art-studio-com-jsonld-2",
+   "name": "Indigo Art Studio",
+   "type": "jsonld",
+   "url": "https://www.indigo-art-studio.com/event-details/desert-winter-5",
+   "site": "indigo-art-studio.com",
+   "kind": "shop=art",
+   "found": 1
+  },
+  {
+   "key": "pigpounder-com-jsonld",
+   "name": "Pig Pounder Brewery",
+   "type": "jsonld",
+   "url": "https://www.pigpounder.com/event-details/pig-pounder-sunday-walk-run-club-2027-01-03-13-00",
+   "site": "pigpounder.com",
+   "kind": "craft=brewery",
+   "found": 1
+  },
+  {
+   "key": "tastingroomgso-com-ical",
+   "name": "Tasting Room",
+   "type": "ical",
+   "url": "https://www.tastingroomgso.com/events/59djd93tj2sarzp-ech6m-j73dm-ybayk-xyh9t-m9hnl-7x7a2-a3bz4-yayk4-tr25t-nne58-fnwf7-kz43a-6j9ng-jfrff-cx5k5-2safh-d6w2a-bbmr7-zkpnf-emgeg-6d3hk-88ceg-c3nj6-k34xp-jmft3-96wdg-rprfs?format=ical",
+   "site": "tastingroomgso.com",
+   "kind": "amenity=bar",
+   "found": 1
+  },
+  {
+   "key": "tastingroomgso-com-ical-2",
+   "name": "Tasting Room",
+   "type": "ical",
+   "url": "https://www.tastingroomgso.com/events/59djd93tj2sarzp-ech6m-j73dm-ybayk-xyh9t-m9hnl-7x7a2-a3bz4-yayk4-tr25t-nne58-fnwf7-kz43a-6j9ng-jfrff-cx5k5-2safh-d6w2a-bbmr7-zkpnf-emgeg-6d3hk-88ceg-c3nj6-k34xp-jmft3-96wdg-rprfs-2pxrd?format=ical",
+   "site": "tastingroomgso.com",
+   "kind": "amenity=bar",
+   "found": 1
+  },
+  {
+   "key": "thecomedyzone-com-jsonld-2",
+   "name": "The Comedy Zone",
+   "type": "jsonld",
+   "url": "https://thecomedyzone.com/shows/365885",
+   "site": "thecomedyzone.com",
+   "kind": "amenity=nightclub",
+   "found": 1
+  },
+  {
+   "key": "unfetteredbooks-com-ical",
+   "name": "Unfettered Books",
+   "type": "ical",
+   "url": "https://www.unfetteredbooks.com/events/lisas-birthday?format=ical",
+   "site": "unfetteredbooks.com",
+   "kind": "shop=books",
+   "found": 1
+  },
+  {
+   "key": "unfetteredbooks-com-ical-2",
+   "name": "Unfettered Books",
+   "type": "ical",
+   "url": "https://www.unfetteredbooks.com/events/store-closed-for-christmas?format=ical",
+   "site": "unfetteredbooks.com",
+   "kind": "shop=books",
+   "found": 1
+  }
+ ]
+}
