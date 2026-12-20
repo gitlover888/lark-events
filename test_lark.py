@@ -1,0 +1,404 @@
+"""
+Checks for the scout and collector. No internet needed: the tests swap in
+a small fake internet with made-up websites.
+
+Run from this folder:
+    python -m unittest test_lark.py
+
+GitHub runs these before every nightly run. If one fails, that night's run
+stops and the events from the night before stay up.
+"""
+
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from datetime import date, datetime, timedelta
+from pathlib import Path
+from unittest import mock
+from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).parent))
+import collect  # noqa: E402
+import common  # noqa: E402
+import formats  # noqa: E402
+import scout  # noqa: E402
+
+TZ = ZoneInfo("America/New_York")
+TODAY = common.local_now(TZ).date()
+CTX = {"slug": "testville", "tz": TZ, "lat": 36.07, "lon": -79.79, "radiusKm": 40,
+       "towns": ["Greensboro", "High Point", "Jamestown"], "area": "Greensboro"}
+SRC = {"key": "test", "name": "Test"}
+
+
+def day(n: int) -> date:
+    return TODAY + timedelta(days=n)
+
+
+def ical_day(n: int, time: str = "") -> str:
+    return day(n).strftime("%Y%m%d") + (f"T{time}" if time else "")
+
+
+class FakeWeb:
+    """A pretend internet: {url: text} or {url: (status, text)}. Anything else is a 404."""
+
+    def __init__(self, pages: dict):
+        self.pages = pages
+        self.asked: list[str] = []
+
+    def __call__(self, url, timeout=None, data=None, accept="*/*", headers=None):
+        self.asked.append(url)
+        for key, value in self.pages.items():
+            if url == key or (key.endswith("*") and url.startswith(key[:-1])):
+                status, text = value if isinstance(value, tuple) else (200, value)
+                return status, url, "text/html", text
+        return 404, url, "text/html", "not found"
+
+
+def use_web(pages: dict):
+    web = FakeWeb(pages)
+    common._robots.clear()
+    return mock.patch.object(common, "_raw_get", web), web
+
+
+# ---------------------------------------------------------------------------
+# Calendar files
+# ---------------------------------------------------------------------------
+
+def calendar(*events: str) -> str:
+    return "BEGIN:VCALENDAR\nVERSION:2.0\n" + "".join(events) + "END:VCALENDAR\n"
+
+
+def vevent(**fields) -> str:
+    lines = ["BEGIN:VEVENT"] + [f"{k.replace('_', '-').replace('--', ';')}:{v}" for k, v in fields.items()] + ["END:VEVENT"]
+    return "\n".join(lines) + "\n"
+
+
+class CalendarFiles(unittest.TestCase):
+    def read(self, text):
+        return formats.read_ical(text, SRC, CTX)
+
+    def test_normal_event_with_place_price_and_town(self):
+        text = calendar(
+            "BEGIN:VEVENT\n"
+            f"DTSTART;TZID=America/New_York:{ical_day(2, '193000')}\n"
+            f"DTEND;TZID=America/New_York:{ical_day(2, '213000')}\n"
+            "UID:111-222@example.edu\nSUMMARY:Jazz Night\n"
+            "DESCRIPTION:Tickets $10 or $15 at the door. All ages welcome.\\n\\nAdd to calendar Google Calendar\n"
+            "URL:https://example.edu/jazz\n"
+            "LOCATION:Tew Recital Hall\\, 100 McIver St.\\, High Point\\, North Carolina\n"
+            "CATEGORIES:Music Performance/Concert\nEND:VEVENT\n")
+        jazz = self.read(text)[0]
+        self.assertEqual((jazz["date"], jazz["start"], jazz["end"]), (day(2).isoformat(), "19:30", "21:30"))
+        self.assertEqual((jazz["place"], jazz["area"]), ("Tew Recital Hall, 100 McIver St.", "High Point"))
+        self.assertEqual((jazz["cost"], jazz["age"], jazz["tag"]), ("$10-$15", "All ages", "music"))
+        self.assertNotIn("Add to calendar", jazz["note"])
+        self.assertEqual(jazz["id"], "test-111-222")
+
+    def test_world_time_becomes_local_time(self):
+        # 00:00 UTC is 7 PM the day before in winter, 8 PM in summer.
+        e = self.read(calendar(vevent(DTSTART=ical_day(3, "000000Z"), UID="z1", SUMMARY="Late Talk")))[0]
+        self.assertEqual(e["date"], day(2).isoformat())
+        self.assertIn(e["start"], ("19:00", "20:00"))
+
+    def test_all_day_multi_day(self):
+        e = self.read(calendar(vevent(DTSTART__VALUE_DATE=ical_day(1), DTEND__VALUE_DATE=ical_day(4), UID="f", SUMMARY="Art Fair",
+                                      DESCRIPTION="Free and open to the public.")))[0]
+        self.assertEqual((e["date"], e.get("endDate"), e["start"], e["cost"]), (day(1).isoformat(), day(3).isoformat(), "", "Free"))
+
+    def test_cancelled_nameless_and_past_events_are_skipped(self):
+        text = calendar(
+            vevent(DTSTART=ical_day(1, "100000"), UID="a", SUMMARY="Poetry Reading", STATUS="CANCELLED"),
+            vevent(DTSTART=ical_day(1, "100000"), UID="b", SUMMARY="CANCELED: Glee Club"),
+            vevent(DTSTART=ical_day(1, "100000"), UID="c"),
+            vevent(DTSTART=ical_day(-3, "100000"), UID="d", SUMMARY="Last Week"),
+            vevent(DTSTART=ical_day(1, "100000"), UID="e", SUMMARY="Still On"))
+        self.assertEqual([e["title"] for e in self.read(text)], ["Still On"])
+
+    def test_weekly_repeating_event_with_a_skipped_and_an_edited_week(self):
+        start = day(-14)
+        text = calendar(
+            vevent(DTSTART=start.strftime("%Y%m%dT183000"), RRULE="FREQ=WEEKLY", UID="run@club",
+                   SUMMARY="Run Club", EXDATE=(start + timedelta(days=21)).strftime("%Y%m%dT183000")),
+            vevent(DTSTART=(start + timedelta(days=28)).strftime("%Y%m%dT190000"), UID="run@club",
+                   RECURRENCE_ID=(start + timedelta(days=28)).strftime("%Y%m%dT183000"), SUMMARY="Run Club (late start)"))
+        events = self.read(text)
+        dates = {e["date"]: e for e in events}
+        self.assertNotIn((start + timedelta(days=21)).isoformat(), [e["date"] for e in events if e["title"] == "Run Club"])
+        self.assertEqual(dates[(start + timedelta(days=28)).isoformat()]["title"], "Run Club (late start)")
+        self.assertEqual(sum(1 for e in events if e["date"] == (start + timedelta(days=28)).isoformat()), 1)
+        self.assertTrue(all(e["date"] >= TODAY.isoformat() for e in events))
+        self.assertGreaterEqual(len(events), 7)  # about 8 weeks ahead, minus the skipped one
+
+    def test_monthly_second_tuesday(self):
+        hits = formats.expand_rrule(datetime(2026, 1, 13, 19), "FREQ=MONTHLY;BYDAY=2TU", set(), date(2026, 2, 1), date(2026, 4, 30))
+        self.assertEqual([h.date() for h in hits], [date(2026, 2, 10), date(2026, 3, 10), date(2026, 4, 14)])
+
+    def test_last_saturday_and_count(self):
+        hits = formats.expand_rrule(datetime(2026, 1, 31, 10), "FREQ=MONTHLY;BYDAY=-1SA;COUNT=3", set(), date(2026, 1, 1), date(2026, 12, 31))
+        self.assertEqual([h.date() for h in hits], [date(2026, 1, 31), date(2026, 2, 28), date(2026, 3, 28)])
+
+    def test_every_other_week_on_two_days_until(self):
+        hits = formats.expand_rrule(datetime(2026, 3, 2, 9), "FREQ=WEEKLY;INTERVAL=2;BYDAY=MO,WE;UNTIL=20260320T000000Z",
+                                    set(), date(2026, 3, 1), date(2026, 4, 30))
+        self.assertEqual([h.day for h in hits], [2, 4, 16, 18])
+
+
+# ---------------------------------------------------------------------------
+# Hidden event tags
+# ---------------------------------------------------------------------------
+
+def page_with(*objects, raw: str = "") -> str:
+    blocks = "".join(f'<script type="application/ld+json">{json.dumps(o)}</script>' for o in objects)
+    return f"<html><head>{blocks}{raw}</head><body>hi</body></html>"
+
+
+class HiddenEventTags(unittest.TestCase):
+    def read(self, page, url="https://venue.example/events"):
+        return formats.read_jsonld(page, url, SRC, CTX)
+
+    def test_graph_and_list_formats(self):
+        page = page_with(
+            {"@context": "https://schema.org", "@graph": [
+                {"@type": "MusicEvent", "name": "Band &amp; Friends", "startDate": f"{day(3)}T20:00:00-05:00",
+                 "location": {"@type": "Place", "name": "The Hall", "address": {"addressLocality": "Greensboro"}},
+                 "offers": {"price": "15.00"}, "url": "/e/band"}]},
+            {"@type": "ItemList", "itemListElement": [
+                {"@type": "ListItem", "item": {"@type": "Event", "name": "Trivia", "startDate": str(day(5)),
+                                               "isAccessibleForFree": True}}]})
+        events = self.read(page)
+        band = next(e for e in events if e["title"] == "Band & Friends")
+        self.assertEqual((band["start"], band["place"], band["cost"], band["tag"]), ("20:00", "The Hall", "$15", "music"))
+        self.assertEqual(band["link"], "https://venue.example/e/band")
+        trivia = next(e for e in events if e["title"] == "Trivia")
+        self.assertEqual((trivia["start"], trivia["cost"]), ("", "Free"))
+
+    def test_skips_cancelled_online_far_away_and_past(self):
+        page = page_with([
+            {"@type": "Event", "name": "Gone", "startDate": f"{day(2)}T19:00", "eventStatus": "https://schema.org/EventCancelled"},
+            {"@type": "Event", "name": "Zoom Talk", "startDate": f"{day(2)}T19:00",
+             "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"},
+            {"@type": "Event", "name": "In Denver", "startDate": f"{day(2)}T19:00",
+             "location": {"geo": {"latitude": 39.74, "longitude": -104.99}}},
+            {"@type": "Event", "name": "In Charlotte", "startDate": f"{day(2)}T19:00",
+             "location": {"address": {"addressLocality": "Charlotte"}}},
+            {"@type": "Event", "name": "Last Month", "startDate": f"{day(-30)}T19:00"},
+            {"@type": "Event", "name": "Nearby", "startDate": f"{day(2)}T19:00",
+             "location": {"geo": {"latitude": 36.0, "longitude": -79.9}}}])
+        self.assertEqual([e["title"] for e in self.read(page)], ["Nearby"])
+
+    def test_sloppy_json_still_reads(self):
+        raw = ('<script type="application/ld+json">{"@type":"ComedyEvent","name":"Open Mic",'
+               f'"startDate":"{day(1)}T21:00:00Z",}}</script>')
+        events = self.read(page_with(raw=raw))
+        self.assertEqual((events[0]["title"], events[0]["tag"]), ("Open Mic", "comedy"))
+
+
+# ---------------------------------------------------------------------------
+# Calendar plugins
+# ---------------------------------------------------------------------------
+
+class CalendarPlugins(unittest.TestCase):
+    def test_the_events_calendar(self):
+        page1 = {"total_pages": 2, "events": [{"id": 7, "title": "Brewery Bingo", "start_date": f"{day(1)} 19:00:00",
+                                                "end_date": f"{day(1)} 21:00:00", "all_day": False, "cost": "Free",
+                                                "url": "https://brew.example/event/bingo", "description": "<p>Fun</p>",
+                                                "venue": {"venue": "Taproom", "city": "Jamestown"},
+                                                "categories": [{"name": "Games"}]}]}
+        page2 = {"total_pages": 2, "events": [{"id": 8, "title": "Far Away Fest", "start_date": f"{day(2)} 12:00:00",
+                                                "end_date": f"{day(2)} 18:00:00", "venue": {"city": "Atlanta", "geo_lat": 33.7, "geo_lng": -84.4}}]}
+        patch, _ = use_web({
+            "https://brew.example/wp-json/tribe/events/v1/events?start_date=*": (200, "x"),
+        })
+        pages = iter([json.dumps(page1), json.dumps(page2)])
+        def fake(url, **kw):
+            if "robots.txt" in url:
+                return 404, url, "", ""
+            return 200, url, "application/json", next(pages)
+        with mock.patch.object(common, "_raw_get", fake):
+            common._robots.clear()
+            events = formats.read_tribe({"key": "brew", "url": "https://brew.example"}, CTX)
+        self.assertEqual([(e["title"], e["area"], e["end"], e["cost"]) for e in events], [("Brewery Bingo", "Jamestown", "21:00", "Free")])
+
+    def test_localist(self):
+        data = {"page": {"total": 1}, "events": [{"event": {
+            "id": 55, "title": "Planetarium Show", "location_name": "Science Hall", "description_text": "Stars.",
+            "localist_url": "https://cal.example/event/55", "free": True, "geo": {"city": "Greensboro"},
+            "event_instances": [{"event_instance": {"start": f"{day(4)}T18:00:00-05:00", "end": None}},
+                                {"event_instance": {"start": f"{day(11)}T18:00:00-05:00"}}]}},
+            {"event": {"id": 56, "title": "Webinar", "experience": "virtual",
+                       "event_instances": [{"event_instance": {"start": f"{day(4)}T18:00:00-05:00"}}]}}]}
+        patch, _ = use_web({"https://cal.example/api/2/events*": json.dumps(data)})
+        with patch:
+            events = formats.read_localist({"key": "cal", "url": "https://cal.example"}, CTX)
+        self.assertEqual([(e["title"], e["date"], e["cost"]) for e in events],
+                         [("Planetarium Show", day(4).isoformat(), "Free"), ("Planetarium Show", day(11).isoformat(), "Free")])
+
+    def test_squarespace(self):
+        ms = lambda d, h: int(datetime(d.year, d.month, d.day, h, tzinfo=TZ).timestamp() * 1000)
+        data = {"upcoming": [{"id": "abc", "title": "Pottery Night", "startDate": ms(day(6), 18), "endDate": ms(day(6), 20),
+                              "location": {"addressTitle": "Clay Studio", "addressLine2": "Greensboro, NC, 27401"},
+                              "fullUrl": "/events/pottery"}]}
+        patch, _ = use_web({"https://studio.example/events?format=json": json.dumps(data)})
+        with patch:
+            events = formats.read_squarespace({"key": "studio", "url": "https://studio.example/events"}, CTX)
+        self.assertEqual((events[0]["title"], events[0]["start"], events[0]["end"], events[0]["place"], events[0]["link"]),
+                         ("Pottery Night", "18:00", "20:00", "Clay Studio", "https://studio.example/events/pottery"))
+
+
+# ---------------------------------------------------------------------------
+# The detector
+# ---------------------------------------------------------------------------
+
+class Detector(unittest.TestCase):
+    def test_finds_every_kind_of_listing_and_skips_banned_sites(self):
+        page = (
+            '<html><head><link rel="stylesheet" href="/wp-content/plugins/the-events-calendar/x.css"></head><body>'
+            '<a href="/events/">Upcoming Events</a> <a href="/about">About us</a>'
+            '<a href="webcal://club.example/cal.ics">Subscribe</a>'
+            '<iframe src="https://calendar.google.com/calendar/embed?src=club%40gmail.com&amp;ctz=America/New_York"></iframe>'
+            '<a href="https://www.etix.com/ticket/v/1234/the-club">Tickets</a>'
+            '<a href="https://www.eventbrite.com/o/club-123">Eventbrite</a>'
+            '<a href="https://www.facebook.com/club/events">Facebook</a>'
+            '<a href="https://calendar.club.example/">Calendar</a></body></html>')
+        cands, links = formats.detect("https://club.example/", page)
+        kinds = {(c["type"], c["url"]) for c in cands}
+        self.assertIn(("tribe", "https://club.example"), kinds)
+        self.assertIn(("ical", "https://club.example/cal.ics"), kinds)
+        self.assertIn(("ical", "https://calendar.google.com/calendar/ical/club%40gmail.com/public/basic.ics"), kinds)
+        self.assertIn(("jsonld", "https://www.etix.com/ticket/v/1234/the-club"), kinds)
+        self.assertFalse(any("eventbrite" in u or "facebook" in u for _, u in kinds))
+        self.assertEqual(links[0], "https://club.example/events/")
+        self.assertIn("https://calendar.club.example/", links)
+        self.assertNotIn("https://club.example/about", links)
+
+
+# ---------------------------------------------------------------------------
+# The whole thing: scout a made-up city, then collect it
+# ---------------------------------------------------------------------------
+
+class WholeSystem(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        (self.tmp / "cities").mkdir()
+        (self.tmp / "cities" / "testville.json").write_text(json.dumps({"name": "Testville, NC", "radiusKm": 30}))
+        self.patches = [mock.patch.object(common, "CITIES_DIR", self.tmp / "cities"),
+                        mock.patch.object(common, "DATA_DIR", self.tmp / "data"),
+                        mock.patch.object(common, "ROOT", self.tmp),
+                        mock.patch.object(scout, "DATA_DIR", self.tmp / "data"),
+                        mock.patch.object(collect, "DATA_DIR", self.tmp / "data"),
+                        mock.patch.object(collect, "ROOT", self.tmp)]
+        for p in self.patches:
+            p.start()
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+        shutil.rmtree(self.tmp)
+
+    def web(self):
+        venues = {"elements": [
+            {"tags": {"amenity": "bar", "name": "The Blind Tiger", "website": "https://tiger.example"}},
+            {"tags": {"craft": "brewery", "name": "Hop Shop", "website": "hop.example"}},
+            {"tags": {"amenity": "library", "name": "Main Library", "contact:website": "https://library.example/"}},
+            {"tags": {"amenity": "pub", "name": "Second Tiger Entrance", "website": "https://www.tiger.example/"}},
+            {"tags": {"amenity": "cinema", "name": "Social Only", "website": "https://facebook.com/socialonly"}},
+        ]}
+        towns = {"elements": [{"tags": {"name": "Testville"}}, {"tags": {"name": "Greensboro"}}]}
+        tiger_events = page_with({"@type": "MusicEvent", "name": "Tiger Live", "startDate": f"{day(2)}T21:00:00-05:00",
+                                  "location": {"name": "The Blind Tiger", "address": {"addressLocality": "Greensboro"}}})
+        hop_ics = calendar(vevent(DTSTART=day(-7).strftime("%Y%m%dT190000"), RRULE="FREQ=WEEKLY", UID="trivia@hop",
+                                  SUMMARY="Trivia Night", LOCATION="Hop Shop\\, 1 Main St\\, Greensboro"))
+        pages = {
+            "https://nominatim.openstreetmap.org/search*": json.dumps([{"lat": "36.07", "lon": "-79.79"}]),
+            "https://timeapi.io/*": json.dumps({"timeZone": "America/New_York"}),
+            "https://tiger.example": '<a href="/calendar">Calendar</a>',
+            "https://tiger.example/calendar": tiger_events,
+            "https://hop.example": '<a href="https://hop.example/trivia.ics">Add our calendar</a>',
+            "https://hop.example/trivia.ics": hop_ics,
+            "https://library.example/": "<p>Hours: 9 to 5</p>",
+            "https://www.uncg.edu/*": (500, "down"),
+        }
+        web = FakeWeb(pages)
+
+        def fake(url, timeout=None, data=None, accept="*/*", headers=None):
+            if "overpass" in url:
+                web.asked.append(url)
+                asked_for_towns = b"place" in (data or b"")
+                return 200, url, "application/json", json.dumps(towns if asked_for_towns else venues)
+            return web(url, timeout, data, accept, headers)
+        common._robots.clear()
+        return mock.patch.object(common, "_raw_get", fake), web
+
+    def test_scout_then_collect(self):
+        patch, web = self.web()
+        with patch:
+            self.assertEqual(scout.main(["--force"]), 0)
+            found = json.loads((self.tmp / "data" / "testville" / "sources.json").read_text())
+            by_site = {s["site"]: s for s in found["sources"]}
+            self.assertEqual(set(by_site), {"tiger.example", "hop.example"})
+            self.assertEqual(by_site["tiger.example"]["type"], "jsonld")
+            self.assertEqual(by_site["hop.example"]["type"], "ical")
+            self.assertEqual(found["sitesVisited"], 3)  # tiger, hop, library (facebook skipped, tiger counted once)
+            self.assertFalse(any("facebook" in u for u in web.asked))
+
+            collect.main()
+        out = json.loads((self.tmp / "events.json").read_text())
+        titles = [e["title"] for e in out["events"]]
+        self.assertIn("Tiger Live", titles)
+        self.assertGreaterEqual(titles.count("Trivia Night"), 7)
+        self.assertTrue(all(e["status"] == "confirmed" for e in out["events"]))
+        self.assertTrue((self.tmp / "run-log.json").exists())
+
+    def test_rescout_skips_dead_sites(self):
+        patch, web = self.web()
+        with patch:
+            scout.main(["--force"])
+        patch, web = self.web()
+        with patch:
+            scout.main(["--force"])
+        self.assertNotIn("https://library.example/", web.asked)  # nothing there last time
+
+
+# ---------------------------------------------------------------------------
+# Merging runs
+# ---------------------------------------------------------------------------
+
+def ev(title, d, start="19:00", source="a"):
+    return {"id": f"{source}-{title}-{d}", "title": title, "date": d, "start": start, "from": source}
+
+
+class Merging(unittest.TestCase):
+    SOURCES = [{"key": "a"}, {"key": "b"}]
+
+    def test_failed_source_keeps_old_events_as_unconfirmed(self):
+        prev = {"events": [ev("Old Show", day(2).isoformat())]}
+        events, status = collect.merge({"a": None, "b": []}, prev, TODAY, self.SOURCES, "now")
+        self.assertEqual([(e["title"], e["status"]) for e in events], [("Old Show", "unconfirmed")])
+        self.assertEqual(status["a"]["failsInARow"], 1)
+
+    def test_first_seen_survives_and_duplicates_merge(self):
+        first, _ = collect.merge({"a": [ev("Show", day(2).isoformat())], "b": []}, {}, TODAY, self.SOURCES, "run1")
+        second, _ = collect.merge({"a": [ev("Show", day(2).isoformat())], "b": [ev("SHOW!", day(2).isoformat(), source="b")]},
+                                  {"events": first}, TODAY, self.SOURCES, "run2")
+        self.assertEqual(len(second), 1)
+        self.assertEqual((second[0]["firstSeen"], second[0]["lastChecked"], second[0]["from"]), ("run1", "run2", "a"))
+
+    def test_past_and_far_events_dropped(self):
+        found = [ev("Yesterday", day(-1).isoformat()), ev("Too Far", day(90).isoformat()), ev("Soon", day(1).isoformat())]
+        events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
+        self.assertEqual([e["title"] for e in events], ["Soon"])
+
+
+class CityFiles(unittest.TestCase):
+    def test_the_real_city_files_load(self):
+        cities = common.load_cities()
+        self.assertTrue(cities)
+        self.assertEqual(sum(1 for c in cities if c.get("default")), 1)
+        for c in cities:
+            ZoneInfo(c.get("timezone", "UTC"))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,31 +1,69 @@
 # lark-events
 
-The event feed for Lark. Every night, GitHub runs the collector here, and it
-saves a fresh `events.json`. The Lark app downloads that file each time it
-opens, so new events show up without touching anything.
+The event engine for Lark. Give it any place, and it finds what's happening
+there on its own, then keeps the list fresh every night. Nothing in the code
+is written for one city or one website.
 
 This repo is public on purpose: it only holds public event listings and the
 code that gathers them. The app itself stays in the private `something-to-do`
 repo.
 
+## How it works
+
+1. **Find the place.** It looks up the city on OpenStreetMap (a free map of
+   the whole world) and lists the towns around it.
+2. **Find the spots.** It asks OpenStreetMap for every nearby place that hosts
+   things and has a website: theaters, bars, breweries, libraries, colleges,
+   museums, venues, bookstores, rec centers, city hall, clubs.
+3. **Check each website.** It visits the site and its events or calendar pages
+   and looks for event listings in the standard formats most sites use behind
+   the scenes:
+   - calendar files (`.ics`), including Google Calendar embeds and repeating events
+   - hidden event tags that sites add for Google (schema.org `Event`)
+   - common calendar plugins (The Events Calendar, Localist, Squarespace)
+   - venue pages on ticket sites that carry the same hidden tags
+4. **Keep what works.** Sites that really list upcoming events nearby are saved
+   as sources. That's the **scout** (`scout.py`). It runs about once a week per
+   city, and skips sites that had nothing for 30 days.
+5. **Collect every night.** The **collector** (`collect.py`) reads every saved
+   source, drops past, far-away, cancelled, online-only and duplicate events,
+   and saves the rest.
+
+Lark never collects from Eventbrite, Facebook, Instagram or other sites that
+don't allow it.
+
 ## What's here
 
 | File | What it does |
 |---|---|
-| `sources/greensboro.json` | Where to look for Greensboro-area events, plus the town names used to tell where an event is. One file per city. |
-| `collect.py` | Downloads each source, turns events into the app's shape, drops past and duplicate events, saves `events.json`. |
-| `test_collect.py` | Automatic checks for the collector, with fake calendars (no internet). They run before every nightly collection. |
-| `events.json` | The events the app shows. Written by the collector, don't edit by hand. Each event has `firstSeen`, `lastChecked` and `status` (`confirmed` or `unconfirmed`). |
-| `run-log.json` | One entry per run, newest first: which sources worked, how many events each found, and any errors. Keeps about two months. |
-| `.github/workflows/collect.yml` | The nightly schedule that runs everything on GitHub for free. |
+| `cities/*.json` | One file per place Lark covers. Only `"name"` is required, like `"Austin, TX"`. Optional: `"radiusKm"` (default 40), `"timezone"`, `"default": true` for the city the app shows, `"extra"` for sources you add by hand, or `"lat"`/`"lon"` instead of a name. |
+| `scout.py` | Finds each city's event sources (steps 1 to 4). |
+| `collect.py` | Reads every source and saves the events (step 5). |
+| `formats.py` | Readers for each event format, plus the detector that spots them on any page. |
+| `common.py` | Shared tools: polite downloading (respects robots.txt), dates, text, the app's event shape. |
+| `test_lark.py` | Automatic checks with a fake internet. They run before every nightly run. |
+| `data/<city>/events.json` | That city's upcoming events. |
+| `data/<city>/sources.json` | What the scout found: each source, its type and how many events it had. |
+| `data/<city>/run-log.json` | One entry per night: how many events, which sources failed and why. |
+| `data/<city>/checked.json` | Every website the scout visited and what it found, so dead ones get skipped. |
+| `data/<city>/place.json` | Where the city is, its towns and its time zone. |
+| `events.json`, `run-log.json` | Copies for the default city. This is the file the app downloads. |
+| `.github/workflows/collect.yml` | The nightly schedule that runs it all on GitHub for free. |
 
 ## Common jobs
 
-- **Run it now:** Actions tab > "Collect events" > "Run workflow".
-- **Run it on your laptop:** `python collect.py` from this folder.
-- **Run the checks:** `python -m unittest test_collect.py`
-- **Add a source:** copy a block in `sources/greensboro.json`, change the key, name and links, push. Calendar feeds (links with `?ical=1` or ending in `.ics`) work today. Leave out `"page"` if the feed is one file.
-- **See what broke:** open `run-log.json`, or the yellow warnings on the latest run in the Actions tab.
+- **Run it now:** Actions tab > "Collect events" > "Run workflow". Tick "Scout every city again" to re-scout right away.
+- **Add a city:** make `cities/<name>.json` with `{"name": "Asheville, NC"}`. The next run scouts it.
+- **Run it on your laptop:** `python scout.py --force` then `python collect.py`.
+- **Run the checks:** `python -m unittest test_lark.py`
+- **See what it found:** `data/<city>/sources.json`. **See what broke:** `data/<city>/run-log.json`.
+
+## Optional boosts (free keys, added as GitHub secrets)
+
+- `TICKETMASTER_KEY`: adds every Ticketmaster event near each city. Free key at developer.ticketmaster.com.
+- `BRAVE_API_KEY`: the scout also web-searches each city ("open mic", "run club", "trivia night"...) to find listings that aren't on the map.
+
+To add one: repo Settings > Secrets and variables > Actions > New repository secret.
 
 ## If nightly runs stop
 
