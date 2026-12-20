@@ -391,6 +391,14 @@ class Merging(unittest.TestCase):
         events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
         self.assertEqual([e["title"] for e in events], ["Closing Reception: Spring Show"])
 
+    def test_online_birthdays_and_away_games_are_skipped(self):
+        found = [ev("Reiki Meditation (online)", day(1).isoformat()), ev("Lisa's Birthday", day(1).isoformat()),
+                 ev("Greensboro College At Methodist University", day(1).isoformat()),
+                 ev("Women's Basketball vs Furman University", day(2).isoformat()),
+                 ev("Live Music at The Blind Tiger", day(2).isoformat())]
+        events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
+        self.assertEqual([e["title"] for e in events], ["Live Music at The Blind Tiger", "Women's Basketball vs Furman University"])
+
     def test_past_and_far_events_dropped(self):
         found = [ev("Yesterday", day(-1).isoformat()), ev("Too Far", day(90).isoformat()), ev("Soon", day(1).isoformat())]
         events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
