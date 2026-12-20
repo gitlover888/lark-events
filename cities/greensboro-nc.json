@@ -1,0 +1,23 @@
+{
+  "name": "Greensboro, NC",
+  "timezone": "America/New_York",
+  "radiusKm": 40,
+  "default": true,
+  "note": "A city Lark covers. The scout finds sources on its own. Add a source by hand under \"extra\" only if the scout misses it.",
+  "extra": [
+    {
+      "key": "uncg",
+      "name": "UNC Greensboro events",
+      "type": "ical",
+      "url": "https://www.uncg.edu/events/list/?ical=1",
+      "page": "https://www.uncg.edu/events/list/page/{n}/?ical=1"
+    },
+    {
+      "key": "uncg-uc",
+      "name": "UNCG University Communications events",
+      "type": "ical",
+      "url": "https://uc.uncg.edu/events/list/?ical=1",
+      "page": "https://uc.uncg.edu/events/list/page/{n}/?ical=1"
+    }
+  ]
+}
