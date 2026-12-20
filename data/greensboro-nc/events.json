@@ -1,177 +1,179 @@
 {
  "note": "Written by collect.py every night. Don't edit by hand.",
  "city": "Greensboro, NC",
- "updated": "2026-12-20T17:07:12",
+ "updated": "2026-12-20T17:12:15",
  "sources": {
   "uncg": {
-   "lastTry": "2026-12-20T17:07:12",
-   "ok": false,
-   "failsInARow": 1
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
+   "ok": true,
+   "found": 11,
+   "failsInARow": 0
   },
   "uncg-uc": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 7,
    "failsInARow": 0
   },
   "emeraldpointe-com-ical": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 30,
    "failsInARow": 0
   },
   "emeraldpointe-com-ical-2": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 30,
    "failsInARow": 0
   },
   "chsnc-org-ical": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 30,
    "failsInARow": 0
   },
   "vpa-uncg-edu-ical": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 15,
    "failsInARow": 0
   },
   "vpa-uncg-edu-ical-2": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 15,
    "failsInARow": 0
   },
   "gtcc-edu-ical": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 10,
    "failsInARow": 0
   },
   "mbcmuseum-com-ical": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 8,
    "failsInARow": 0
   },
   "greensborohistory-org-ical": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 4,
    "failsInARow": 0
   },
   "greensborohistory-org-ical-2": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 4,
    "failsInARow": 0
   },
   "chsnc-org-ical-2": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 2,
    "failsInARow": 0
   },
   "tastingroomgso-com-ical": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "tastingroomgso-com-ical-2": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "unfetteredbooks-com-ical": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "unfetteredbooks-com-ical-2": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "elonphoenix-com-jsonld": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 15,
    "failsInARow": 0
   },
   "greensborocollegesports-com-jsonld": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 13,
    "failsInARow": 0
   },
   "mbcmuseum-com-jsonld": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 8,
    "failsInARow": 0
   },
   "hirschwellnessnetwork-org-jsonld": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 6,
    "failsInARow": 0
   },
   "thecomedyzone-com-jsonld": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 5,
    "failsInARow": 0
   },
   "indigo-art-studio-com-jsonld": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "indigo-art-studio-com-jsonld-2": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "pigpounder-com-jsonld": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "thecomedyzone-com-jsonld-2": {
-   "lastTry": "2026-12-20T17:07:12",
-   "lastSuccess": "2026-12-20T17:07:12",
+   "lastTry": "2026-12-20T17:12:15",
+   "lastSuccess": "2026-12-20T17:12:15",
    "ok": true,
    "found": 1,
    "failsInARow": 0
@@ -194,7 +196,7 @@
    "from": "greensborohistory-org-ical",
    "endDate": "2027-01-03",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -212,7 +214,7 @@
    "link": "https://thecomedyzone.com/shows/365885",
    "from": "thecomedyzone-com-jsonld-2",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -230,7 +232,7 @@
    "link": "https://emeraldpointe.com/event/closed-555/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -248,12 +250,12 @@
    "link": "",
    "from": "unfetteredbooks-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "uncg-uc-10000467-1797854400-1797861600",
-   "title": "Men’s Basketball vs Carolina University",
+   "id": "uncg-10001264-1797854400-1797861600",
+   "title": "Men's Basketball vs Carolina University",
    "date": "2026-12-21",
    "start": "12:00",
    "end": "14:00",
@@ -263,10 +265,10 @@
    "age": "?",
    "tag": "sport",
    "note": "The UNCG Spartans Men’s Basketball Team takes on Carolina University Tuesday, December 21st at 12PM in Bodford Arena. Parking is FREE in the Walker Parking Deck an hour before gametime. UNCG Students get in for FREE. General Patrons can...",
-   "link": "https://uc.uncg.edu/event/mens-basketball-vs-carolina-university/",
-   "from": "uncg-uc",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "link": "https://www.uncg.edu/event/mens-basketball-vs-carolina-university/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -284,7 +286,7 @@
    "link": "https://chsnc.org/event/parenting-tweens-teens-irl-3/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -302,7 +304,7 @@
    "link": "https://emeraldpointe.com/event/closed-556/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -320,7 +322,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/paper-decoration-pastepaper-and-suminagashi-in-person-with-susanne-baker/",
    "from": "hirschwellnessnetwork-org-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -338,7 +340,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/tuesdays-at-triad-yoga-online-and-in-person-with-terry-brown-33/",
    "from": "hirschwellnessnetwork-org-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -356,7 +358,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -374,7 +376,7 @@
    "link": "https://emeraldpointe.com/event/closed-557/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -392,7 +394,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/scrapbook-crop-open-studio-in-person-with-dalene-j-lowery-12/",
    "from": "hirschwellnessnetwork-org-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -410,7 +412,7 @@
    "link": "https://emeraldpointe.com/event/closed-558/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -429,7 +431,7 @@
    "from": "unfetteredbooks-com-ical-2",
    "endDate": "2026-12-30",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -447,7 +449,7 @@
    "link": "https://emeraldpointe.com/event/closed-559/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -466,7 +468,7 @@
    "from": "greensborohistory-org-ical",
    "endDate": "2026-12-25",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -484,7 +486,7 @@
    "link": "https://emeraldpointe.com/event/closed-560/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -502,7 +504,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/therapeutic-aquatics-in-person-at-club-fitness-oak-branch-location-26/",
    "from": "hirschwellnessnetwork-org-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -520,7 +522,7 @@
    "link": "https://emeraldpointe.com/event/closed-561/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -538,7 +540,7 @@
    "link": "https://emeraldpointe.com/event/closed-562/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -557,7 +559,7 @@
    "from": "mbcmuseum-com-ical",
    "endDate": "2026-12-29",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -575,7 +577,7 @@
    "link": "https://chsnc.org/event/80617/2026-12-28/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -593,7 +595,7 @@
    "link": "https://emeraldpointe.com/event/closed-563/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -611,7 +613,7 @@
    "link": "https://greensborohistory.org/event/museum-offices-closed-city-winter-break-christmas-holiday/",
    "from": "greensborohistory-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -629,12 +631,12 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/tuesdays-at-triad-yoga-online-and-in-person-with-terry-brown-34/",
    "from": "hirschwellnessnetwork-org-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "uncg-uc-10000468-1798570800-1798578000",
-   "title": "Women’s Basketball vs Furman",
+   "id": "uncg-10001265-1798570800-1798578000",
+   "title": "Women's Basketball vs Furman",
    "date": "2026-12-29",
    "start": "19:00",
    "end": "21:00",
@@ -644,10 +646,10 @@
    "age": "?",
    "tag": "sport",
    "note": "The UNCG Spartans Women’s Basketball Team takes on Furman University Tuesday December 29th at 7PM in Bodford Arena. Parking is FREE in the Walker Parking Deck an hour before gametime. UNCG Students get in for FREE. General Patrons can...",
-   "link": "https://uc.uncg.edu/event/womens-basketball-vs-furman/",
-   "from": "uncg-uc",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "link": "https://www.uncg.edu/event/womens-basketball-vs-furman/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -665,12 +667,12 @@
    "link": "https://emeraldpointe.com/event/closed-564/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "uncg-uc-10000469-1798657200-1798664400",
-   "title": "Men’s Basketball vs The Citadel",
+   "id": "uncg-10001266-1798657200-1798664400",
+   "title": "Men's Basketball vs The Citadel",
    "date": "2026-12-30",
    "start": "19:00",
    "end": "21:00",
@@ -680,10 +682,10 @@
    "age": "?",
    "tag": "sport",
    "note": "The UNCG Spartans Men’s Basketball Team takes on THE CITADEL – the Military College of South Carolina Wednesday, December 30th at 7PM in Bodford Arena. Parking is FREE in the Walker Parking Deck an hour before gametime. UNCG Students get...",
-   "link": "https://uc.uncg.edu/event/mens-basketball-vs-the-citadel/",
-   "from": "uncg-uc",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "link": "https://www.uncg.edu/event/mens-basketball-vs-the-citadel/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -701,7 +703,7 @@
    "link": "https://emeraldpointe.com/event/closed-565/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -719,7 +721,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -737,7 +739,7 @@
    "link": "https://emeraldpointe.com/event/closed-566/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -755,7 +757,7 @@
    "link": "https://emeraldpointe.com/event/closed-567/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -773,7 +775,7 @@
    "link": "https://greensborohistory.org/event/museum-closed-new-years-day-4/",
    "from": "greensborohistory-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -791,7 +793,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/botanical-bliss-thyroid-in-person-with-dr-brianna-jones/",
    "from": "hirschwellnessnetwork-org-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -809,12 +811,12 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "uncg-uc-10000470-1798898400-1798905600",
-   "title": "Men’s Basketball vs Wofford",
+   "id": "uncg-10001267-1798898400-1798905600",
+   "title": "Men's Basketball vs Wofford",
    "date": "2027-01-02",
    "start": "14:00",
    "end": "16:00",
@@ -824,10 +826,10 @@
    "age": "?",
    "tag": "sport",
    "note": "The UNCG Spartans Men’s Basketball Team takes on Wofford College Saturday, January 2nd at 2PM in Bodford Arena. Parking is FREE in the Walker Parking Deck an hour before gametime. UNCG Students get in for FREE. General Patrons can purchase...",
-   "link": "https://uc.uncg.edu/event/mens-basketball-vs-wofford/",
-   "from": "uncg-uc",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "link": "https://www.uncg.edu/event/mens-basketball-vs-wofford/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -845,7 +847,7 @@
    "link": "https://emeraldpointe.com/event/closed-568/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -863,7 +865,7 @@
    "link": "https://www.pigpounder.com/event-details/pig-pounder-sunday-walk-run-club-2027-01-03-13-00",
    "from": "pigpounder-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -881,7 +883,7 @@
    "link": "https://www.indigo-art-studio.com/event-details/desert-winter-5",
    "from": "indigo-art-studio-com-jsonld-2",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -899,7 +901,7 @@
    "link": "https://emeraldpointe.com/event/closed-569/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -917,7 +919,7 @@
    "link": "https://emeraldpointe.com/event/closed-570/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -935,7 +937,7 @@
    "link": "https://chsnc.org/event/intensive-permanency-support-group-for-cfr-caregivers-8/2027-01-05/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -953,7 +955,7 @@
    "link": "https://emeraldpointe.com/event/closed-571/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -971,7 +973,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -989,7 +991,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1007,7 +1009,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1025,7 +1027,7 @@
    "link": "",
    "from": "tastingroomgso-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1043,7 +1045,7 @@
    "link": "https://emeraldpointe.com/event/closed-572/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1061,7 +1063,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1079,7 +1081,7 @@
    "link": "https://chsnc.org/event/when-the-truth-feels-unsafe-understanding-why-children-lie-and-responding-through-a-trauma-informed-lens/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1097,7 +1099,7 @@
    "link": "https://chsnc.org/event/online-foster-parent-info-session-1-7-27/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1115,7 +1117,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1133,7 +1135,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1151,7 +1153,7 @@
    "link": "https://emeraldpointe.com/event/closed-573/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1169,7 +1171,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1187,7 +1189,7 @@
    "link": "https://mbcmuseum.com/event/sourdoughwbreadservice/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1205,7 +1207,7 @@
    "link": "https://emeraldpointe.com/event/closed-574/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1223,7 +1225,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1241,7 +1243,7 @@
    "link": "https://emeraldpointe.com/event/closed-575/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1259,7 +1261,7 @@
    "link": "https://emeraldpointe.com/event/closed-576/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1277,7 +1279,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1295,7 +1297,7 @@
    "link": "https://emeraldpointe.com/event/closed-577/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1313,7 +1315,7 @@
    "link": "https://mbcmuseum.com/event/family-book-cook-2/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1331,7 +1333,7 @@
    "link": "https://chsnc.org/event/expect-the-expected-how-parents-can-understand-and-reframe-expectations-4/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1349,7 +1351,7 @@
    "link": "https://chsnc.org/event/intensive-permanency-support-group-for-cfr-caregivers-8/2027-01-12/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1367,7 +1369,7 @@
    "link": "https://chsnc.org/event/adoption-journeys-support-group-2-2/2027-01-12/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1385,7 +1387,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1403,7 +1405,7 @@
    "link": "https://emeraldpointe.com/event/closed-578/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1421,7 +1423,7 @@
    "link": "https://chsnc.org/event/complex-trauma-and-young-children-2/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1439,7 +1441,7 @@
    "link": "https://chsnc.org/event/online-foster-parent-info-session-1-13-27/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1457,7 +1459,7 @@
    "link": "",
    "from": "tastingroomgso-com-ical-2",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1475,12 +1477,12 @@
    "link": "https://chsnc.org/event/substance-abuse-through-the-lens-of-trauma-7/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "uncg-uc-10000471-1799866800-1799874000",
-   "title": "Men’s Basketball vs Western Carolina",
+   "id": "uncg-10001270-1799866800-1799874000",
+   "title": "Men's Basketball vs Western Carolina",
    "date": "2027-01-13",
    "start": "19:00",
    "end": "21:00",
@@ -1490,10 +1492,10 @@
    "age": "?",
    "tag": "sport",
    "note": "The UNCG Spartans Men’s Basketball Team takes on Western Carolina University Wednesday, January 13th at 7PM in Bodford Arena. Parking is FREE in the Walker Parking Deck an hour before gametime. UNCG Students get in for FREE. General...",
-   "link": "https://uc.uncg.edu/event/mens-basketball-vs-western-carolina/",
-   "from": "uncg-uc",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "link": "https://www.uncg.edu/event/mens-basketball-vs-western-carolina/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1511,7 +1513,7 @@
    "link": "https://chsnc.org/event/the-lighthouse-series-iep-roadmap/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1529,7 +1531,7 @@
    "link": "https://emeraldpointe.com/event/closed-579/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1547,7 +1549,7 @@
    "link": "https://chsnc.org/event/sayso-yalc-meeting-virtual-2/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1565,7 +1567,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1583,7 +1585,7 @@
    "link": "https://thecomedyzone.com/shows/336844",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1601,7 +1603,7 @@
    "link": "https://vpa.uncg.edu/single-event/haven-trio-2/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1619,7 +1621,7 @@
    "link": "https://emeraldpointe.com/event/closed-580/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1637,7 +1639,7 @@
    "link": "https://thecomedyzone.com/shows/336845",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1655,7 +1657,7 @@
    "link": "https://thecomedyzone.com/shows/336846",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1673,7 +1675,7 @@
    "link": "https://emeraldpointe.com/event/closed-581/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1691,12 +1693,12 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "uncg-uc-10000472-1800108000-1800115200",
-   "title": "Men’s Basketball vs ETSU",
+   "id": "uncg-10001272-1800108000-1800115200",
+   "title": "Men's Basketball vs ETSU",
    "date": "2027-01-16",
    "start": "14:00",
    "end": "16:00",
@@ -1706,10 +1708,10 @@
    "age": "?",
    "tag": "sport",
    "note": "The UNCG Spartans Men’s Basketball Team takes on East Tennessee State University Saturday, January 16th at 2PM in Bodford Arena. Parking is FREE in the Walker Parking Deck an hour before gametime. UNCG Students get in for FREE. General...",
-   "link": "https://uc.uncg.edu/event/mens-basketball-vs-etsu/",
-   "from": "uncg-uc",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "link": "https://www.uncg.edu/event/mens-basketball-vs-etsu/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1727,7 +1729,7 @@
    "link": "https://vpa.uncg.edu/single-event/gagnon-feris-crossroads/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1745,7 +1747,7 @@
    "link": "https://thecomedyzone.com/shows/336848",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1763,7 +1765,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1781,7 +1783,7 @@
    "link": "https://thecomedyzone.com/shows/336847",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1799,7 +1801,7 @@
    "link": "https://emeraldpointe.com/event/closed-582/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1817,7 +1819,7 @@
    "link": "https://emeraldpointe.com/event/closed-583/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1835,7 +1837,7 @@
    "link": "https://chsnc.org/event/sayso-monthly-sra-meeting-virtual/2027-01-18/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1853,7 +1855,7 @@
    "link": "https://mbcmuseum.com/event/day-camp-naturemakers/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1871,7 +1873,7 @@
    "link": "https://mbcmuseum.com/event/day-camp-shapeshifters/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1889,7 +1891,7 @@
    "link": "https://emeraldpointe.com/event/closed-584/",
    "from": "emeraldpointe-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1907,7 +1909,7 @@
    "link": "https://chsnc.org/event/coffee-with-trudy-a-space-to-pause-4/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1925,7 +1927,7 @@
    "link": "https://chsnc.org/event/kinship-connections-support-group-2/2027-01-19/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1943,7 +1945,7 @@
    "link": "https://chsnc.org/event/online-foster-parent-info-session-1-19-27/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1961,7 +1963,7 @@
    "link": "https://vpa.uncg.edu/single-event/student-artist-competition-finals-5/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1979,7 +1981,7 @@
    "link": "https://chsnc.org/event/intensive-permanency-support-group-for-cfr-caregivers-8/2027-01-19/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -1997,12 +1999,12 @@
    "link": "https://chsnc.org/event/the-3-bs-of-neurobiology-brain-body-and-behavior/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "uncg-uc-10000473-1800385200-1800392400",
-   "title": "Women’s Basketball vs Wofford",
+   "id": "uncg-10001273-1800385200-1800392400",
+   "title": "Women's Basketball vs Wofford",
    "date": "2027-01-19",
    "start": "19:00",
    "end": "21:00",
@@ -2012,10 +2014,10 @@
    "age": "?",
    "tag": "sport",
    "note": "The UNCG Spartans Women’s Basketball Team takes on Wofford College Tuesday January 19th at 7PM in Bodford Arena. Parking is FREE in the Walker Parking Deck an hour before gametime. UNCG Students get in for FREE. General Patrons can...",
-   "link": "https://uc.uncg.edu/event/womens-basketball-vs-wofford/",
-   "from": "uncg-uc",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "link": "https://www.uncg.edu/event/womens-basketball-vs-wofford/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2033,7 +2035,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2051,7 +2053,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2069,7 +2071,7 @@
    "link": "https://chsnc.org/event/calendar-conversation-cards-skills-workshop-17/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2087,7 +2089,7 @@
    "link": "https://chsnc.org/event/calendar-conversation-cards-creating-opportunities-for-meaningful-conversations/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2105,7 +2107,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2123,7 +2125,7 @@
    "link": "https://vpa.uncg.edu/single-event/ciompi-quartet-portfolio-project-2027/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2141,7 +2143,7 @@
    "link": "https://mbcmuseum.com/event/pizza-pan-dough-day/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2159,7 +2161,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2177,7 +2179,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2195,7 +2197,7 @@
    "link": "https://mbcmuseum.com/event/chicken-noodle-soup/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2213,7 +2215,7 @@
    "link": "https://mbcmuseum.com/event/mini-worlds-day-camp/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2231,7 +2233,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2249,7 +2251,7 @@
    "link": "https://www.indigo-art-studio.com/event-details/bob-ross-inspired-acrylic-painting-course-part-1-7",
    "from": "indigo-art-studio-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2267,7 +2269,7 @@
    "link": "https://chsnc.org/event/80617/2027-01-25/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2285,7 +2287,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2303,7 +2305,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2321,7 +2323,7 @@
    "link": "https://chsnc.org/event/arc-attachment-regulation-competency-reflections-2/2027-01-27/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2339,7 +2341,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2357,7 +2359,7 @@
    "link": "https://chsnc.org/event/online-foster-parent-info-session-1-29-27/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2375,7 +2377,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2393,7 +2395,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2411,7 +2413,7 @@
    "link": "https://chsnc.org/event/foster-parent-support-group-statewide-16/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2429,7 +2431,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2447,7 +2449,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2465,7 +2467,7 @@
    "link": "https://chsnc.org/event/arc-attachment-regulation-competency-reflections-2/2027-02-03/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2483,25 +2485,25 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "vpa-uncg-edu-ical-10003933-1801857600-1801857600",
+   "id": "uncg-10001236-1801857600-1801864800",
    "title": "Samara Joy",
    "date": "2027-02-05",
    "start": "20:00",
-   "end": "",
-   "place": "UNCG Auditorium, 408 Tate Street",
+   "end": "22:00",
+   "place": "UNCG Auditorium, 408 Tate St",
    "area": "Greensboro",
    "cost": "?",
    "age": "?",
    "tag": "music",
-   "note": "A native of the Bronx, Samara Joy became entranced by classic R&B as a child and cut her teeth as a singer in her church’s gospel choir. And while her family history is deeply musical—her grandparents helmed the Philadelphia gospel group...",
-   "link": "https://vpa.uncg.edu/single-event/samara-joy/",
-   "from": "vpa-uncg-edu-ical",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "note": "An American jazz singer, Samara Joy has received six Grammy Awards, including Best New Artist in 2023.",
+   "link": "https://www.uncg.edu/event/samara-joy/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2519,7 +2521,7 @@
    "link": "https://vpa.uncg.edu/music/degrees-and-programs/music-programs/keyboard-day/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2537,25 +2539,25 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "vpa-uncg-edu-ical-10005341-1801942200-1801949400",
+   "id": "uncg-10001191-1801942200-1801949400",
    "title": "Taylor Takeback ‘27",
    "date": "2027-02-06",
    "start": "19:30",
    "end": "21:30",
-   "place": "UNCG Taylor Theatre, 406 Tate St",
+   "place": "Taylor Theatre, 406 Tate St",
    "area": "Greensboro",
    "cost": "Tickets, see link",
    "age": "?",
    "tag": "theatre",
-   "note": "Conceived by Dominick Amendum, Jennifer Vellenga, and Jim WrenDirected by Jim Wren Dates:Saturday, February 6 at 7:30 p.m.Sunday, February 7 at 2p.m. Tickets: Call the UNCG Theatre Box Office at 336.334.4392 after Aug. 24 or click the...",
-   "link": "https://vpa.uncg.edu/single-event/taylor-takeback-27/2027-02-06/",
-   "from": "vpa-uncg-edu-ical",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "note": "Taylor Takeback ‘27Conceived by Dominick Amendum, Jennifer Vellenga, and Jim WrenDirected by Jim Wren Dates:Saturday, February 6 at 7:30 p.m.Sunday, February 7 at 2 p.m. Tickets: Call the UNCG Theatre Box Office at 336.334.4392 after Aug....",
+   "link": "https://www.uncg.edu/event/taylor-takeback-27/2027-02-06/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2573,7 +2575,7 @@
    "link": "https://chsnc.org/event/sayso-its-my-transition-halifax-county/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2591,7 +2593,7 @@
    "link": "https://vpa.uncg.edu/single-event/taylor-takeback-27/2027-02-07/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2609,7 +2611,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2627,7 +2629,7 @@
    "link": "https://chsnc.org/event/adoption-journeys-support-group-2-2/2027-02-09/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2645,7 +2647,7 @@
    "link": "https://chsnc.org/event/arc-attachment-regulation-competency-reflections-2/2027-02-10/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2663,7 +2665,7 @@
    "link": "https://chsnc.org/event/sayso-yalc-meeting-virtual-3/2027-02-11/",
    "from": "chsnc-org-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2681,25 +2683,25 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "vpa-uncg-edu-ical-10005375-1802374200-1802379600",
+   "id": "uncg-10001254-1802374200-1802379600",
    "title": "Symphonic Band",
    "date": "2027-02-11",
    "start": "19:30",
    "end": "21:00",
-   "place": "UNCG Auditorium, 408 Tate Street",
+   "place": "UNCG Auditorium, 408 Tate St",
    "area": "Greensboro",
    "cost": "?",
    "age": "?",
    "tag": "music",
-   "note": "Event Details Download Program Parking The importance of philanthropy has never been greater. Please consider a gift to the School of Music to support our mission and ensure the future of music at UNCG. Join Our Email List bassoon,...",
-   "link": "https://vpa.uncg.edu/single-event/symphonic-band-14/",
-   "from": "vpa-uncg-edu-ical",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "note": "The Symphonic Band welcomes faculty artist Eric Willie for a program spanning centuries and styles, from the festive energy of Gervasoni and the expressive lyricism of Bach to a new work by Sekhon. The concert closes with H. Owen Reed’s...",
+   "link": "https://www.uncg.edu/event/symphonic-band-5/2027-02-11/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2717,7 +2719,7 @@
    "link": "https://vpa.uncg.edu/single-event/kelly-reynolds-zandmane-recital/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2736,7 +2738,7 @@
    "from": "vpa-uncg-edu-ical",
    "endDate": "2027-02-13",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2754,7 +2756,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2772,7 +2774,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2790,25 +2792,25 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
-   "id": "vpa-uncg-edu-ical-10005383-1802806200-1802811600",
+   "id": "uncg-10001259-1802806200-1802811600",
    "title": "Concert Band",
    "date": "2027-02-16",
    "start": "19:30",
    "end": "21:00",
-   "place": "UNCG Auditorium, 408 Tate Street",
+   "place": "UNCG Auditorium, 408 Tate St",
    "area": "Greensboro",
    "cost": "?",
    "age": "?",
    "tag": "music",
-   "note": "Event Details Download Program Parking The importance of philanthropy has never been greater. Please consider a gift to the School of Music to support our mission and ensure the future of music at UNCG. Join Our Email List bassoon,...",
-   "link": "https://vpa.uncg.edu/single-event/concert-band-13/",
-   "from": "vpa-uncg-edu-ical",
-   "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "note": "The UNCG Bands are devoted to the performance, study, and advancement of wind band music at the highest artistic level. Recognized as one of the nation’s premier collegiate band programs, the UNCG Bands maintain an active and distinguished...",
+   "link": "https://www.uncg.edu/event/concert-band-3/",
+   "from": "uncg",
+   "firstSeen": "2026-12-20T17:12:15",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2826,7 +2828,7 @@
    "link": "https://vpa.uncg.edu/single-event/coro-di-belle-voci-8/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2844,7 +2846,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2862,7 +2864,7 @@
    "link": "https://vpa.uncg.edu/single-event/symphony-orchestra-12/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2880,7 +2882,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   },
   {
@@ -2898,7 +2900,7 @@
    "link": "https://vpa.uncg.edu/single-event/black-history-month-perfromance/",
    "from": "vpa-uncg-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-20T17:07:12",
+   "lastChecked": "2026-12-20T17:12:15",
    "status": "confirmed"
   }
  ]
