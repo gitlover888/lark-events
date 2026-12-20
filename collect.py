@@ -47,6 +47,13 @@ def sources_for(city: dict) -> list[dict]:
     return out
 
 
+# Calendar items that aren't things to go do: closures, deadlines, school admin.
+NOT_AN_EVENT = re.compile(
+    r"\b(closed|closure|closing early|no school|no classes|deadline|last day (to|for|of classes)|classes (begin|end|resume)"
+    r"|final exams?|exam (period|week)|reading days?|payment due|office hours|holiday hours|registration (opens|closes)"
+    r"|add/drop|drop/add|grades due|early dismissal|teacher workday)\b", re.I)
+
+
 def same_key(event: dict) -> str:
     """Two events count as the same if name, date and start time match (loosely)."""
     title = re.sub(r"[^a-z0-9]", "", event.get("title", "").lower())
@@ -85,7 +92,7 @@ def merge(results: dict, previous: dict, today: date, sources: list[dict], stamp
                        "status": "confirmed"} for e in fresh]
             status[key] = {"lastTry": stamp, "lastSuccess": stamp, "ok": True, "found": len(fresh), "failsInARow": 0}
         for e in events:
-            if not in_window(e, today):
+            if not in_window(e, today) or NOT_AN_EVENT.search(e.get("title", "")):
                 continue
             k = same_key(e)
             if k not in chosen:  # earlier sources win

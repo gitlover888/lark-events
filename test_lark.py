@@ -385,6 +385,12 @@ class Merging(unittest.TestCase):
         self.assertEqual(len(second), 1)
         self.assertEqual((second[0]["firstSeen"], second[0]["lastChecked"], second[0]["from"]), ("run1", "run2", "a"))
 
+    def test_closures_and_deadlines_are_not_events(self):
+        found = [ev("Library Closed - Christmas", day(1).isoformat()), ev("Registration Deadline", day(1).isoformat()),
+                 ev("Closing Reception: Spring Show", day(1).isoformat()), ev("Final Exams", day(2).isoformat())]
+        events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
+        self.assertEqual([e["title"] for e in events], ["Closing Reception: Spring Show"])
+
     def test_past_and_far_events_dropped(self):
         found = [ev("Yesterday", day(-1).isoformat()), ev("Too Far", day(90).isoformat()), ev("Soon", day(1).isoformat())]
         events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
