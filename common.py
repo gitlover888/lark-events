@@ -11,10 +11,12 @@ Uses only what comes with Python.
 import gzip
 import hashlib
 import html
+import ipaddress
 import json
 import math
 import os
 import re
+import socket
 import threading
 import urllib.error
 import urllib.parse
@@ -46,6 +48,32 @@ class FetchError(Exception):
     pass
 
 
+def safe_destination(url: str) -> None:
+    """Only ordinary public web pages. Refuses other schemes and any address on a private,
+    local or cloud-internal network (like 127.0.0.1 or 169.254.169.254), so a bad link from
+    the AI or a website can't point the engine at the machine it runs on."""
+    parts = urllib.parse.urlsplit(url)
+    if parts.scheme not in ("http", "https") or not parts.hostname:
+        raise FetchError("not a web page address")
+    try:
+        infos = socket.getaddrinfo(parts.hostname, parts.port or (443 if parts.scheme == "https" else 80))
+    except (socket.gaierror, UnicodeError) as err:
+        raise FetchError(f"can't find {parts.hostname}") from err
+    for info in infos:
+        if not ipaddress.ip_address(info[4][0].split("%")[0]).is_global:
+            raise FetchError("points at a private or local network address")
+
+
+class _SafeRedirects(urllib.request.HTTPRedirectHandler):
+    """Every redirect gets the same check as the first address."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        safe_destination(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_opener = urllib.request.build_opener(_SafeRedirects)
+
+
 def _raw_get(url: str, timeout: float = TIMEOUT, data: bytes | None = None, accept: str = "*/*",
              headers: dict | None = None):
     """One HTTP request. Returns (status, final url, content type, text).
@@ -53,9 +81,10 @@ def _raw_get(url: str, timeout: float = TIMEOUT, data: bytes | None = None, acce
     Tests replace this function with a fake internet.
     """
     headers = {"User-Agent": USER_AGENT, "Accept": accept, "Accept-Encoding": "gzip, deflate", **(headers or {})}
+    safe_destination(url)
     req = urllib.request.Request(url, data=data, headers=headers)
     try:
-        resp = urllib.request.urlopen(req, timeout=timeout)
+        resp = _opener.open(req, timeout=timeout)
     except urllib.error.HTTPError as err:
         resp = err
     with resp:

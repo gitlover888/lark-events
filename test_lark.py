@@ -501,7 +501,7 @@ class AIPicks(unittest.TestCase):
             "the date next to the event's name is a different date": {"title": "Jazz Night", "date": day(5).isoformat()},
             "date isn't in the next three weeks": {"title": "Jazz Night", "date": day(-2).isoformat()},
             "no date or weekday": {"title": "Jazz Night"},
-            "weekday next to the event's name doesn't match": {"title": "Jazz Night", "weekday": "Tuesday"},
+            "page shows one date, not a weekly event": {"title": "Jazz Night", "weekday": "Tuesday"},
         }
         for reason, pick in cases.items():
             pick["url"] = "https://quarter.example/events"
@@ -584,6 +584,47 @@ class AIPicks(unittest.TestCase):
         for title, wd in [("Run Club @ Hidden Gate Brewing", "Monday"), ("DJ Party @ Grey's Tavern", "Friday")]:
             self.assertEqual(ai_picks.check_pick({"title": title, "weekday": wd, "url": u}, TODAY, self.page(html)), "", title)
 
+    def test_chatgpt_round_two_cases(self):
+        """Cases ChatGPT found that the first listing-level check still let through."""
+        d = day(4)
+        when = f"{d.strftime('%B')} {d.day}, {d.year}"
+        u = "https://studio.example/events"
+        # 1. page says 7:00 PM, pick says 7:45 PM
+        page = f"<article><h3>Chess Club</h3><p>{when}, 7:00 PM</p></article>"
+        pick = {"title": "Chess Club", "date": d.isoformat(), "start": "19:45", "url": u}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(page)), "start time doesn't match the page")
+        # 2. page publishes no time: the pick passes, but the guessed time is removed
+        page = f"<article><h3>Chess Club</h3><p>{when}</p></article>"
+        pick = {"title": "Chess Club", "date": d.isoformat(), "start": "19:00", "url": u}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(page)), "")
+        self.assertEqual(pick["start"], "")
+        # 3. archived pottery workshop next to an upcoming chess event
+        page = (f"<article><h3>Wheel-Thrown Pottery Workshop</h3><p>Archived</p></article>"
+                f"<article><h3>Chess Club</h3><p>{when}</p></article>")
+        pick = {"title": "Wheel-Thrown Pottery Workshop", "date": d.isoformat(), "url": u}
+        self.assertNotEqual(ai_picks.check_pick(pick, TODAY, self.page(page)), "")
+        # 4. "weekly" pick, but the page lists one specific Monday
+        page = "<article><h3>Beginner Fencing</h3><p>Monday, January 11, 2027, 6:00 PM</p></article>"
+        pick = {"title": "Beginner Fencing", "weekday": "Monday", "url": u}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(page)), "page shows one date, not a weekly event")
+        # 5. two pottery classes, same place and day, different times, stay two events
+        a = {"title": "Pottery Class", "date": d.isoformat(), "place": "Clay Studio", "start": "10:00"}
+        b = {**a, "start": "14:00"}
+        self.assertNotEqual(ai_picks.event_key(a), ai_picks.event_key(b))
+        self.assertEqual(len(ai_picks.add_picks([a], [{**b, "id": "p"}], "now")), 2)
+
+    def test_date_badge_above_the_name_counts(self):
+        d = day(4)
+        page = f"<li><div>{d.strftime('%b')} {d.day}</div></li><li><h3>Chess Club</h3></li>"
+        pick = {"title": "Chess Club", "date": d.isoformat(), "url": "https://x.example/e"}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(page)), "")
+
+    def test_light_show_stays_while_it_runs(self):
+        f = {"updated": TODAY.isoformat(), "picks": [
+            {"title": "Winter Lights", "date": day(-5).isoformat(), "endDate": day(10).isoformat(), "url": "https://x.example"}]}
+        self.assertEqual(len(ai_picks.recheck_picks(f, TODAY, self.page(""))["picks"]), 1)
+        self.assertEqual(len(ai_picks.pick_events(f, TODAY)), 1)
+
     def test_bad_clock_times_are_rejected(self):
         self.assertEqual(ai_picks._clock("19:99"), "")
         self.assertEqual(ai_picks._clock("7:30 pm"), "07:30")
@@ -614,6 +655,15 @@ class AIPicks(unittest.TestCase):
                 "pick": True, "kind": "trivia", "beginner": True}]
         q = collect.quality_report(evs, {"found": 10, "dropped": [1, 2]}, TODAY)
         self.assertEqual((q["pctKnownPrice"], q["pctKnownStartTime"], q["kindsOfThings"], q["aiPickFailureRate"]), (50, 50, 1, 20))
+        self.assertTrue(q["octoberKinds"].startswith("1 of"))  # "B" is trivia
+        unconfirmed_free = [{**evs[0], "status": "unconfirmed"}]
+        self.assertEqual(collect.quality_report(unconfirmed_free, {}, TODAY)["confirmedFreePerDay"], 0)
+
+    def test_private_addresses_are_refused(self):
+        for url in ("http://127.0.0.1/admin", "http://169.254.169.254/latest/meta-data/", "http://10.0.0.5/",
+                    "file:///etc/passwd", "ftp://example.com/x"):
+            with self.assertRaises(common.FetchError, msg=url):
+                common.safe_destination(url)
 
     def test_picks_merge_without_duplicates(self):
         feed = [{"id": "a", "title": "Jazz Night", "date": day(1).isoformat(), "start": "20:00", "place": "The Quarter"}]

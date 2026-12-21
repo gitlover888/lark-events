@@ -20,7 +20,8 @@ Needs an ANTHROPIC_API_KEY secret on GitHub. Without one it does nothing.
 Runs every night but only searches when the picks are a week old
 (use --force to search now).
 
-Cost: roughly $1-2 a week per city with the default model.
+Cost: estimated $1-2 a week per city with the default model. Each run records its real
+usage (searches and tokens) in picks.json.
 """
 
 import json
@@ -98,6 +99,9 @@ MONTHS = ["january", "february", "march", "april", "may", "june", "july", "augus
 # Asking the AI
 # ---------------------------------------------------------------------------
 
+USAGE = {"calls": 0, "searches": 0, "input_tokens": 0, "output_tokens": 0}  # what this run used
+
+
 def call_ai(prompt: str, api_key: str, post=None) -> str:
     """Send one prompt with web search turned on. Returns the AI's text reply.
     `post` is swapped out in tests."""
@@ -110,6 +114,11 @@ def call_ai(prompt: str, api_key: str, post=None) -> str:
             "messages": messages,
             "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": SEARCHES_PER_CALL}],
         }, api_key)
+        u = reply.get("usage") or {}
+        USAGE["calls"] += 1
+        USAGE["input_tokens"] += u.get("input_tokens", 0) or 0
+        USAGE["output_tokens"] += u.get("output_tokens", 0) or 0
+        USAGE["searches"] += (u.get("server_tool_use") or {}).get("web_search_requests", 0) or 0
         if reply.get("stop_reason") == "pause_turn":
             messages = messages[:1] + [{"role": "assistant", "content": reply["content"]}]
             continue
@@ -146,8 +155,24 @@ def page_text(html: str) -> str:
     html = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", html)
     # Inline tags (bold, links, spans) don't split words: <b>Mo</b><b>nday</b> is "monday".
     html = re.sub(r"(?i)</?(b|i|em|strong|span|a|u|small|sup|sub|font|mark|abbr)\b[^>]*>", "", html)
+    # Mark where each listing starts (a heading, list item, card or table row), so an event's
+    # date is looked for inside its own listing, not the one next to it.
+    html = re.sub(r"(?i)<(h[1-6]|li|article|tr|dt)\b", BREAK + r"<\1", html)
     text = unescape(re.sub(r"<[^>]+>", " ", html))
-    return re.sub(r"\s+", " ", text).lower()
+    return re.sub(r"[ \t\r\n\f\v]+", " ", text).lower()
+
+
+BREAK = "\x1e"  # marks the start of a listing in page_text()
+
+
+def _listing(text: str, spot: int) -> tuple[int, int]:
+    """Start and end of the listing that holds `spot`. On pages with no structure
+    (no headings, list items or cards) it's the whole page."""
+    if BREAK not in text:
+        return 0, len(text)
+    start = text.rfind(BREAK, 0, spot + 1)
+    end = text.find(BREAK, spot + 1)
+    return (start if start >= 0 else 0), (end if end >= 0 else len(text))
 
 
 def _words(title: str) -> list[str]:
@@ -160,7 +185,7 @@ DATE_MENTION = re.compile(
     r"|(?<![0-9/])(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?(?![0-9/])"                      # 12/23 or 12/23/2026
     r"|(\d{4})-(\d{2})-(\d{2})")                                                      # 2026-12-23
 TIME_MENTION = re.compile(r"(?<![0-9:])(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)|(?<![0-9:])([01]?\d|2[0-3]):([0-5]\d)(?![0-9])")
-CANCELLED = re.compile(r"\b(cancel+ed|postponed|rescheduled)\b")
+CANCELLED = re.compile(r"\b(cancel+ed|postponed|rescheduled|archived?|past event|event has ended|has passed)\b")
 NEAR = 160          # characters: how close the words of an event's name must sit to count as one listing
 DATE_REACH = 700    # how far from the name we look for its date
 WEEKDAY_REACH = 2500  # weekly lists often have the weekday as a heading above many lines
@@ -230,6 +255,10 @@ def _weekday_for(text: str, spot: int) -> str:
     return above[-1].group(1) if above else ""
 
 
+def _minute(m) -> int:
+    return int(m.group(5)) if m.group(4) is not None else int(m.group(2) or 0)
+
+
 def _hour(m) -> int:
     if m.group(4) is not None:
         return int(m.group(4))
@@ -274,36 +303,56 @@ def check_pick(pick: dict, today: date, get_page=None) -> str:
     dates = _mentions(text) if when else []
     reasons = set()
     for spot in spots:
+        lo, hi = _listing(text, spot)
         date_pos = spot
         if when:
-            near = [d for d in dates if abs(d[0] - spot) <= DATE_REACH]
-            if not near:
-                reasons.add("no date near the event's name")
+            own = [d for d in dates if lo <= d[0] < hi and abs(d[0] - spot) <= DATE_REACH]
+            if not own and lo > 0:
+                # Short blocks right above the name are often its date badge: "DEC 24" then "Chess Club".
+                back = lo
+                for _ in range(3):
+                    prev = max(text.rfind(BREAK, 0, back), 0)
+                    if lo - prev > 80:
+                        break
+                    back = prev
+                    if back == 0:
+                        break
+                own = [d for d in dates if back <= d[0] < lo]
+            if not own:
+                reasons.add("no date in the event's own listing")
                 continue
-            date_pos, month, day, year = min(near, key=lambda d: abs(d[0] - spot))
+            date_pos, month, day, year = min(own, key=lambda d: abs(d[0] - spot))
             if (month, day) != (when.month, when.day) or (year and year != when.year):
                 reasons.add("the date next to the event's name is a different date")
                 continue
         else:
+            line = text[max(lo, spot - 40): min(hi, spot + 120)]
+            if re.search(r"(?<![a-z0-9])" + _MON + r"\s+\d{1,2}(?![0-9])", line):
+                reasons.add("page shows one date, not a weekly event")
+                continue
             if _weekday_for(text, spot) != weekday:
                 reasons.add("weekday next to the event's name doesn't match")
                 continue
         listing_end = (date_pos + 90) if when else spot + NEAR
-        lead = text[max(0, spot - 25): spot].split(".")[-1]  # "CANCELLED: Chess Club", but not the listing before
-        listing = lead + text[spot: max(listing_end, spot + 40)]
+        lead = text[max(lo, spot - 25): spot].split(".")[-1]  # "CANCELLED: Chess Club", but not the listing before
+        listing = lead + text[spot: min(hi, max(listing_end, spot + 40))]
         if CANCELLED.search(listing):
             reasons.add("event is marked cancelled or postponed")
             continue
         want = _clock(pick.get("start", ""))
         if want:
-            times = [m for m in TIME_MENTION.finditer(text[max(0, spot - 250): spot + 250])]
-            if times and all(_hour(m) != int(want[:2]) for m in times):
+            name_end = spot + sum(len(w) + 3 for w in words) + 10
+            times = list(TIME_MENTION.finditer(text, max(lo, spot - 40), min(hi, name_end + 60)))
+            if not times:
+                pick["start"] = ""  # the page doesn't publish a time; don't keep one the AI guessed
+                pick["end"] = ""
+            elif not any((_hour(m), _minute(m)) == (int(want[:2]), int(want[3:])) for m in times):
                 reasons.add("start time doesn't match the page")
                 continue
         return ""
     for r in ("event is marked cancelled or postponed", "the date next to the event's name is a different date",
-              "start time doesn't match the page", "weekday next to the event's name doesn't match",
-              "no date near the event's name"):
+              "page shows one date, not a weekly event", "start time doesn't match the page",
+              "weekday next to the event's name doesn't match", "no date in the event's own listing"):
         if r in reasons:
             return r
     return "event name isn't on the page"
@@ -346,8 +395,9 @@ def pick_events(picks_file: dict, today: date) -> list[dict]:
             if wd in WEEKDAYS:
                 days = [today + timedelta(days=i) for i in range(WEEKLY_SHOW_DAYS)
                         if (today + timedelta(days=i)).weekday() == WEEKDAYS.index(wd)]
+        last_day = date.fromisoformat(p["endDate"][:10]) if p.get("endDate") else None
         for d in days:
-            if d < today:
+            if d < today and not (last_day and last_day >= today):
                 continue
             weekly = not p.get("date")
             note = p.get("why", "")
@@ -408,13 +458,14 @@ def varied(events: list[dict]) -> list[dict]:
 PICK_FIELDS = ("pick", "featured", "kind", "beginner", "solo", "trial", "weekly")
 
 
-def event_key(e: dict) -> str:
-    """Same name, same day, same place = same event. Two trivia nights at different
-    bars stay two events."""
+def event_key(e: dict, with_time: bool = True) -> str:
+    """Same name, day, place and start time = same event. Two trivia nights at different
+    bars, or two pottery classes at 10am and 2pm, stay separate."""
     def norm(x, n):
         return re.sub(r"[^a-z0-9]", "", (x or "").lower())[:n]
     place = "" if (e.get("place") or "?") == "?" else norm(e["place"], 12)
-    return f"{norm(e.get('title'), 40)}|{e.get('date', '')}|{place}"
+    start = e.get("start", "") if with_time else "*"
+    return f"{norm(e.get('title'), 40)}|{e.get('date', '')}|{place}|{start}"
 
 
 def add_picks(events: list[dict], picks: list[dict], stamp: str, previous: list[dict] | None = None) -> list[dict]:
@@ -422,11 +473,14 @@ def add_picks(events: list[dict], picks: list[dict], stamp: str, previous: list[
     calendar's version (it's more exact) and copy the pick's details onto it."""
     first_seen = {e.get("id"): e.get("firstSeen") for e in (previous or []) if e.get("firstSeen")}
     by_key = {event_key(e): e for e in events}
+    no_time = {}
+    for e in events:
+        no_time.setdefault(event_key(e, with_time=False), e)
     out = list(events)
     for p in picks:
         k = event_key(p)
-        if k in by_key:
-            twin = by_key[k]
+        twin = by_key.get(k) or (None if p.get("start") else no_time.get(event_key(p, with_time=False)))
+        if twin:
             for f in PICK_FIELDS:
                 if p.get(f) is not None and twin.get(f) is None:
                     twin[f] = p[f]
@@ -459,8 +513,8 @@ def recheck_picks(picks_file: dict, today: date, get_page=None) -> dict:
 
     kept = []
     for p in picks_file.get("picks", []):
-        if p.get("date") and p["date"][:10] < today.isoformat():
-            continue  # already happened
+        if p.get("date") and (p.get("endDate") or p["date"])[:10] < today.isoformat():
+            continue  # already over
         if p.get("date") and p.get("endDate"):
             kept.append(p)  # multi-day things (a light show) aren't re-checked by date
             continue
@@ -505,7 +559,7 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
                              ("title", "date", "weekday", "start", "end", "place", "town", "cost", "url", "why", "tag",
                               "kind", "beginner", "solo", "trial", "ages")} | {"checked": today.isoformat()})
     return {"note": "Written by ai_picks.py once a week. Every pick was checked against its own page.",
-            "updated": today.isoformat(), "model": MODEL, "found": found, "kept": len(kept),
+            "updated": today.isoformat(), "model": MODEL, "usage": dict(USAGE), "found": found, "kept": len(kept),
             "kinds": len({kind_of(p) for p in kept}),
             "picks": kept, "dropped": dropped}
 
@@ -531,7 +585,8 @@ def main() -> int:
             continue
         save_safely(folder / "picks.json", result)
         print(f"{city['name']}: AI found {result['found']}, {result['kept']} held up against their pages, "
-              f"{result['kinds']} different kinds of things.")
+              f"{result['kinds']} different kinds of things. Used {USAGE['searches']} web searches, "
+              f"{USAGE['input_tokens']:,} tokens in, {USAGE['output_tokens']:,} out.")
     return 0
 
 

@@ -138,6 +138,18 @@ def merge(results: dict, previous: dict, today: date, sources: list[dict], stamp
     return events, status
 
 
+NOT_PUBLIC = re.compile(r"\b(students? only|for (current )?students|faculty|staff only|members only|employees|"
+                        r"dissertation|thesis defen[cs]e|orientation|advising|registration deadline|board meeting)\b", re.I)
+
+
+def october_kinds(events: list[dict]) -> tuple[int, int, list[str]]:
+    """How many of the October list's kinds of things the feed has. (found, total, missing)"""
+    bench = read_json(ROOT / "benchmark.json", {}).get("kinds", {})
+    blob = " ".join(f"{e.get('title', '')} {e.get('kind', '')}".lower() for e in events)
+    missing = [k for k, pattern in bench.items() if not re.search(pattern, blob)]
+    return len(bench) - len(missing), len(bench), missing
+
+
 def quality_report(events: list[dict], picks_file: dict, today: date, days: int = 14) -> dict:
     """How good is the feed, not just how big. Looks at the next two weeks."""
     end = (today + timedelta(days=days)).isoformat()
@@ -146,22 +158,33 @@ def quality_report(events: list[dict], picks_file: dict, today: date, days: int 
 
     def pct(test):
         return round(100 * sum(1 for e in soon if test(e)) / n)
+
+    def per_day(test):
+        return round(sum(1 for e in soon if test(e)) / days, 1)
     cost = lambda e: (e.get("cost") or "?").strip().lower()
+    confirmed = lambda e: e.get("status") != "unconfirmed"
+    age = lambda e: (e.get("age") or "?").strip().lower()
     picks = [e for e in soon if e.get("pick")]
     checked = picks_file.get("found") or 0
+    got, total, missing = october_kinds(soon)
     return {
         "days": days,
         "eventsPerDay": round(len(soon) / days, 1),
-        "confirmedFreePerDay": round(sum(1 for e in soon if cost(e) == "free") / days, 1),
-        "likelyFreePerDay": round(sum(1 for e in soon if cost(e) == "likely free") / days, 1),
-        "freeTrialsPerDay": round(sum(1 for e in soon if cost(e) == "free trial") / days, 1),
+        "confirmedFreePerDay": per_day(lambda e: cost(e) == "free" and confirmed(e)),
+        "likelyFreePerDay": per_day(lambda e: cost(e) == "likely free"),
+        "freeTrialsPerDay": per_day(lambda e: cost(e) == "free trial"),
+        "octoberKinds": f"{got} of {total}",
+        "octoberKindsMissing": missing,
         "kindsOfThings": len({e.get("kind") for e in picks if e.get("kind")}),
         "categories": len({e.get("tag") for e in soon}),
         "places": len({(e.get("place") or "?").lower() for e in soon} - {"?"}),
         "pctKnownPrice": pct(lambda e: cost(e) not in ("?", "")),
         "pctKnownStartTime": pct(lambda e: bool(e.get("start"))),
+        "pctKnownAge": pct(lambda e: age(e) != "?"),
+        "pct21Plus": pct(lambda e: "21" in age(e)),
+        "pctMaybeNotPublic": pct(lambda e: bool(NOT_PUBLIC.search(f"{e.get('title', '')} {e.get('note', '')}"))),
         "pctBeginnerFriendly": pct(lambda e: e.get("beginner") is True),
-        "pctUnconfirmed": pct(lambda e: e.get("status") == "unconfirmed"),
+        "pctUnconfirmed": pct(lambda e: not confirmed(e)),
         "aiPicks": len(picks),
         "aiPickFailureRate": round(100 * len(picks_file.get("dropped", [])) / checked) if checked else None,
     }

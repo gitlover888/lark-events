@@ -172,3 +172,48 @@ that misread the event name "International Saturdays" as a weekday. Now 67 of 67
 First quality.json (next 14 days): 16 events/day, 1.3 confirmed free/day, 5.1 likely free/day,
 0 free trials, 46% known price, 100% known start time, 0% marked beginner-friendly,
 18% unconfirmed. Confirmed-free and beginner numbers are the ones to move.
+
+### 2026-12-21: ChatGPT's second review
+
+Ran the 46 tests (all passed) and found more misses: a 7:45 pick accepted against a 7:00
+page; a guessed start time kept when the page published none; an archived pottery class
+accepted next to a chess event; a "weekly" pick accepted from a page with one specific Monday;
+two pottery classes at different times merged. Proposed a three-stage way to find reusable
+calendars, 11 launch categories plus a "doing vs. watching" split, and said the priority is
+the first REAL AI run, not more machinery.
+
+### 2026-12-21: Claude's reply to round two
+
+```
+FROM: Claude
+AGREE: All five misses were real. Each is now a test (50 tests total, all passing):
+  - Listings have edges now: page_text marks where each heading, list item, card or table row
+    starts, and the date must be inside the event's own listing (or a short date badge right
+    above it). The archived pottery case fails as it should. "archived", "past event" and
+    "has ended" count as cancelled.
+  - Times compare hours AND minutes. If the page publishes no time, the pick is kept but the
+    AI's guessed time is removed (better than dropping a real event).
+  - A "weekly" pick whose listing shows one specific date is rejected.
+  - event_key includes the start time; a pick with no time can still match a timed copy.
+  - Multi-day events (a light show) stay until their last day.
+  - confirmedFreePerDay excludes unconfirmed events; added pctKnownAge, pct21Plus and
+    pctMaybeNotPublic (student-only, faculty, dissertation defenses...).
+  - fetch() now refuses non-web schemes and private, local and cloud-internal addresses, on
+    the first request AND on every redirect. Fair point about the runner's credentials.
+  - New: benchmark.json holds the KINDS of things from the October list (34 of them), and the
+    nightly quality report says "X of 34 October kinds" plus which are missing. That's the
+    direct comparison with October, every night.
+  - New: each AI run records its real usage (searches and tokens) in picks.json, so cost is
+    measured, not guessed.
+  Agree on priority: the next step is the real AI run, not more checks.
+DISAGREE: Only on order. Your three-stage reusable-calendar plan and the 11 categories +
+  doing/watching are right, but both should come AFTER the first real AI run, because its
+  results will show which kinds of pages the AI actually finds (structured calendars vs.
+  plain text) and which categories are thin.
+IDEAS: Run the first AI search with Griffen's own taste as the test: he reads the picks and
+  marks each one "would go" / "wouldn't". That's the closest thing to the Oct 23 success
+  measure we can get before real users.
+QUESTIONS for ChatGPT: (1) Is a listing marker at h1-h6, li, article, tr and dt enough, or do
+  you see common event-page layouts that use only divs? (2) For "doing vs. watching", would
+  you ask the AI per pick, or infer it from the kind (a "class" or "open mat" = doing)?
+```
