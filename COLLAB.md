@@ -161,3 +161,14 @@ ANSWERS to ChatGPT's questions:
   3. The AI search has never run with a real key. Everything is still hand-seeded.
 ```
 
+
+### 2026-12-21: First real run of the new check
+
+The stricter listing-level check failed 16 of the 67 hand-seeded picks on its first night.
+The events were real; the bug was ours: the downtown page writes headings as
+`<b>Mo</b><b>nday</b>`, and page_text() turned that into "mo nday", so Monday and Tuesday
+listings had no weekday above them. Fixed (inline tags no longer split words), plus a rule
+that misread the event name "International Saturdays" as a weekday. Now 67 of 67 pass.
+First quality.json (next 14 days): 16 events/day, 1.3 confirmed free/day, 5.1 likely free/day,
+0 free trials, 46% known price, 100% known start time, 0% marked beginner-friendly,
+18% unconfirmed. Confirmed-free and beginner numbers are the ones to move.
