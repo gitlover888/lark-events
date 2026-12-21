@@ -47,42 +47,65 @@ HOLIDAYS = {"01-01", "07-04", "12-24", "12-25", "12-31"}  # weekly things are of
 FEATURED_PER_KIND_PER_DAY = 2  # variety rule: in the "Picks" view, at most this many of one kind per day
 WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 
-# What the AI searches for. These are kinds of EXPERIENCES people can try, so
-# the picks stay varied (the October list's strength), not just nights out.
-# Each AI call covers two. They work for any town, anywhere.
-THEMES = [
-    "sports and competition anyone can try: martial arts trial classes (BJJ, boxing, kickboxing), fencing, "
-    "climbing, pickleball, rec leagues, races, parkrun, disc golf",
-    "making things: pottery, welding, woodworking, baking and cooking classes, sewing, photography, makerspace open houses",
-    "performing: improv classes and shows, open mics, karaoke, acting, dance classes, choirs and jams that welcome newcomers",
-    "social games and clubs: chess, mahjong, board games, tabletop role-playing, trivia, language exchanges, book clubs",
-    "learning: public lectures, science and tech talks, AI and coding meetups, hackathons, museum talks, workshops",
-    "community and adventure: volunteering, group hikes, guided nature walks, stargazing, festivals, community events",
-    "fitness and wellness you can drop into: run clubs, free first classes, outdoor workouts, yoga in the park",
-    "live culture: small concerts, local bands, comedy, theatre, film screenings, art openings",
-    "seasonal and one-time events happening only these two weeks",
-    "surprise me: unusual or one-of-a-kind things to do there that don't fit any list above",
+# What the AI searches for: kinds of EXPERIENCES, one focused search job each (the way the
+# October list was made: each interest searched on its own, places and weekly schedules
+# included, follow-up searches on good finds). A city file can replace these with
+# "interests" of its own (that's how a person's taste plugs in).
+INTERESTS = [
+    "improv, acting classes, theatre, comedy shows and open mics",
+    "martial arts: jiu jitsu and other open mats, free trial classes at gyms",
+    "group fitness: run clubs, parkrun, group workouts, races and competitions",
+    "games: poker nights and bar leagues, chess, mahjong, board game and role-playing nights, trivia",
+    "music: DJ nights, beat battles, producer meetups, jam sessions, small live shows",
+    "making things: pottery, woodworking, welding, sewing, painting and art classes, makerspace workshops",
+    "cooking and baking classes, food festivals and tastings",
+    "tech: AI and coding meetups, hackathons, startup events",
+    "talks: science, brain, psychology and tech lectures at colleges, museums and libraries",
+    "outdoors: group hikes, guided walks, paddling, stargazing, cleanups",
+    "style and self-expression: thrift and vintage pop-ups, art markets, flash tattoo days",
+    "content creation: creator meetups, studio days, photography walks",
+    "meeting people: social clubs, language exchanges, volunteer events, things easy to go to alone",
+    "festivals, markets, seasonal and one-night-only events",
 ]
+TOWN_JOB = "anything fun happening in {town}: its event calendars, downtown, library, parks, colleges, breweries and venues"
+MAX_SEARCHES = int(os.environ.get("LARK_AI_MAX_SEARCHES", "140"))  # hard budget per city per run
 
-PROMPT = """You are helping Lark, an app that gets people off their phones and out doing things.
+PROMPT = """You are the research engine for Lark, an app that gets people off their phones and out doing
+real things with other people.
 
-Find real events in or near {city} between {start} and {end} for this theme:
-{themes}
+Area: {city} and towns within about 45 minutes ({towns}).
+Dates: {start} to {end}.
+Your job this time: {job}
+
+How to search (like a local friend who knows where to look):
+- Search each kind of thing and each town separately, with specific words
+  ("jiu jitsu open mat Greensboro", "pottery class High Point").
+- Look up PLACES, not just event listings: gyms, studios, makerspaces, bars, breweries, coffee
+  shops, libraries, colleges, parks and clubs. Then search each promising place's own schedule
+  or calendar for these dates.
+- When you find something good, do a follow-up search to confirm its date, time, price and age rules.
+- Include weekly recurring things (open mats, run clubs, open mics, poker nights) with their weekday.
+- Go past the obvious first results.
 
 Rules:
-- Only things a person can show up to at a set time: no "places that are open", no restaurants or bars without a specific event.
-- Every event needs a link to a real page that lists it with its date or weekday. Prefer the venue's or organizer's own site. Never use eventbrite, facebook, instagram, ticketmaster, x.com, tiktok, meetup or nextdoor links.
-- Weekly events are fine (trivia every Tuesday): give the weekday instead of a date.
+- Only things a person can show up to and DO at a set time (or a show they attend). Skip
+  "places that are open", restaurants or bars without a specific event, and pro or college
+  sports games (watching a game isn't what Lark is for).
+- Every event needs a link to the page that lists it with its date or weekday: the venue's or
+  organizer's own site if possible. Never use eventbrite, facebook, instagram, ticketmaster,
+  x.com, tiktok, meetup or nextdoor links.
 - Skip anything online-only, private, members-only, or for a school's own students.
-- Don't guess. If you're not sure of the date, leave the event out.
-- Variety matters more than volume: don't list the same kind of thing (like trivia) at ten different bars.
-  Give the two or three best of each kind.
+- Don't guess. If you're not sure of the date, leave it out.
+- Variety beats volume: the two or three best of each kind, not ten of the same.
 
 Reply with only a JSON array, no other text. Each item:
-{{"title": "...", "date": "YYYY-MM-DD" or "", "weekday": "Tuesday" or "", "start": "19:00" or "", "end": "21:00" or "",
+{{"title": "...", "date": "YYYY-MM-DD" or "", "endDate": "YYYY-MM-DD" if it runs several days else "",
+  "weekday": "Tuesday" or "", "start": "19:00" or "", "end": "21:00" or "",
   "place": "venue name", "town": "town", "cost": "Free" / "$10" / "" if unknown, "url": "https://...",
-  "why": "one short line on why it's fun", "tag": one of music, comedy, theatre, film, festival, sport, learn, creative, outdoors, explore,
-  "kind": "2-3 words for what you actually do, like 'bjj class', 'trivia', 'pottery workshop', 'group run'",
+  "why": "one short line on why it's fun",
+  "tag": one of music, comedy, theatre, film, festival, sport, learn, creative, outdoors, explore,
+  "kind": "2-3 words for what you actually do, like 'bjj open mat', 'pottery class', 'group run'",
+  "doing": "join" if you take part, "watch" if you're in the audience,
   "beginner": true/false/null (true only if the page says beginners or all levels are welcome),
   "solo": true/false/null (true if it's normal to come alone: classes, open mics, run clubs, meetups),
   "trial": true/false/null (true if the page offers a free first class or trial),
@@ -285,7 +308,13 @@ def check_pick(pick: dict, today: date, get_page=None) -> str:
             when = date.fromisoformat(pick["date"][:10])
         except ValueError:
             return "bad date"
-        if not today <= when <= today + timedelta(days=KEEP_DAYS):
+        last = when
+        if pick.get("endDate"):
+            try:
+                last = date.fromisoformat(pick["endDate"][:10])
+            except ValueError:
+                return "bad end date"
+        if last < today or when > today + timedelta(days=KEEP_DAYS):
             return "date isn't in the next three weeks"
     elif weekday not in WEEKDAYS:
         return "no date or weekday"
@@ -322,7 +351,8 @@ def check_pick(pick: dict, today: date, get_page=None) -> str:
                 reasons.add("no date in the event's own listing")
                 continue
             date_pos, month, day, year = min(own, key=lambda d: abs(d[0] - spot))
-            if (month, day) != (when.month, when.day) or (year and year != when.year):
+            ok_days = {(when.month, when.day, when.year)} | ({(last.month, last.day, last.year)} if last != when else set())
+            if not any((month, day) == (m, d) and (not year or year == y) for m, d, y in ok_days):
                 reasons.add("the date next to the event's name is a different date")
                 continue
         else:
@@ -419,6 +449,7 @@ def pick_events(picks_file: dict, today: date) -> list[dict]:
                 "from": "ai-picks",
                 "pick": True,
                 "kind": kind_of(p),
+                "doing": p.get("doing") or "",
                 # when the pick was actually checked against its page (not tonight's run)
                 "lastChecked": p.get("checked") or picks_file.get("updated", ""),
             }
@@ -534,12 +565,24 @@ def recheck_picks(picks_file: dict, today: date, get_page=None) -> dict:
 # The weekly search
 # ---------------------------------------------------------------------------
 
+def search_jobs(city: dict) -> list[str]:
+    """The list of focused search jobs for one city: each interest, then each nearby town."""
+    jobs = list(city.get("interests") or INTERESTS)
+    towns = [city["name"].split(",")[0]] + list(city.get("towns", []))
+    return jobs + [TOWN_JOB.format(town=t) for t in towns]
+
+
 def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) -> dict:
     found, kept, dropped, seen = 0, [], [], set()
     end = today + timedelta(days=LOOK_AHEAD_DAYS)
-    for i in range(0, len(THEMES), 2):
-        prompt = PROMPT.format(city=city["name"], start=today.isoformat(), end=end.isoformat(),
-                               themes="\n".join(f"- {t}" for t in THEMES[i:i + 2]))
+    towns = ", ".join(city.get("towns", [])) or "nearby towns"
+    jobs_done = 0
+    for job in search_jobs(city):
+        if USAGE["searches"] >= MAX_SEARCHES:
+            warn(f"{city['name']}: search budget ({MAX_SEARCHES}) used up; skipping the rest this week.")
+            break
+        jobs_done += 1
+        prompt = PROMPT.format(city=city["name"], towns=towns, start=today.isoformat(), end=end.isoformat(), job=job)
         try:
             picks = parse_picks(call_ai(prompt, api_key, post))
         except Exception as err:
@@ -551,16 +594,20 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
             if k in seen:
                 continue
             seen.add(k)
+            if (p.get("doing") or "").lower() == "watch" and re.search(r"\b(vs\.?|game|match)\b", p["title"], re.I):
+                dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": "a game to watch", "job": job[:40]})
+                continue
             reason = check_pick(p, today, get_page)
             if reason:
-                dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": reason})
+                dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": reason, "job": job[:40]})
             else:
                 kept.append({f: p.get(f, "") for f in
-                             ("title", "date", "weekday", "start", "end", "place", "town", "cost", "url", "why", "tag",
-                              "kind", "beginner", "solo", "trial", "ages")} | {"checked": today.isoformat()})
+                             ("title", "date", "endDate", "weekday", "start", "end", "place", "town", "cost", "url", "why",
+                              "tag", "kind", "doing", "beginner", "solo", "trial", "ages")}
+                            | {"checked": today.isoformat(), "job": job[:40]})
     return {"note": "Written by ai_picks.py once a week. Every pick was checked against its own page.",
-            "updated": today.isoformat(), "model": MODEL, "usage": dict(USAGE), "found": found, "kept": len(kept),
-            "kinds": len({kind_of(p) for p in kept}),
+            "updated": today.isoformat(), "model": MODEL, "usage": dict(USAGE), "jobs": jobs_done,
+            "found": found, "kept": len(kept), "kinds": len({kind_of(p) for p in kept}),
             "picks": kept, "dropped": dropped}
 
 

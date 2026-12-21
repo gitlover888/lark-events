@@ -635,6 +635,43 @@ class AIPicks(unittest.TestCase):
         self.assertEqual(sorted(p["title"] for p in out), ["Chess Night", "Pickleball Intro", "Run Club"])
         self.assertEqual([p for p in out if p["title"] == "Pickleball Intro"][0]["cost"], "$15")
 
+    def test_search_jobs_and_budget(self):
+        city = {"name": "Testville, NC", "towns": ["Northtown", "Southtown"], "interests": ["pottery", "chess"]}
+        self.assertEqual(len(ai_picks.search_jobs(city)), 5)  # 2 interests + 3 towns
+        calls = []
+
+        def post(body, key):
+            calls.append(1)
+            return {"stop_reason": "end_turn", "content": [{"type": "text", "text": "[]"}],
+                    "usage": {"server_tool_use": {"web_search_requests": 6}}}
+        before = dict(ai_picks.USAGE)
+        old_max = ai_picks.MAX_SEARCHES
+        try:
+            ai_picks.USAGE["searches"] = 0
+            ai_picks.MAX_SEARCHES = 12
+            ai_picks.find_picks(city, TODAY, "key", post=post, get_page=self.page(""))
+        finally:
+            ai_picks.MAX_SEARCHES = old_max
+            ai_picks.USAGE.update(before)
+        self.assertEqual(len(calls), 2)  # stopped once 12 searches were used
+
+    def test_date_range_pick(self):
+        start, last = day(-10), day(12)
+        html = (f"<h3>Winter Lights</h3><p>{start.strftime('%B')} {start.day}, {start.year} - "
+                f"{last.strftime('%B')} {last.day}, {last.year}</p>")
+        pick = {"title": "Winter Lights", "date": start.isoformat(), "endDate": last.isoformat(),
+                "url": "https://science.example/lights"}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+
+    def test_games_to_watch_are_skipped(self):
+        d = day(3)
+        reply = {"stop_reason": "end_turn", "content": [{"type": "text", "text": json.dumps([
+            {"title": "Gargoyles vs. Admirals", "date": d.isoformat(), "doing": "watch", "url": "https://x.example/g"}])}]}
+        r = ai_picks.find_picks({"name": "T", "interests": ["x"]}, TODAY, "k", post=lambda b, k: reply,
+                                get_page=self.page(""))
+        self.assertEqual(r["kept"], 0)
+        self.assertEqual(r["dropped"][0]["why"], "a game to watch")
+
     def test_bad_clock_times_are_rejected(self):
         self.assertEqual(ai_picks._clock("19:99"), "")
         self.assertEqual(ai_picks._clock("7:30 pm"), "07:30")
