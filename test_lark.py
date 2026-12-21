@@ -498,10 +498,10 @@ class AIPicks(unittest.TestCase):
         html = f"<h1>Jazz Night</h1><p>{d.strftime('%B')} {d.day}</p>"
         cases = {
             "event name isn't on the page": {"title": "Pottery Workshop", "date": d.isoformat()},
-            "date isn't on the page": {"title": "Jazz Night", "date": day(5).isoformat()},
+            "the date next to the event's name is a different date": {"title": "Jazz Night", "date": day(5).isoformat()},
             "date isn't in the next three weeks": {"title": "Jazz Night", "date": day(-2).isoformat()},
             "no date or weekday": {"title": "Jazz Night"},
-            "weekday isn't on the page": {"title": "Jazz Night", "weekday": "Tuesday"},
+            "weekday next to the event's name doesn't match": {"title": "Jazz Night", "weekday": "Tuesday"},
         }
         for reason, pick in cases.items():
             pick["url"] = "https://quarter.example/events"
@@ -540,18 +540,80 @@ class AIPicks(unittest.TestCase):
             {"title": "BJJ Trial Class", "kind": "bjj class", "date": day(1).isoformat(), "start": "18:00", "url": u,
              "trial": True, "beginner": True, "solo": True}]}
         events = [e for e in ai_picks.pick_events(f, TODAY) if e["date"] == day(1).isoformat()]
-        self.assertEqual(sum(1 for e in events if e["kind"] == "trivia"), 2)
+        trivia = [e for e in events if e["kind"] == "trivia"]
+        self.assertEqual(len(trivia), 5)  # all stay in the feed...
+        self.assertEqual(sum(1 for e in trivia if e["featured"]), 2)  # ...only 2 are featured
         bjj = [e for e in events if e["kind"] == "bjj class"][0]
         self.assertEqual(bjj["cost"], "Free trial")
         self.assertTrue(bjj["beginner"] and bjj["solo"] and bjj["trial"])
 
+    def test_chatgpts_cancelled_pottery_case(self):
+        """ChatGPT's test: an old cancelled pottery class plus an unrelated chess night on the
+        requested date. The pottery pick must NOT pass."""
+        d = day(3)
+        html = (f"<div><h3>Wheel-Thrown Pottery Workshop</h3><p>October 28, 2024. CANCELLED.</p></div>"
+                f"<div><h3>Chess Club</h3><p>{d.strftime('%B')} {d.day}, {d.year} at 7pm</p></div>")
+        u = "https://studio.example/events"
+        pottery = {"title": "Wheel-Thrown Pottery Workshop", "date": d.isoformat(), "url": u}
+        self.assertNotEqual(ai_picks.check_pick(pottery, TODAY, self.page(html)), "")
+        chess = {"title": "Chess Club", "date": d.isoformat(), "start": "19:00", "url": u}
+        self.assertEqual(ai_picks.check_pick(chess, TODAY, self.page(html)), "")
+        wrong_time = {**chess, "start": "10:00"}
+        self.assertEqual(ai_picks.check_pick(wrong_time, TODAY, self.page(html)), "start time doesn't match the page")
+        old_year = f"<h3>Chess Club</h3><p>{d.strftime('%B')} {d.day}, {d.year - 2}</p>"
+        self.assertNotEqual(ai_picks.check_pick(chess, TODAY, self.page(old_year)), "")
+        cancelled = f"<h3>Chess Club</h3><p>{d.strftime('%B')} {d.day}. Cancelled due to weather</p>"
+        self.assertEqual(ai_picks.check_pick(chess, TODAY, self.page(cancelled)), "event is marked cancelled or postponed")
+
+    def test_weekly_list_uses_the_heading_above(self):
+        html = ("<h4>Monday</h4><li>7:00 p.m. | Trivia @ Joymongers</li>"
+                "<h4>Tuesday</h4><li>7:00 p.m. | Trivia @ Chandler's</li><li>7:00 p.m. | Game Night @ George's Garage</li>")
+        u = "https://dt.example/weekly"
+        ok = {"title": "Game Night @ George's Garage", "weekday": "Tuesday", "start": "19:00", "url": u}
+        self.assertEqual(ai_picks.check_pick(ok, TODAY, self.page(html)), "")
+        wrong = {"title": "Trivia @ Joymongers", "weekday": "Tuesday", "url": u}
+        self.assertEqual(ai_picks.check_pick(wrong, TODAY, self.page(html)), "weekday next to the event's name doesn't match")
+
+    def test_bad_clock_times_are_rejected(self):
+        self.assertEqual(ai_picks._clock("19:99"), "")
+        self.assertEqual(ai_picks._clock("7:30 pm"), "07:30")
+
+    def test_trivia_at_two_bars_stays_two_events(self):
+        a = {"title": "Trivia Night", "date": "2027-01-05", "start": "19:00", "place": "Chandler's"}
+        b = {**a, "place": "Grey's Tavern"}
+        self.assertNotEqual(collect.same_key(a), collect.same_key(b))
+        self.assertNotEqual(ai_picks.event_key(a), ai_picks.event_key(b))
+
+    def test_meetup_and_nextdoor_are_blocked(self):
+        self.assertTrue(formats.banned("https://www.meetup.com/some-group/events/1"))
+        self.assertTrue(formats.banned("https://nextdoor.com/events/1"))
+
+    def test_picks_are_rechecked_nightly(self):
+        u = "https://dt.example/weekly"
+        f = {"updated": TODAY.isoformat(), "picks": [
+            {"title": "Game Night", "weekday": "Tuesday", "url": u},
+            {"title": "Gone Thing", "weekday": "Tuesday", "url": u, "failedChecks": 2},
+            {"title": "Old Show", "date": day(-1).isoformat(), "url": u}]}
+        out = ai_picks.recheck_picks(f, TODAY, self.page("<h4>Tuesday</h4><li>Game Night @ George's</li>"))
+        self.assertEqual([p["title"] for p in out["picks"]], ["Game Night"])
+        self.assertEqual(out["picks"][0]["checked"], TODAY.isoformat())
+
+    def test_quality_report(self):
+        evs = [{"date": day(1).isoformat(), "title": "A", "cost": "Free", "start": "19:00", "place": "X", "tag": "music"},
+               {"date": day(1).isoformat(), "title": "B", "cost": "?", "start": "", "place": "Y", "tag": "learn",
+                "pick": True, "kind": "trivia", "beginner": True}]
+        q = collect.quality_report(evs, {"found": 10, "dropped": [1, 2]}, TODAY)
+        self.assertEqual((q["pctKnownPrice"], q["pctKnownStartTime"], q["kindsOfThings"], q["aiPickFailureRate"]), (50, 50, 1, 20))
+
     def test_picks_merge_without_duplicates(self):
-        feed = [{"id": "a", "title": "Jazz Night", "date": day(1).isoformat(), "start": "20:00"}]
-        picks = [{"id": "p1", "title": "Jazz Night", "date": day(1).isoformat(), "start": "", "pick": True},
+        feed = [{"id": "a", "title": "Jazz Night", "date": day(1).isoformat(), "start": "20:00", "place": "The Quarter"}]
+        picks = [{"id": "p1", "title": "Jazz Night", "date": day(1).isoformat(), "start": "", "pick": True,
+                  "place": "The Quarter", "kind": "live jazz", "lastChecked": "2026-12-20"},
                  {"id": "p2", "title": "Run Club", "date": day(1).isoformat(), "start": "18:00", "pick": True}]
         out = ai_picks.add_picks(feed, picks, "now")
         self.assertEqual(len(out), 2)
         self.assertTrue(all(e.get("pick") for e in out))
+        self.assertEqual([e for e in out if e["id"] == "a"][0]["kind"], "live jazz")  # the pick's details carry over to the calendar's copy
 
     def test_ai_reply_is_parsed_and_checked(self):
         d = day(2)

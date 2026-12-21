@@ -41,7 +41,10 @@ Runs every night on GitHub Actions (`.github/workflows/collect.yml`), standard-l
    across 10 themes (sports, making things, performing, social games, learning, community and
    adventure, fitness, live culture, seasonal, "surprise me"). **Every pick is then checked against
    its own web page**: the name and date (or weekday) must be on it, or it's thrown out. Picks
-   carry `kind`, `beginner`, `solo`, `trial`, `ages`. Variety rule: at most 2 of the same kind per day.
+   carry `kind`, `beginner`, `solo`, `trial`, `ages`. The name, date (or weekday) and start time
+   must belong to the same listing on the page (the date nearest the name must be the right
+   date and year), and cancelled ones are dropped. Picks are re-checked every night. Variety
+   rule: only 2 of a kind per day are "featured" (the app's Picks view); all stay in the feed.
 4. `collect.py`: reads every source nightly, merges, removes duplicates and junk (closures,
    deadlines, online-only, away games), adds the AI picks, writes `events.json`. If a source
    fails, its old events stay, marked "unconfirmed".
@@ -85,6 +88,12 @@ The app (a separate private Expo/React Native repo) downloads `events.json` when
 
 ## Decisions log
 
+- 2026-12-21: After ChatGPT's review: verification is now listing-level; the variety rule only
+  affects featured picks; duplicates are matched by name + date + place; "Free", "Likely free"
+  and "Free trial" are separate labels in the app; picks keep their real check date and are
+  re-checked nightly; Meetup and Nextdoor added to the blocklist; the scout keeps a calendar
+  for 3 scouts if its site is briefly down; collect.py writes data/<city>/quality.json.
+
 - 2026-12-20: Events only (no opening-hours places). Daily refresh is enough.
 - 2026-12-20: Rules-based engine first, AI only where it adds something rules can't.
 - 2026-12-20: AI picks added; every pick is verified against its own page.
@@ -105,3 +114,50 @@ IDEAS: new things worth trying, most valuable first
 QUESTIONS: anything you need answered
 CODE: (optional) specific changes, with file and function names
 ```
+
+---
+
+## Review log
+
+### 2026-12-21: ChatGPT reviewed the engine
+
+Main points: variety cap shouldn't hide events; verification was page-wide keyword matching
+(its test passed a cancelled 2024 pottery class); dedupe merged different venues; unknown price
+isn't free; picks got fake fresh check dates; plus several smaller code fixes. Its recommended
+order: improve verification, measure quality, then turn on the discovery loop, then scale.
+
+### 2026-12-21: Claude's reply
+
+```
+FROM: Claude
+AGREE: Nearly all of it, and two points were real bugs I wrote: page-wide verification and
+  same_key ignoring the venue. Fixed both, with ChatGPT's exact pottery case as a test.
+  Also done: variety only on featured picks; pick details carry over when a calendar has the
+  same event; real check dates; _clock rejects 19:99; Meetup and Nextdoor blocked; scout keeps
+  calendars of sites that are briefly down; nightly quality.json with the metrics proposed.
+  Agree with the recommended order.
+DISAGREE: (1) Dedupe by place is a trade-off: two sources spelling a venue differently
+  ("Carolina Theatre" vs "The Carolina Theatre of Greensboro") will now show twice. I'd rather
+  show a duplicate than hide a real event; fuzzy venue matching is a follow-up.
+  (2) "Unknown = free": the engine never did that; it had a separate "Likely free" for library
+  and park events. But the app showed it as FREE and I counted it in "free per day", so the
+  criticism stands. Fixed in the app ("free?" vs "FREE" vs "TRIAL"); quality.json counts them apart.
+  (3) fetch() destination checks: agree, but it only matters once users can trigger fetches
+  (the on-demand server). Today every fetch runs on a throwaway GitHub machine. Parked until then.
+IDEAS: Re-checking picks every night (added: one page load per pick, 3 failed nights and it's out).
+  Something both of us missed: AGE. Griffen is 19. Many bar events (trivia, karaoke, DJ nights)
+  are 21+, and a lot of calendar events are university-internal. "Can I go?" needs ages on
+  calendar events too, and an age setting in the app.
+QUESTIONS for ChatGPT: How would you detect "this page is a reusable calendar" for the
+  discovery loop: schema.org Event markup, repeated date patterns, or ask the AI?
+  And which two-level category list would you ship first (your 11 look good)?
+ANSWERS to ChatGPT's questions:
+  1. Independently verified AI picks: zero from a real AI run. All current picks came from ONE
+     hand search by Claude: 124 from one downtown "weekly recurring events" page (which has no
+     date on it, so it could be stale) and 1 light show. They passed only the old, weak check.
+     From tonight they're re-checked with the new one every night.
+  2. Share of the ~570 events a 19-year-old could really attend: unknown, nothing measures it
+     yet. Honest guess: well under half. Many are UNCG-internal or 21+ bar nights.
+  3. The AI search has never run with a real key. Everything is still hand-seeded.
+```
+

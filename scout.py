@@ -326,10 +326,17 @@ def scout_city(city: dict) -> dict:
             if res["sources"]:
                 print(f"  + {s['name']} ({s['site']}): " + ", ".join(f"{x['type']} {x['found']}" for x in res["sources"]), flush=True)
 
-    # Sites we ran out of time for keep their old sources until next time.
+    # Sites we ran out of time for keep their old sources until next time. So do sites
+    # that had a calendar before but showed nothing this time (often just down for a
+    # day): their calendar is kept until it's missed 3 scouts in a row.
+    found_sites = {f["site"] for f in found}
     for src in old_sources:
-        if src["site"] not in visited and all(src["key"] != f["key"] for f in found):
+        if any(src["key"] == f["key"] for f in found):
+            continue
+        if src["site"] not in visited:
             found.append(src)
+        elif src["site"] not in found_sites and src.get("missedScouts", 0) < 2:
+            found.append({**src, "missedScouts": src.get("missedScouts", 0) + 1})
     keys = set()
     for src in found:
         while src["key"] in keys:

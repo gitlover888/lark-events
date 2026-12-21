@@ -634,7 +634,8 @@ TICKET_HOSTS = ("etix.com", "dice.fm", "seetickets.us", "ticketweb.com", "tixr.c
 # Not used, on purpose (see PLAN rules): sites that forbid collecting, or social networks.
 NEVER_HOSTS = ("facebook.com", "instagram.com", "fb.me", "fb.com", "x.com", "twitter.com", "tiktok.com", "ticketmaster.com",
                "livenation.com", "axs.com", "youtube.com", "youtu.be", "linkedin.com", "yelp.com", "maps.google.com",
-               "goo.gl", "maps.app.goo.gl", "wa.me", "threads.net", "pinterest.com")
+               "goo.gl", "maps.app.goo.gl", "wa.me", "threads.net", "pinterest.com",
+               "meetup.com", "nextdoor.com")
 NEVER_WORDS = ("eventbrite.", "tripadvisor.", "google.com/maps")
 
 

@@ -26,7 +26,7 @@ from datetime import date, timedelta
 
 from common import (DATA_DIR, DAYS_AHEAD, ROOT, FetchError, city_context, load_cities, local_now, read_json,
                     save_safely, warn)
-from ai_picks import add_picks, pick_events
+from ai_picks import add_picks, pick_events, recheck_picks
 from formats import SourceFailed, read_source
 
 WORKERS = 8
@@ -85,9 +85,11 @@ AWAY_GAME = re.compile(r"\bat\s+(no\.\s*\d+\s+)?[A-Z][\w.&' -]*\b(University|Col
 
 
 def same_key(event: dict) -> str:
-    """Two events count as the same if name, date and start time match (loosely)."""
+    """Two events count as the same if name, date, start time AND place match (loosely).
+    Place matters: trivia at two different bars at 7pm is two events."""
     title = re.sub(r"[^a-z0-9]", "", event.get("title", "").lower())
-    return f"{title}|{event.get('date', '')}|{event.get('start', '')}"
+    place = "" if (event.get("place") or "?") == "?" else re.sub(r"[^a-z0-9]", "", event["place"].lower())[:12]
+    return f"{title}|{event.get('date', '')}|{event.get('start', '')}|{place}"
 
 
 def in_window(event: dict, today: date) -> bool:
@@ -136,6 +138,35 @@ def merge(results: dict, previous: dict, today: date, sources: list[dict], stamp
     return events, status
 
 
+def quality_report(events: list[dict], picks_file: dict, today: date, days: int = 14) -> dict:
+    """How good is the feed, not just how big. Looks at the next two weeks."""
+    end = (today + timedelta(days=days)).isoformat()
+    soon = [e for e in events if today.isoformat() <= e["date"] < end]
+    n = len(soon) or 1
+
+    def pct(test):
+        return round(100 * sum(1 for e in soon if test(e)) / n)
+    cost = lambda e: (e.get("cost") or "?").strip().lower()
+    picks = [e for e in soon if e.get("pick")]
+    checked = picks_file.get("found") or 0
+    return {
+        "days": days,
+        "eventsPerDay": round(len(soon) / days, 1),
+        "confirmedFreePerDay": round(sum(1 for e in soon if cost(e) == "free") / days, 1),
+        "likelyFreePerDay": round(sum(1 for e in soon if cost(e) == "likely free") / days, 1),
+        "freeTrialsPerDay": round(sum(1 for e in soon if cost(e) == "free trial") / days, 1),
+        "kindsOfThings": len({e.get("kind") for e in picks if e.get("kind")}),
+        "categories": len({e.get("tag") for e in soon}),
+        "places": len({(e.get("place") or "?").lower() for e in soon} - {"?"}),
+        "pctKnownPrice": pct(lambda e: cost(e) not in ("?", "")),
+        "pctKnownStartTime": pct(lambda e: bool(e.get("start"))),
+        "pctBeginnerFriendly": pct(lambda e: e.get("beginner") is True),
+        "pctUnconfirmed": pct(lambda e: e.get("status") == "unconfirmed"),
+        "aiPicks": len(picks),
+        "aiPickFailureRate": round(100 * len(picks_file.get("dropped", [])) / checked) if checked else None,
+    }
+
+
 def collect_city(city: dict) -> tuple[int, int]:
     """Returns (events saved, sources that failed)."""
     folder = DATA_DIR / city["slug"]
@@ -168,9 +199,13 @@ def collect_city(city: dict) -> tuple[int, int]:
     stamp = now.isoformat(timespec="seconds")
     previous = read_json(folder / "events.json", {})
     events, status = merge(results, previous, now.date(), sources, stamp)
-    picks = pick_events(read_json(folder / "picks.json", {}), now.date())
+    picks_file = read_json(folder / "picks.json", {})
+    if picks_file.get("picks"):
+        picks_file = recheck_picks(picks_file, now.date())
+        save_safely(folder / "picks.json", picks_file)
+    picks = pick_events(picks_file, now.date())
     if picks:
-        events = add_picks(events, picks, stamp)
+        events = add_picks(events, picks, stamp, previous.get("events", []))
     for key, found in results.items():
         if found == [] and not status[key]["ok"]:
             errors[key] = "found 0 events, kept the old ones"
@@ -182,9 +217,11 @@ def collect_city(city: dict) -> tuple[int, int]:
         "sources": status,
         "events": events,
     })
+    quality = quality_report(events, picks_file, now.date())
+    save_safely(folder / "quality.json", {"at": stamp, **quality})
     log = read_json(folder / "run-log.json", [])
     entry = {"at": stamp, "saved": len(events), "sources": len(sources),
-             "failed": {k: v for k, v in errors.items()}}
+             "failed": {k: v for k, v in errors.items()}, "quality": quality}
     save_safely(folder / "run-log.json", ([entry] + (log if isinstance(log, list) else []))[:KEEP_RUNS])
 
     if city.get("default"):
