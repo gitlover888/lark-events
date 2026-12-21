@@ -1,5 +1,13 @@
 [
  {
+  "at": "2026-12-21T07:43:09",
+  "saved": 570,
+  "sources": 38,
+  "failed": {
+   "thecomedyzone-com-jsonld-2": "found 0 events, kept the old ones"
+  }
+ },
+ {
   "at": "2026-12-20T21:37:57",
   "saved": 577,
   "sources": 38,
