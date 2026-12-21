@@ -399,6 +399,17 @@ class Merging(unittest.TestCase):
         events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
         self.assertEqual([e["title"] for e in events], ["Live Music at The Blind Tiger", "Women's Basketball vs Furman University"])
 
+    def test_free_in_the_name_counts_but_not_gluten_free(self):
+        evs = [dict(ev("Free Yoga in the Park", day(1).isoformat()), cost="?"),
+               dict(ev("Gluten-Free Baking Class", day(1).isoformat()), cost="?")]
+        self.assertEqual([e["cost"] for e in collect.likely_free(evs, {"kind": "amenity=bar"})], ["Free", "?"])
+
+    def test_school_breaks_and_online_places_are_dropped(self):
+        found = [ev("Winter Break", day(1).isoformat()), dict(ev("Parenting Talk", day(1).isoformat()), place="Online-Zoom"),
+                 ev("Jazz Night", day(1).isoformat())]
+        events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, [{"key": "a"}, {"key": "b"}], "now")
+        self.assertEqual([e["title"] for e in events], ["Jazz Night"])
+
     def test_library_and_park_events_without_a_price_are_likely_free(self):
         evs = [{"title": "Storytime", "cost": "?"}, {"title": "Book Sale", "cost": "$5"}]
         lib = collect.likely_free(evs, {"kind": "amenity=library"})

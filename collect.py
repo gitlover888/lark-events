@@ -39,10 +39,23 @@ FREE_KINDS = ("amenity=library", "leisure=park", "amenity=community_centre", "am
               "leisure=nature_reserve", "leisure=garden", "amenity=social_centre")
 
 
+NOT_PRICE_FREE = re.compile(r"\b(gluten|dairy|sugar|smoke|tax|alcohol|nut|fragrance|hands|stress|care)[- ]?free\b"
+                            r"|\bfree (parking|wifi|wi-fi|refills?|shipping)\b", re.I)
+
+
 def likely_free(events: list[dict], source: dict) -> list[dict]:
-    if source.get("kind") not in FREE_KINDS:
-        return events
-    return [{**e, "cost": "Likely free"} if e.get("cost") in ("?", "", None) else e for e in events]
+    """Fill in "Free" when the price is unknown but it clearly is: "free" in the
+    name, or it's at a library, park or community center ("Likely free")."""
+    out = []
+    for e in events:
+        if e.get("cost") in ("?", "", None):
+            title = e.get("title", "")
+            if re.search(r"\bfree\b", title, re.I) and not NOT_PRICE_FREE.search(title):
+                e = {**e, "cost": "Free"}
+            elif source.get("kind") in FREE_KINDS:
+                e = {**e, "cost": "Likely free"}
+        out.append(e)
+    return out
 
 
 def sources_for(city: dict) -> list[dict]:
@@ -63,7 +76,7 @@ def sources_for(city: dict) -> list[dict]:
 NOT_AN_EVENT = re.compile(
     r"\b(closed|closure|closing early|no school|no classes|deadline|last day (to|for|of classes)|classes (begin|end|resume)"
     r"|final exams?|exam (period|week)|reading days?|payment due|office hours|holiday hours|registration (opens|closes)"
-    r"|add/drop|drop/add|grades due|early dismissal|teacher workday|birthday)\b"
+    r"|add/drop|drop/add|grades due|early dismissal|teacher workday|birthday|(winter|spring|fall|thanksgiving|summer) break)\b"
     r"|\((online|virtual|zoom)\)|\b(webinar|livestream only|online only)\b"
     # away games: "... at Methodist University", "... at Duke"
     r"|\b(vs\.?|at)\s+(no\.\s*\d+\s+)?[A-Z][\w.&' -]*\b(University|College|State|Univ)\b(?!.*\b(home|here)\b)", re.I)
@@ -109,6 +122,8 @@ def merge(results: dict, previous: dict, today: date, sources: list[dict], stamp
             status[key] = {"lastTry": stamp, "lastSuccess": stamp, "ok": True, "found": len(fresh), "failsInARow": 0}
         for e in events:
             title = e.get("title", "")
+            if re.search(r"\b(online|zoom|virtual|webinar)\b", e.get("place", ""), re.I):
+                continue  # held online
             if not in_window(e, today) or NOT_AN_EVENT.search(title) and not (
                     re.search(r"\bvs\.?\s", title, re.I) and not AWAY_GAME.search(title)):
                 continue
