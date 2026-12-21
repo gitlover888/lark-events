@@ -21,6 +21,11 @@ on:
         description: "Run the AI picks search now (otherwise once a week)"
         type: boolean
         default: false
+      model:
+        description: "AI model for the picks search"
+        type: choice
+        options: [claude-haiku-5-5, claude-sonnet-5-5]
+        default: claude-haiku-5-5
 
 permissions:
   contents: write # lets the run save its results back to this repo
@@ -51,6 +56,7 @@ jobs:
         run: python3 ai_picks.py ${{ github.event.inputs.picks == 'true' && '--force' || '' }} || echo "AI picks had problems. Last week's picks stay."
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LARK_AI_MODEL: ${{ github.event.inputs.model || 'claude-haiku-5-5' }}
 
       - name: Collect events
         run: python3 collect.py || echo "Some sources failed. See the warnings above. Saving what worked."
