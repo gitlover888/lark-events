@@ -1,0 +1,27 @@
+name: Save candidate pages
+
+# Manual only. Saves the pages behind the last AI run's candidates, as the engine sees them,
+# so the page check can be tested offline. No AI is used, so this costs nothing.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Save the pages
+        run: python3 snapshot_pages.py greensboro-nc snapshots
+
+      - name: Upload them (kept 90 days, not committed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidate-pages
+          path: snapshots
+          retention-days: 90
