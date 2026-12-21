@@ -17,6 +17,10 @@ on:
         description: "Scout every city again now (finds new places)"
         type: boolean
         default: false
+      picks:
+        description: "Run the AI picks search now (otherwise once a week)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write # lets the run save its results back to this repo
@@ -41,6 +45,12 @@ jobs:
         run: python3 scout.py ${{ github.event.inputs.rescout == 'true' && '--force' || '' }} || echo "The scout had problems. See the warnings above."
         env:
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+
+      - name: AI picks (once a week, only if an ANTHROPIC_API_KEY secret is set)
+        # An AI searches the web for the best things to do; every pick is checked against its own page.
+        run: python3 ai_picks.py ${{ github.event.inputs.picks == 'true' && '--force' || '' }} || echo "AI picks had problems. Last week's picks stay."
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
       - name: Collect events
         run: python3 collect.py || echo "Some sources failed. See the warnings above. Saving what worked."
