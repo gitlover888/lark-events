@@ -1,17 +1,503 @@
 {
- "note": "Written by ai_picks.py once a week. Every pick was checked against its own page.",
+ "note": "Written by ai_picks.py. Every pick was checked against its own page.",
  "updated": "2026-12-21",
  "model": "claude-haiku-5-5",
  "usage": {
-  "calls": 5,
-  "searches": 28,
-  "input_tokens": 403233,
-  "output_tokens": 28821
+  "calls": 19,
+  "searches": 113,
+  "input_tokens": 1695452,
+  "output_tokens": 83361,
+  "cost": 1.3415
  },
- "found": 27,
- "kept": 7,
- "kinds": 7,
+ "stoppedBy": "",
+ "jobs": 19,
+ "found": 75,
+ "kept": 21,
+ "kinds": 14,
  "picks": [
+  {
+   "title": "Open mat (gi), Institute of Human Combat",
+   "date": "",
+   "endDate": "",
+   "weekday": "Saturday",
+   "start": "",
+   "end": "",
+   "place": "Institute of Human Combat",
+   "town": "Greensboro",
+   "cost": "",
+   "url": "https://www.instituteofhumancombat.com/classes-1",
+   "why": "A weekly Saturday roll with mats full of people from every skill level.",
+   "tag": "sport",
+   "kind": "bjj open mat",
+   "doing": "join",
+   "beginner": true,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "jiu jitsu and combat sports: open mats a",
+   "failedChecks": 0
+  },
+  {
+   "title": "B-Town Run Club",
+   "date": "",
+   "endDate": "",
+   "weekday": "Tuesday",
+   "start": "",
+   "end": "",
+   "place": "Fleet Feet Burlington",
+   "town": "Burlington",
+   "cost": "Free",
+   "url": "https://www.fleetfeet.com/s/greensboro/training/b-town-run-club",
+   "why": "A free Tuesday run from a running shop where walkers and runners of every level mix.",
+   "tag": "outdoors",
+   "kind": "group run",
+   "doing": "join",
+   "beginner": true,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "fitness: group workouts, run clubs, park",
+   "failedChecks": 0
+  },
+  {
+   "title": "Oden Brewing Run Club",
+   "date": "",
+   "endDate": "",
+   "weekday": "Tuesday",
+   "start": "18:00",
+   "end": "",
+   "place": "Oden Brewing",
+   "town": "Greensboro",
+   "cost": "",
+   "url": "https://www.greensboroinsider.com/best-run-clubs-in-greensboro-nc-2026-guide/",
+   "why": "One of the busiest weekly run clubs in town, finishing at a brewery.",
+   "tag": "outdoors",
+   "kind": "group run",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "fitness: group workouts, run clubs, park",
+   "failedChecks": 0
+  },
+  {
+   "title": "The Run Club: Drink Coffee, Eat Miles",
+   "date": "",
+   "endDate": "",
+   "weekday": "Saturday",
+   "start": "",
+   "end": "",
+   "place": "SaySo Coffee",
+   "town": "Winston-Salem",
+   "cost": "Free",
+   "url": "https://sweatpals.com/event/the-run-club-in-the-morning-a3",
+   "why": "A social run or walk through downtown Winston-Salem that starts and ends at a coffee shop.",
+   "tag": "outdoors",
+   "kind": "group run",
+   "doing": "join",
+   "beginner": true,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "fitness: group workouts, run clubs, park",
+   "failedChecks": 0
+  },
+  {
+   "title": "The Run Club at Bailey Park",
+   "date": "",
+   "endDate": "",
+   "weekday": "Thursday",
+   "start": "",
+   "end": "",
+   "place": "Bailey Park",
+   "town": "Winston-Salem",
+   "cost": "",
+   "url": "https://sweatpals.com/event/the-run-club-at-bailey-park/2026-10-15",
+   "why": "A social evening run through the Innovation Corridor and Old Salem, skipped only when it's too rainy.",
+   "tag": "outdoors",
+   "kind": "group run",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "fitness: group workouts, run clubs, park",
+   "failedChecks": 0
+  },
+  {
+   "title": "No Gi Open Mat",
+   "date": "",
+   "endDate": "",
+   "weekday": "Saturday",
+   "start": "11:00",
+   "end": "13:00",
+   "place": "Institute of Human Combat",
+   "town": "Greensboro",
+   "cost": "",
+   "url": "https://www.instituteofhumancombat.com/brazilian-jiu-jitsu",
+   "why": "A drop-in no-gi roll with training partners of all levels, where non-members just call ahead.",
+   "tag": "sport",
+   "kind": "bjj open mat",
+   "doing": "join",
+   "beginner": true,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "fitness: group workouts, run clubs, park",
+   "failedChecks": 0
+  },
+  {
+   "title": "Creekside parkrun",
+   "date": "",
+   "endDate": "",
+   "weekday": "Saturday",
+   "start": "",
+   "end": "",
+   "place": "Creekside Park",
+   "town": "Archdale",
+   "cost": "Free",
+   "url": "https://findarace.com/us/parkrun/creekside-parkrun",
+   "why": "A free, timed 5K open to every ability, held in the park each Saturday morning.",
+   "tag": "sport",
+   "kind": "parkrun 5k",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "fitness: group workouts, run clubs, park",
+   "failedChecks": 0
+  },
+  {
+   "title": "Adult Stained Glass (Beginner) Class",
+   "date": "2027-01-04",
+   "endDate": "",
+   "weekday": "Monday",
+   "start": "",
+   "end": "",
+   "place": "Marshall Muse Gallery",
+   "town": "Greensboro",
+   "cost": "",
+   "url": "https://www.themarshallmusegallery.com/adults-art-classes",
+   "why": "A beginner-friendly January session at a downtown gallery, so you can make something with your hands and no experience needed.",
+   "tag": "learn",
+   "kind": "stained glass class",
+   "doing": "join",
+   "beginner": true,
+   "solo": true,
+   "trial": null,
+   "ages": "18+",
+   "checked": "2026-12-21",
+   "job": "style and self-expression: thrift and vi",
+   "failedChecks": 0
+  },
+  {
+   "title": "Adult Watercolor Class (Beginner)",
+   "date": "",
+   "endDate": "",
+   "weekday": "Tuesday",
+   "start": "",
+   "end": "",
+   "place": "Marshall Muse Gallery",
+   "town": "Greensboro",
+   "cost": "",
+   "url": "https://www.themarshallmusegallery.com/adults-art-classes",
+   "why": "A low-pressure weekly painting session in the January 4–29 term, open to people with no art background.",
+   "tag": "learn",
+   "kind": "watercolor class",
+   "doing": "join",
+   "beginner": true,
+   "solo": true,
+   "trial": null,
+   "ages": "18+",
+   "checked": "2026-12-21",
+   "job": "style and self-expression: thrift and vi",
+   "failedChecks": 0
+  },
+  {
+   "title": "New Year's Day Hike at Hanging Rock",
+   "date": "2027-01-01",
+   "endDate": "",
+   "weekday": "Friday",
+   "start": "10:00",
+   "end": "",
+   "place": "Hanging Rock State Park",
+   "town": "Danbury",
+   "cost": "",
+   "url": "https://phoc.club/",
+   "why": "A big group hike to start 2027, with several route options from easy to strenuous (about 9 miles).",
+   "tag": "outdoors",
+   "kind": "group hike",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "outdoors: group hikes, trail events, par",
+   "failedChecks": 0
+  },
+  {
+   "title": "Sunday Gi Open Mat",
+   "date": "",
+   "endDate": "",
+   "weekday": "Sunday",
+   "start": "14:00",
+   "end": "16:00",
+   "place": "Davidson County BJJ & Section 8 MMA",
+   "town": "Greensboro",
+   "cost": "",
+   "url": "https://jiujitsuauthority.com/jiu-jitsu-gyms/north-carolina/greensboro/davidson-county-bjj-section-8-mma-6960/",
+   "why": "A weekly Sunday afternoon roll at a well-reviewed gym on Young Drive; call ahead to confirm.",
+   "tag": "sport",
+   "kind": "bjj open mat",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "places to meet people around 19-25, incl",
+   "failedChecks": 0
+  },
+  {
+   "title": "New Year 5K, 10K & 13.1M",
+   "date": "2027-01-09",
+   "endDate": "",
+   "weekday": "Saturday",
+   "start": "",
+   "end": "",
+   "place": "Winston-Salem (race start not confirmed)",
+   "town": "Winston-Salem",
+   "cost": "",
+   "url": "https://runsesh.com/races/north-carolina/winston-salem/",
+   "why": "A New Year's race with three distances, so you can pick a challenge that fits you.",
+   "tag": "sport",
+   "kind": "5K or half race",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "competitions or anything with real stake",
+   "failedChecks": 0
+  },
+  {
+   "title": "Tuesday Trivia at SouthEnd Brewing",
+   "date": "",
+   "endDate": "",
+   "weekday": "Tuesday",
+   "start": "19:00",
+   "end": "",
+   "place": "SouthEnd Brewing Co.",
+   "town": "Greensboro",
+   "cost": "Free",
+   "url": "https://www.downtowngreensboro.org/event/trivia-night-at-southend/2685/",
+   "why": "Free weekly trivia with teams of up to six, free pretzel rounds, and themed trivia the first Tuesday of each month.",
+   "tag": "explore",
+   "kind": "pub trivia",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "competitions or anything with real stake",
+   "failedChecks": 0
+  },
+  {
+   "title": "Elf – Carolina Classic Holiday Film",
+   "date": "2026-12-21",
+   "endDate": "",
+   "weekday": "Monday",
+   "start": "19:00",
+   "end": "",
+   "place": "Carolina Theatre of Greensboro",
+   "town": "Greensboro",
+   "cost": "",
+   "url": "https://calendar.theacgg.org/",
+   "why": "A classic holiday movie on the big screen with a crowd, a good first night of the break.",
+   "tag": "film",
+   "kind": "holiday film screening",
+   "doing": "watch",
+   "beginner": null,
+   "solo": null,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "anything fun happening in Greensboro: it",
+   "failedChecks": 0
+  },
+  {
+   "title": "Downtown Greenway Run Club",
+   "date": "",
+   "endDate": "",
+   "weekday": "Thursday",
+   "start": "18:00",
+   "end": "",
+   "place": "LoFi Park, Downtown Greenway",
+   "town": "Greensboro",
+   "cost": "",
+   "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
+   "why": "A weekly run-and-walk along the downtown greenway that welcomes all paces.",
+   "tag": "outdoors",
+   "kind": "group run",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "anything fun happening in Greensboro: it",
+   "failedChecks": 0
+  },
+  {
+   "title": "Stock and Grain live show",
+   "date": "2026-12-26",
+   "endDate": "",
+   "weekday": "Saturday",
+   "start": "",
+   "end": "",
+   "place": "Stock and Grain, 275 N Elm St",
+   "town": "High Point",
+   "cost": "",
+   "url": "https://allevents.in/high-point-nc/concerts",
+   "why": "Saturday night live music in downtown High Point after the Christmas rush.",
+   "tag": "music",
+   "kind": "live music night",
+   "doing": "watch",
+   "beginner": null,
+   "solo": null,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "anything fun happening in High Point: it",
+   "failedChecks": 0
+  },
+  {
+   "title": "Book Sleuths mystery book club",
+   "date": "2026-12-22",
+   "endDate": "",
+   "weekday": "Tuesday",
+   "start": "14:00",
+   "end": "",
+   "place": "Forsyth County Public Library, Post Road Branch",
+   "town": "Winston-Salem",
+   "cost": "",
+   "url": "https://www.forsythpl.org/event/17552747",
+   "why": "Monthly mystery and suspense discussion with a low-key group of adult readers.",
+   "tag": "learn",
+   "kind": "book club",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "anything fun happening in Winston-Salem:",
+   "failedChecks": 0
+  },
+  {
+   "title": "Run Like a Fish group run",
+   "date": "",
+   "endDate": "",
+   "weekday": "Monday",
+   "start": "",
+   "end": "",
+   "place": "Fiddlin' Fish Brewing Company",
+   "town": "Winston-Salem",
+   "cost": "",
+   "url": "https://fiddlinfish.com/",
+   "why": "Weekly run through downtown Winston-Salem that starts and ends at the brewery.",
+   "tag": "outdoors",
+   "kind": "group run",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "anything fun happening in Winston-Salem:",
+   "failedChecks": 0
+  },
+  {
+   "title": "Music Bingo with Trivia Knights",
+   "date": "",
+   "endDate": "",
+   "weekday": "Saturday",
+   "start": "15:00",
+   "end": "17:00",
+   "place": "Radar Brewing Company",
+   "town": "Winston-Salem",
+   "cost": "",
+   "url": "https://www.radarbrewingcompany.com/events-activities",
+   "why": "Afternoon music bingo with a live host, an easy way to show up alone and play with a group.",
+   "tag": "music",
+   "kind": "music bingo",
+   "doing": "join",
+   "beginner": null,
+   "solo": true,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "anything fun happening in Winston-Salem:",
+   "failedChecks": 0
+  },
+  {
+   "title": "Weekly Trivia Night at Bright Penny Brewing",
+   "date": "2026-12-23",
+   "endDate": "",
+   "weekday": "Wednesday",
+   "start": "19:00",
+   "end": "",
+   "place": "Bright Penny Brewing",
+   "town": "Mebane",
+   "cost": "",
+   "url": "https://www.alamancepop.com/",
+   "why": "Recurring Wednesday pub quiz at a local brewery, easy to join with a team or solo.",
+   "tag": "explore",
+   "kind": "pub trivia night",
+   "doing": "join",
+   "beginner": null,
+   "solo": null,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "anything fun happening in Burlington: it",
+   "failedChecks": 0
+  },
+  {
+   "title": "Music Trivia Night at Krafty Sloth Taphouse",
+   "date": "2026-12-24",
+   "endDate": "",
+   "weekday": "Thursday",
+   "start": "19:00",
+   "end": "",
+   "place": "Krafty Sloth Taphouse",
+   "town": "Burlington",
+   "cost": "",
+   "url": "https://www.alamancepop.com/",
+   "why": "A music-themed trivia night at a downtown-area taphouse before the holiday weekend.",
+   "tag": "music",
+   "kind": "music trivia night",
+   "doing": "join",
+   "beginner": null,
+   "solo": null,
+   "trial": null,
+   "ages": "",
+   "checked": "2026-12-21",
+   "job": "anything fun happening in Burlington: it",
+   "failedChecks": 0
+  },
   {
    "title": "Intro to Pickleball class",
    "date": "",
@@ -90,8 +576,7 @@
    "trial": null,
    "ages": "",
    "checked": "2026-12-21",
-   "failedChecks": 1,
-   "lastProblem": "page didn't load (HTTP 403)"
+   "failedChecks": 0
   },
   {
    "title": "Greensboro Gargoyles vs. Norfolk Admirals",
@@ -1160,90 +1645,329 @@
  ],
  "dropped": [
   {
-   "title": "Creekside parkrun",
-   "url": "https://www.parkrun.us/creekside/",
-   "why": "page didn't load (HTTP 405)"
+   "title": "Thursday Open Mic (stand-up comedy)",
+   "url": "https://idiotboxers.com/",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "improv, acting, theatre, comedy shows an"
   },
   {
-   "title": "Blacc Thumb Run Club",
-   "url": "https://oazis.app/en/event/run-club-greensboro-2027-01-10",
-   "why": "page didn't load (HTTP 403)"
+   "title": "Saturday Improv Shows",
+   "url": "https://idiotboxers.com/",
+   "why": "event name isn't on the page",
+   "job": "improv, acting, theatre, comedy shows an"
   },
   {
-   "title": "Greensboro Chess Club Wednesday night (rated and casual play)",
-   "url": "http://www.greensborochess.org/events",
-   "why": "start time doesn't match the page"
+   "title": "Adult Improv Class",
+   "url": "https://calendar.theacgg.org/item/13794-Adult-Improv-Class",
+   "why": "page shows one date, not a weekly event",
+   "job": "improv, acting, theatre, comedy shows an"
   },
   {
-   "title": "Greensboro Chess Club casual games (Friday and Saturday)",
-   "url": "http://www.greensborochess.org/about",
-   "why": "event name isn't on the page"
+   "title": "Open mat, Institute of Human Combat",
+   "url": "https://www.instituteofhumancombat.com/classes-1",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "jiu jitsu and combat sports: open mats a"
   },
   {
-   "title": "Winter Fest",
-   "url": "https://www.greensboro-nc.gov/Home/Components/News/News/23321/36?backlist=%2F",
-   "why": "page didn't load (HTTP 403)"
+   "title": "Friday open mat, Winston Salem Jiu-Jitsu",
+   "url": "https://winstonsalemjiujitsu.com/",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "jiu jitsu and combat sports: open mats a"
   },
   {
-   "title": "Meditative Drawing",
-   "url": "https://library.greensboro-nc.gov/",
-   "why": "page didn't load (HTTP 403)"
+   "title": "Free trial class, Battle Born BJJ and MMA",
+   "url": "https://battlebornbjjandmma.com/",
+   "why": "no date or weekday",
+   "job": "jiu jitsu and combat sports: open mats a"
   },
   {
-   "title": "Computer Clinic at Hemphill",
-   "url": "https://library.greensboro-nc.gov/",
-   "why": "page didn't load (HTTP 403)"
+   "title": "Free intro to jiu-jitsu for women, Gracie Barra High Point",
+   "url": "https://graciebarra.com/gb-high-point-nc/classes/jiu-jitsu-for-women/",
+   "why": "no date or weekday",
+   "job": "jiu jitsu and combat sports: open mats a"
   },
   {
-   "title": "Noon Year's Eve Celebration",
-   "url": "https://library.greensboro-nc.gov/about-us/calendar-of-library-events",
-   "why": "page didn't load (HTTP 403)"
+   "title": "Free muay thai trial session, Konquer Thai Boxing",
+   "url": "https://konquer-thaiboxing.com/",
+   "why": "no date or weekday",
+   "job": "jiu jitsu and combat sports: open mats a"
   },
   {
-   "title": "DJ Logic and Shakedown",
-   "url": "https://www.songkick.com/metro-areas/21752-us-greensboro",
-   "why": "no date in the event's own listing"
+   "title": "Free first martial arts class, Cloud Forest",
+   "url": "https://traincloudforest.com/",
+   "why": "no date or weekday",
+   "job": "jiu jitsu and combat sports: open mats a"
   },
   {
-   "title": "Downtown Greensboro Run Club (Yokai)",
+   "title": "Yokai Run Club (with Buffalo Creek Run Club)",
    "url": "https://www.downtowngreensboro.org/event/run-club/7447/",
-   "why": "event name isn't on the page"
+   "why": "event name isn't on the page",
+   "job": "fitness: group workouts, run clubs, park"
   },
   {
    "title": "Blacc Thumb Sunday Run Club",
    "url": "https://oazis.app/en/event/run-club-greensboro-2026-12-20",
-   "why": "page didn't load (HTTP 403)"
+   "why": "page didn't load (HTTP 403)",
+   "job": "fitness: group workouts, run clubs, park"
   },
   {
-   "title": "Greensboro Running Club weeknight run and walk",
-   "url": "https://dfwrunningtalk.com/clubs/greensboro",
-   "why": "weekday next to the event's name doesn't match"
+   "title": "Clemmons Run Club: The Saturday Roasters",
+   "url": "https://www.fleetfeet.com/s/winston-salem/training/clemmons-run-club",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "fitness: group workouts, run clubs, park"
   },
   {
-   "title": "Winter Wonderlights (runs through Jan 3, 2027)",
-   "url": "https://www.greensboroscience.org/winterwonderlights/",
-   "why": "no date or weekday"
+   "title": "Forsyth Saturday Long Run",
+   "url": "https://forsythrunbikeclub.com/",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "fitness: group workouts, run clubs, park"
   },
   {
-   "title": "Lady A: This Winter's Night",
-   "url": "https://www.tangercenter.com/events/all",
-   "why": "event name isn't on the page"
+   "title": "Friday Poker Night at The O",
+   "url": "https://theogreensboro.com/",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "poker: bar league nights and tournaments"
   },
   {
-   "title": "Greensboro Citywide 7-Day Kwanzaa Celebration",
-   "url": "https://allevents.in/greensboro/community",
-   "why": "no date in the event's own listing"
+   "title": "Monday Poker Night with Rock n' Roll Poker League",
+   "url": "https://www.carolinaalehouse.com/events/poker-night",
+   "why": "page didn't load (HTTP 403)",
+   "job": "poker: bar league nights and tournaments"
   },
   {
-   "title": "New Year's Eve Countdown at Center City Park",
-   "url": "https://thingstodoingreensboro.com/events/",
-   "why": "event name isn't on the page"
+   "title": "Wednesday Rated Chess Tournament Night",
+   "url": "http://www.greensborochess.org/contact",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "poker: bar league nights and tournaments"
   },
   {
-   "title": "New Year's Eve at Main Event",
-   "url": "https://oazis.app/en/event/new-years-eve-at-main-event-greensboro",
-   "why": "page didn't load (HTTP 403)"
+   "title": "Friday Free Casual Chess at Barnes & Noble",
+   "url": "http://www.greensborochess.org/kids",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "poker: bar league nights and tournaments"
+  },
+  {
+   "title": "Social Saturdays club night with DJs",
+   "url": "https://oazis.app/en/event/social-saturdays-every-saturday-hendrxx",
+   "why": "page didn't load (HTTP 403)",
+   "job": "music production and DJing: beat battles"
+  },
+  {
+   "title": "DJ Logic and Shakedown",
+   "url": "https://www.songkick.com/metro-areas/21752-us-greensboro",
+   "why": "no date in the event's own listing",
+   "job": "music production and DJing: beat battles"
+  },
+  {
+   "title": "A Very Funny New Year's Eve!",
+   "url": "https://oazis.app/en/event/greensboro-laughs-improv-comedy-greensboro-2027-01-08",
+   "why": "page didn't load (HTTP 403)",
+   "job": "content creation, streaming, making skit"
+  },
+  {
+   "title": "Introduction to Wheel Thrown Pottery",
+   "url": "https://www.downtowngreensboro.org/go/the-forge-makerspace",
+   "why": "the date next to the event's name is a different date",
+   "job": "content creation, streaming, making skit"
+  },
+  {
+   "title": "Holiday Art & Craft Market (upstairs Community Gallery)",
+   "url": "https://www.downtowngreensboro.org/do/holiday-art-and-craft-market--the-marshall-muse-gallery",
+   "why": "no date in the event's own listing",
+   "job": "style and self-expression: thrift and vi"
+  },
+  {
+   "title": "Triad Dev Connect",
+   "url": "https://www.flywheelwinstonsalem.com/events/",
+   "why": "event name isn't on the page",
+   "job": "building apps, AI, tech meetups, hackath"
+  },
+  {
+   "title": "Together We Collab: Small Business Edition",
+   "url": "https://www.downtowngreensboro.org/do/together-we-collab-small-business-edition-2026",
+   "why": "event name isn't on the page",
+   "job": "building apps, AI, tech meetups, hackath"
+  },
+  {
+   "title": "Piedmont Hiking and Outing Club Piedmont Trail hike",
+   "url": "https://phoc.club/",
+   "why": "no date in the event's own listing",
+   "job": "outdoors: group hikes, trail events, par"
+  },
+  {
+   "title": "Downtown Greenway Run & Walk Club",
+   "url": "https://www.greensboro-nc.gov/departments/parks-recreation/trails-greenways/greenways/downtown-greenway-calendar",
+   "why": "page didn't load (HTTP 403)",
+   "job": "outdoors: group hikes, trail events, par"
+  },
+  {
+   "title": "Fleet Feet Rock Runners free group trail run (Jamestown Park)",
+   "url": "https://www.fleetfeet.com/s/greensboro/training",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "outdoors: group hikes, trail events, par"
+  },
+  {
+   "title": "Saturday No-Gi Open Mat",
+   "url": "https://www.instituteofhumancombat.com/brazilian-jiu-jitsu",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "places to meet people around 19-25, incl"
+  },
+  {
+   "title": "Sunday Evening Run Club",
+   "url": "https://oazis.app/en/event/run-club-greensboro-2026-12-20",
+   "why": "page didn't load (HTTP 403)",
+   "job": "places to meet people around 19-25, incl"
+  },
+  {
+   "title": "Wednesday Run Club (Yokai and Buffalo Creek)",
+   "url": "https://www.downtowngreensboro.org/event/run-club/7447/",
+   "why": "event name isn't on the page",
+   "job": "places to meet people around 19-25, incl"
+  },
+  {
+   "title": "Open Mic Comedy at Next Door",
+   "url": "https://oazis.app/en/event/open-mic-at-next-door-greensboro",
+   "why": "page didn't load (HTTP 403)",
+   "job": "places to meet people around 19-25, incl"
+  },
+  {
+   "title": "Tuesday Pub Trivia",
+   "url": "https://oazis.app/en/event/trivia-night-at-fiddlin-fish-brewing-company",
+   "why": "page didn't load (HTTP 403)",
+   "job": "places to meet people around 19-25, incl"
+  },
+  {
+   "title": "Resolution Run 5K (pajama fun run)",
+   "url": "https://runsignup.com/Race/NC/Greensboro/ResolutionRunFleetfeetgreensboro",
+   "why": "event name isn't on the page",
+   "job": "competitions or anything with real stake"
+  },
+  {
+   "title": "Chilly Willy Half Marathon, 10K & 5K",
+   "url": "https://www.runningintheusa.com/classic/list/5k/winston-salem-nc/upcoming/sort-by-name",
+   "why": "page didn't load (HTTP 403)",
+   "job": "competitions or anything with real stake"
+  },
+  {
+   "title": "Team trivia at Little Brother Brewing",
+   "url": "https://oazis.app/en/event/trivia-night-at-little-brother-brewing",
+   "why": "page didn't load (HTTP 403)",
+   "job": "competitions or anything with real stake"
+  },
+  {
+   "title": "Thursday Night Trivia at Natty Greene's",
+   "url": "https://www.downtowngreensboro.org/event/thursday-night-trivia-at-natty-greene%E2%80%99s/2991/",
+   "why": "event name isn't on the page",
+   "job": "competitions or anything with real stake"
+  },
+  {
+   "title": "Greensboro Chess Club",
+   "url": "https://www.greensboro-nc.gov/Home/Components/Calendar/Event/153576/23?backlist=%2F",
+   "why": "page didn't load (HTTP 403)",
+   "job": "competitions or anything with real stake"
+  },
+  {
+   "title": "Introduction to MIG Welding",
+   "url": "https://www.downtowngreensboro.org/do/introduction-to-mig-welding",
+   "why": "no date in the event's own listing",
+   "job": "making things: pottery, woodworking, wel"
+  },
+  {
+   "title": "Raku Pottery Make, Bake and Take Social",
+   "url": "https://www.downtowngreensboro.org/do/raku-pottery-make-bake-and-take-social",
+   "why": "no date in the event's own listing",
+   "job": "making things: pottery, woodworking, wel"
+  },
+  {
+   "title": "Noon Year's Eve Celebration",
+   "url": "https://library.greensboro-nc.gov/",
+   "why": "page didn't load (HTTP 403)",
+   "job": "anything fun happening in Greensboro: it"
+  },
+  {
+   "title": "Knights of Vandalia Chess Club",
+   "url": "https://library.greensboro-nc.gov/",
+   "why": "page didn't load (HTTP 403)",
+   "job": "anything fun happening in Greensboro: it"
+  },
+  {
+   "title": "Trivia Night at Little Brother Brewing",
+   "url": "https://oazis.app/en/event/trivia-night-at-little-brother-brewing",
+   "why": "page didn't load (HTTP 403)",
+   "job": "anything fun happening in Greensboro: it"
+  },
+  {
+   "title": "Open Mic Night at Oden Brewing",
+   "url": "https://www.odenbrewing.com",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "anything fun happening in Greensboro: it"
+  },
+  {
+   "title": "Yokai Run Club (Run Buffalo Creek)",
+   "url": "https://www.downtowngreensboro.org/event/run-club/7447/",
+   "why": "event name isn't on the page",
+   "job": "anything fun happening in Greensboro: it"
+  },
+  {
+   "title": "Open Mat at Davidson County BJJ & Section 8 MMA",
+   "url": "https://www.section8mma.com",
+   "why": "weekday next to the event's name doesn't match",
+   "job": "anything fun happening in Greensboro: it"
+  },
+  {
+   "title": "Weekly Lorcana Locals (Monday)",
+   "url": "https://oazis.app/en/event/weekly-lorcana-locals-high-point-2026-12-21",
+   "why": "page didn't load (HTTP 403)",
+   "job": "anything fun happening in High Point: it"
+  },
+  {
+   "title": "Weekly Lorcana Locals (Thursday)",
+   "url": "https://oazis.app/en/event/weekly-lorcana-locals-high-point-2026-12-31",
+   "why": "page didn't load (HTTP 403)",
+   "job": "anything fun happening in High Point: it"
+  },
+  {
+   "title": "D&D Adventurers League",
+   "url": "https://allevents.in/high-point-nc/meetups",
+   "why": "no date in the event's own listing",
+   "job": "anything fun happening in High Point: it"
+  },
+  {
+   "title": "Michael Chaney Band",
+   "url": "https://allevents.in/high-point-nc/concerts",
+   "why": "no date in the event's own listing",
+   "job": "anything fun happening in High Point: it"
+  },
+  {
+   "title": "Fiddlin' Fish Taproom Trivia",
+   "url": "https://fiddlinfish.com/",
+   "why": "the date next to the event's name is a different date",
+   "job": "anything fun happening in Winston-Salem:"
+  },
+  {
+   "title": "Wise Man New Year's Eve Party with DJ SK",
+   "url": "https://www.visitwinstonsalem.com/event/wise-man-new-years-even-2027-celebration",
+   "why": "page didn't load (HTTP 403)",
+   "job": "anything fun happening in Winston-Salem:"
+  },
+  {
+   "title": "Home Portrait Watercolor Painting",
+   "url": "https://sawtooth.org/classes-camps/adult-classes/",
+   "why": "the date next to the event's name is a different date",
+   "job": "anything fun happening in Winston-Salem:"
+  },
+  {
+   "title": "Jake Xerxes Fussell concert",
+   "url": "https://songkick.com/metro-areas/79376-us-burlington",
+   "why": "date isn't in the next three weeks",
+   "job": "anything fun happening in Burlington: it"
+  },
+  {
+   "title": "Jamestown Public Library Evening Book Club",
+   "url": "https://www.jamestownpubliclibrary.com/book-clubs",
+   "why": "no date in the event's own listing",
+   "job": "anything fun happening in Jamestown: its"
   }
  ],
- "newThisRun": 7
+ "newThisRun": 21
 }
