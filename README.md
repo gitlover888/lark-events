@@ -70,3 +70,18 @@ To add one: repo Settings > Secrets and variables > Actions > New repository sec
 GitHub turns off scheduled runs in a public repo after 60 days with no
 activity. The nightly save counts as activity, so this should keep itself
 going. If it ever stops, the Actions tab shows an "Enable workflow" button.
+
+## AI picks (the "friend who knows the town" part)
+
+`ai_picks.py` runs once a week. An AI searches the web for the best things to do in each
+city over the next two weeks: open mics, run clubs, trivia, live music, free events,
+beginner classes, holiday events. Then the engine opens **every pick's own page** and
+throws it out unless the page shows the event's name and its date (or weekday, for weekly
+things). That stops made-up and old events. Kept picks are saved in `data/<city>/picks.json`;
+the collector adds them to the feed with `"pick": true`. Weekly picks repeat for two weeks,
+and on holidays they're marked "unconfirmed".
+
+- Needs a GitHub secret named `ANTHROPIC_API_KEY`. Without it, this step does nothing.
+- Cost: roughly $1-2 a week per city (change the model with `LARK_AI_MODEL`).
+- To search now: Actions > Collect events > Run workflow > tick "Run the AI picks search now".
+- It never uses Eventbrite, Facebook, Instagram, Ticketmaster or other sites Lark doesn't collect from.

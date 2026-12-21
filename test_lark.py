@@ -20,6 +20,7 @@ from unittest import mock
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).parent))
+import ai_picks  # noqa: E402
 import collect  # noqa: E402
 import common  # noqa: E402
 import formats  # noqa: E402
@@ -478,6 +479,78 @@ class CityFiles(unittest.TestCase):
         self.assertEqual(sum(1 for c in cities if c.get("default")), 1)
         for c in cities:
             ZoneInfo(c.get("timezone", "UTC"))
+
+
+class AIPicks(unittest.TestCase):
+    """The AI's picks only count if their own page backs them up."""
+
+    def page(self, html):
+        return lambda url: html
+
+    def test_good_dated_pick_is_kept(self):
+        d = day(3)
+        html = f"<h1>Jazz Night at The Quarter</h1><p>{d.strftime('%B')} {d.day}, 8pm</p>"
+        pick = {"title": "Jazz Night", "date": d.isoformat(), "url": "https://quarter.example/events"}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+
+    def test_made_up_or_wrong_picks_are_dropped(self):
+        d = day(3)
+        html = f"<h1>Jazz Night</h1><p>{d.strftime('%B')} {d.day}</p>"
+        cases = {
+            "event name isn't on the page": {"title": "Pottery Workshop", "date": d.isoformat()},
+            "date isn't on the page": {"title": "Jazz Night", "date": day(5).isoformat()},
+            "date isn't in the next three weeks": {"title": "Jazz Night", "date": day(-2).isoformat()},
+            "no date or weekday": {"title": "Jazz Night"},
+            "weekday isn't on the page": {"title": "Jazz Night", "weekday": "Tuesday"},
+        }
+        for reason, pick in cases.items():
+            pick["url"] = "https://quarter.example/events"
+            self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), reason, pick)
+        banned_pick = {"title": "Jazz Night", "date": d.isoformat(), "url": "https://www.eventbrite.com/e/1"}
+        self.assertIn("doesn't collect", ai_picks.check_pick(banned_pick, TODAY, self.page(html)))
+
+        def broken(url):
+            raise common.FetchError("HTTP 404")
+        dead = {"title": "Jazz Night", "date": d.isoformat(), "url": "https://quarter.example/gone"}
+        self.assertIn("didn't load", ai_picks.check_pick(dead, TODAY, broken))
+
+    def test_weekly_pick_checks_the_weekday(self):
+        html = "<li>Tuesday 7:00 p.m. | Trivia @ Chandler's</li>"
+        pick = {"title": "Trivia at Chandler's", "weekday": "Tuesdays", "url": "https://dt.example/weekly"}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+
+    def test_weekly_picks_repeat_for_two_weeks(self):
+        f = {"updated": TODAY.isoformat(), "picks": [
+            {"title": "Run Club", "weekday": "Monday", "start": "6:00 pm", "place": "Hidden Gate", "cost": "Free",
+             "url": "https://dt.example/weekly"},
+            {"title": "NYE Show", "date": day(4).isoformat(), "start": "21:00", "url": "https://x.example/nye"}]}
+        events = ai_picks.pick_events(f, TODAY)
+        runs = [e for e in events if e["title"] == "Run Club"]
+        self.assertEqual(len(runs), 2)
+        self.assertTrue(all(date.fromisoformat(e["date"]).weekday() == 0 and e["pick"] for e in runs))
+        self.assertEqual(runs[0]["start"], "06:00")
+        self.assertEqual(len([e for e in events if e["title"] == "NYE Show"]), 1)
+        old = {**f, "updated": day(-30).isoformat()}
+        self.assertEqual(ai_picks.pick_events(old, TODAY), [])
+
+    def test_picks_merge_without_duplicates(self):
+        feed = [{"id": "a", "title": "Jazz Night", "date": day(1).isoformat(), "start": "20:00"}]
+        picks = [{"id": "p1", "title": "Jazz Night", "date": day(1).isoformat(), "start": "", "pick": True},
+                 {"id": "p2", "title": "Run Club", "date": day(1).isoformat(), "start": "18:00", "pick": True}]
+        out = ai_picks.add_picks(feed, picks, "now")
+        self.assertEqual(len(out), 2)
+        self.assertTrue(all(e.get("pick") for e in out))
+
+    def test_ai_reply_is_parsed_and_checked(self):
+        d = day(2)
+        reply = {"stop_reason": "end_turn", "content": [{"type": "text", "text": "Here you go:\n```json\n" + json.dumps([
+            {"title": "Open Mic", "date": d.isoformat(), "url": "https://bar.example/mic", "place": "Bar"},
+            {"title": "Fake Gala", "date": d.isoformat(), "url": "https://bar.example/mic"}]) + "\n```"}]}
+        html = f"Open Mic every week. Next: {d.month}/{d.day}"
+        result = ai_picks.find_picks({"name": "Testville"}, TODAY, "key", post=lambda body, key: reply,
+                                     get_page=self.page(html))
+        self.assertEqual([p["title"] for p in result["picks"]], ["Open Mic"])
+        self.assertEqual(result["dropped"][0]["why"], "event name isn't on the page")
 
 
 if __name__ == "__main__":

@@ -26,6 +26,7 @@ from datetime import date, timedelta
 
 from common import (DATA_DIR, DAYS_AHEAD, ROOT, FetchError, city_context, load_cities, local_now, read_json,
                     save_safely, warn)
+from ai_picks import add_picks, pick_events
 from formats import SourceFailed, read_source
 
 WORKERS = 8
@@ -167,6 +168,9 @@ def collect_city(city: dict) -> tuple[int, int]:
     stamp = now.isoformat(timespec="seconds")
     previous = read_json(folder / "events.json", {})
     events, status = merge(results, previous, now.date(), sources, stamp)
+    picks = pick_events(read_json(folder / "picks.json", {}), now.date())
+    if picks:
+        events = add_picks(events, picks, stamp)
     for key, found in results.items():
         if found == [] and not status[key]["ok"]:
             errors[key] = "found 0 events, kept the old ones"
