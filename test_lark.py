@@ -533,6 +533,18 @@ class AIPicks(unittest.TestCase):
         old = {**f, "updated": day(-30).isoformat()}
         self.assertEqual(ai_picks.pick_events(old, TODAY), [])
 
+    def test_variety_rule_caps_same_kind_per_day(self):
+        u = "https://dt.example/weekly"
+        f = {"updated": TODAY.isoformat(), "picks": [
+            {"title": f"Trivia @ Bar {i}", "weekday": day(1).strftime("%A"), "start": "19:00", "url": u} for i in range(5)] + [
+            {"title": "BJJ Trial Class", "kind": "bjj class", "date": day(1).isoformat(), "start": "18:00", "url": u,
+             "trial": True, "beginner": True, "solo": True}]}
+        events = [e for e in ai_picks.pick_events(f, TODAY) if e["date"] == day(1).isoformat()]
+        self.assertEqual(sum(1 for e in events if e["kind"] == "trivia"), 2)
+        bjj = [e for e in events if e["kind"] == "bjj class"][0]
+        self.assertEqual(bjj["cost"], "Free trial")
+        self.assertTrue(bjj["beginner"] and bjj["solo"] and bjj["trial"])
+
     def test_picks_merge_without_duplicates(self):
         feed = [{"id": "a", "title": "Jazz Night", "date": day(1).isoformat(), "start": "20:00"}]
         picks = [{"id": "p1", "title": "Jazz Night", "date": day(1).isoformat(), "start": "", "pick": True},

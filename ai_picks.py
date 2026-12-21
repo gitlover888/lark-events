@@ -43,20 +43,24 @@ LOOK_AHEAD_DAYS = 14      # what the AI is asked about
 KEEP_DAYS = 21            # a dated pick further out than this is dropped
 WEEKLY_SHOW_DAYS = 14     # weekly picks are shown this far ahead
 HOLIDAYS = {"01-01", "07-04", "12-24", "12-25", "12-31"}  # weekly things are often off on these
+MAX_SAME_KIND_PER_DAY = 2  # variety rule: at most this many of one kind of thing per day in picks
 WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 
-# Each AI call covers two of these. They're written for any town, anywhere.
+# What the AI searches for. These are kinds of EXPERIENCES people can try, so
+# the picks stay varied (the October list's strength), not just nights out.
+# Each AI call covers two. They work for any town, anywhere.
 THEMES = [
-    "the most fun, unusual or memorable things to do",
-    "free events: festivals, concerts, markets, library, museum and park events",
-    "open mics, comedy shows, improv, trivia nights, karaoke, music bingo",
-    "live music at bars, breweries, coffee shops and small venues",
-    "beginner classes and workshops anyone can drop into: pottery, cooking, dance, art, free trial classes",
-    "weekly social things: run clubs, game nights, book clubs, meetups, pickup sports",
-    "outdoor events: group hikes, bike rides, nature walks, outdoor festivals",
-    "seasonal and holiday events, special one-night events, New Year's and other celebrations",
-    "nightlife: DJ nights, dance parties, themed bar nights",
-    "all-ages and family events, theatre, film screenings",
+    "sports and competition anyone can try: martial arts trial classes (BJJ, boxing, kickboxing), fencing, "
+    "climbing, pickleball, rec leagues, races, parkrun, disc golf",
+    "making things: pottery, welding, woodworking, baking and cooking classes, sewing, photography, makerspace open houses",
+    "performing: improv classes and shows, open mics, karaoke, acting, dance classes, choirs and jams that welcome newcomers",
+    "social games and clubs: chess, mahjong, board games, tabletop role-playing, trivia, language exchanges, book clubs",
+    "learning: public lectures, science and tech talks, AI and coding meetups, hackathons, museum talks, workshops",
+    "community and adventure: volunteering, group hikes, guided nature walks, stargazing, festivals, community events",
+    "fitness and wellness you can drop into: run clubs, free first classes, outdoor workouts, yoga in the park",
+    "live culture: small concerts, local bands, comedy, theatre, film screenings, art openings",
+    "seasonal and one-time events happening only these two weeks",
+    "surprise me: unusual or one-of-a-kind things to do there that don't fit any list above",
 ]
 
 PROMPT = """You are helping Lark, an app that gets people off their phones and out doing things.
@@ -70,11 +74,18 @@ Rules:
 - Weekly events are fine (trivia every Tuesday): give the weekday instead of a date.
 - Skip anything online-only, private, members-only, or for a school's own students.
 - Don't guess. If you're not sure of the date, leave the event out.
+- Variety matters more than volume: don't list the same kind of thing (like trivia) at ten different bars.
+  Give the two or three best of each kind.
 
 Reply with only a JSON array, no other text. Each item:
 {{"title": "...", "date": "YYYY-MM-DD" or "", "weekday": "Tuesday" or "", "start": "19:00" or "", "end": "21:00" or "",
   "place": "venue name", "town": "town", "cost": "Free" / "$10" / "" if unknown, "url": "https://...",
-  "why": "one short line on why it's fun", "tag": one of music, comedy, theatre, film, festival, sport, learn, creative, outdoors, explore}}
+  "why": "one short line on why it's fun", "tag": one of music, comedy, theatre, film, festival, sport, learn, creative, outdoors, explore,
+  "kind": "2-3 words for what you actually do, like 'bjj class', 'trivia', 'pottery workshop', 'group run'",
+  "beginner": true/false/null (true only if the page says beginners or all levels are welcome),
+  "solo": true/false/null (true if it's normal to come alone: classes, open mics, run clubs, meetups),
+  "trial": true/false/null (true if the page offers a free first class or trial),
+  "ages": "18+" / "21+" / "all ages" / "" if not stated}}
 """
 
 STOP = {"with", "from", "the", "and", "night", "nights", "event", "events", "live", "free", "weekly", "every",
@@ -195,6 +206,16 @@ def _clock(value: str) -> str:
     return f"{int(m.group(1)):02d}:{m.group(2)}" if m and int(m.group(1)) < 24 else ""
 
 
+def kind_of(pick: dict) -> str:
+    """What you actually do there ("trivia", "bjj class"). Falls back to the title
+    without the venue: "Trivia @ Chandler's" -> "trivia"."""
+    kind = (pick.get("kind") or "").strip().lower()
+    if not kind:
+        kind = re.split(r"\s+(?:@|at|w/|with)\s+", pick.get("title", ""), maxsplit=1, flags=re.I)[0].lower()
+        kind = re.sub(r"\b(night|nights|weekly|the|sunday funday|taproom)\b|[^a-z ]", " ", kind)
+    return re.sub(r"\s+", " ", kind).strip()[:40] or "other"
+
+
 def pick_events(picks_file: dict, today: date) -> list[dict]:
     """Every kept pick as app events: dated picks once, weekly picks on each
     matching day for the next two weeks. All are marked "pick": true."""
@@ -235,7 +256,15 @@ def pick_events(picks_file: dict, today: date) -> list[dict]:
                 "link": p["url"],
                 "from": "ai-picks",
                 "pick": True,
+                "kind": kind_of(p),
             }
+            for f in ("beginner", "solo", "trial"):
+                if p.get(f) is True:
+                    event[f] = True
+            if p.get("ages"):
+                event["age"] = p["ages"]
+            if p.get("trial") is True and event["cost"] in ("", "?"):
+                event["cost"] = "Free trial"
             if p.get("endDate"):
                 event["endDate"] = p["endDate"]
             if weekly:
@@ -244,7 +273,21 @@ def pick_events(picks_file: dict, today: date) -> list[dict]:
                     event["status"] = "unconfirmed"
                     event["note"] += " Holiday: may be off, check first."
             out.append(event)
-    return out
+    return varied(out)
+
+
+def varied(events: list[dict]) -> list[dict]:
+    """Variety rule: keep at most MAX_SAME_KIND_PER_DAY of one kind of thing per day.
+    One-time events beat weekly ones, then earlier picks win."""
+    counts: dict = {}
+    kept = []
+    for e in sorted(events, key=lambda e: (bool(e.get("weekly")),)):
+        k = (e["date"], e.get("kind", ""))
+        if counts.get(k, 0) >= MAX_SAME_KIND_PER_DAY:
+            continue
+        counts[k] = counts.get(k, 0) + 1
+        kept.append(e)
+    return sorted(kept, key=lambda e: (e["date"], e.get("start") or "99:99", e["title"]))
 
 
 def add_picks(events: list[dict], picks: list[dict], stamp: str) -> list[dict]:
@@ -291,9 +334,11 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
                 dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": reason})
             else:
                 kept.append({f: p.get(f, "") for f in
-                             ("title", "date", "weekday", "start", "end", "place", "town", "cost", "url", "why", "tag")})
+                             ("title", "date", "weekday", "start", "end", "place", "town", "cost", "url", "why", "tag",
+                              "kind", "beginner", "solo", "trial", "ages")})
     return {"note": "Written by ai_picks.py once a week. Every pick was checked against its own page.",
             "updated": today.isoformat(), "model": MODEL, "found": found, "kept": len(kept),
+            "kinds": len({kind_of(p) for p in kept}),
             "picks": kept, "dropped": dropped}
 
 
@@ -317,7 +362,8 @@ def main() -> int:
             warn(f"{city['name']}: AI search kept 0 picks; keeping last week's.")
             continue
         save_safely(folder / "picks.json", result)
-        print(f"{city['name']}: AI found {result['found']}, {result['kept']} held up against their pages.")
+        print(f"{city['name']}: AI found {result['found']}, {result['kept']} held up against their pages, "
+              f"{result['kinds']} different kinds of things.")
     return 0
 
 

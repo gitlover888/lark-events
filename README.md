@@ -8,6 +8,8 @@ This repo is public on purpose: it only holds public event listings and the
 code that gathers them. The app itself stays in the private `something-to-do`
 repo.
 
+> Working on Lark with two AI assistants: read [COLLAB.md](COLLAB.md) first.
+
 ## How it works
 
 1. **Find the place.** It looks up the city on OpenStreetMap (a free map of
