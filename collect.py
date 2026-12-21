@@ -33,6 +33,18 @@ KEEP_RUNS = 60
 TYPE_RANK = {"manual": 0, "ticketmaster": 1, "tribe": 2, "localist": 2, "ical": 3, "squarespace": 4, "jsonld": 5}
 
 
+# Places whose events are almost always free to walk into. If a price isn't
+# listed, their events are marked "Likely free".
+FREE_KINDS = ("amenity=library", "leisure=park", "amenity=community_centre", "amenity=townhall",
+              "leisure=nature_reserve", "leisure=garden", "amenity=social_centre")
+
+
+def likely_free(events: list[dict], source: dict) -> list[dict]:
+    if source.get("kind") not in FREE_KINDS:
+        return events
+    return [{**e, "cost": "Likely free"} if e.get("cost") in ("?", "", None) else e for e in events]
+
+
 def sources_for(city: dict) -> list[dict]:
     """Hand-added sources first (they win when two list the same event), then the scout's."""
     extra = [{**s, "type": s.get("type", "ical"), "manual": True} for s in city.get("extra", []) if s.get("enabled", True)]
@@ -123,7 +135,7 @@ def collect_city(city: dict) -> tuple[int, int]:
 
     def read(src):
         try:
-            return src["key"], read_source(src, ctx), None
+            return src["key"], likely_free(read_source(src, ctx), src), None
         except SourceFailed as err:
             return src["key"], None, str(err)
         except Exception as err:  # a bug with one source shouldn't stop the rest

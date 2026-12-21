@@ -399,6 +399,13 @@ class Merging(unittest.TestCase):
         events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
         self.assertEqual([e["title"] for e in events], ["Live Music at The Blind Tiger", "Women's Basketball vs Furman University"])
 
+    def test_library_and_park_events_without_a_price_are_likely_free(self):
+        evs = [{"title": "Storytime", "cost": "?"}, {"title": "Book Sale", "cost": "$5"}]
+        lib = collect.likely_free(evs, {"kind": "amenity=library"})
+        self.assertEqual([e["cost"] for e in lib], ["Likely free", "$5"])
+        bar = collect.likely_free(evs, {"kind": "amenity=bar"})
+        self.assertEqual([e["cost"] for e in bar], ["?", "$5"])
+
     def test_past_and_far_events_dropped(self):
         found = [ev("Yesterday", day(-1).isoformat()), ev("Too Far", day(90).isoformat()), ev("Soon", day(1).isoformat())]
         events, _ = collect.merge({"a": found, "b": []}, {}, TODAY, self.SOURCES, "now")
