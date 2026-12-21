@@ -1,5 +1,58 @@
 [
  {
+  "at": "2026-12-21T17:27:31",
+  "saved": 623,
+  "sources": 38,
+  "failed": {
+   "uncg": "HTTP 403"
+  },
+  "quality": {
+   "days": 14,
+   "eventsPerDay": 18.7,
+   "confirmedFreePerDay": 0.1,
+   "likelyFreePerDay": 0.1,
+   "freeTrialsPerDay": 0.0,
+   "octoberKinds": "11 of 34",
+   "octoberKindsMissing": [
+    "fencing",
+    "welding",
+    "woodworking",
+    "pottery",
+    "baking or cooking class",
+    "weaving or fiber arts",
+    "improv or comedy class",
+    "table tennis",
+    "chess",
+    "mahjong",
+    "tabletop role-playing",
+    "public speaking",
+    "lecture or talk",
+    "tech or AI meetup",
+    "art opening or art night",
+    "tasting",
+    "pop-up or market",
+    "festival",
+    "choir or ensemble",
+    "theatre",
+    "author event",
+    "content or creative studio",
+    "volunteering"
+   ],
+   "kindsOfThings": 49,
+   "categories": 9,
+   "places": 72,
+   "pctKnownPrice": 8,
+   "pctKnownStartTime": 94,
+   "pctKnownAge": 0,
+   "pct21Plus": 0,
+   "pctMaybeNotPublic": 2,
+   "pctBeginnerFriendly": 4,
+   "pctUnconfirmed": 21,
+   "aiPicks": 172,
+   "aiPickFailureRate": 72
+  }
+ },
+ {
   "at": "2026-12-21T16:33:18",
   "saved": 625,
   "sources": 38,

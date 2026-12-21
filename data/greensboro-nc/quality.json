@@ -1,9 +1,9 @@
 {
- "at": "2026-12-21T16:33:18",
+ "at": "2026-12-21T17:27:31",
  "days": 14,
- "eventsPerDay": 18.9,
- "confirmedFreePerDay": 1.6,
- "likelyFreePerDay": 5.1,
+ "eventsPerDay": 18.7,
+ "confirmedFreePerDay": 0.1,
+ "likelyFreePerDay": 0.1,
  "freeTrialsPerDay": 0.0,
  "octoberKinds": "11 of 34",
  "octoberKindsMissing": [
@@ -31,16 +31,16 @@
   "content or creative studio",
   "volunteering"
  ],
- "kindsOfThings": 50,
+ "kindsOfThings": 49,
  "categories": 9,
- "places": 74,
- "pctKnownPrice": 44,
- "pctKnownStartTime": 93,
- "pctKnownAge": 1,
+ "places": 72,
+ "pctKnownPrice": 8,
+ "pctKnownStartTime": 94,
+ "pctKnownAge": 0,
  "pct21Plus": 0,
  "pctMaybeNotPublic": 2,
- "pctBeginnerFriendly": 5,
- "pctUnconfirmed": 17,
- "aiPicks": 174,
+ "pctBeginnerFriendly": 4,
+ "pctUnconfirmed": 21,
+ "aiPicks": 172,
  "aiPickFailureRate": 72
 }

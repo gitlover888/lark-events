@@ -93,7 +93,7 @@
    "end": "",
    "place": "SaySo Coffee",
    "town": "Winston-Salem",
-   "cost": "Free",
+   "cost": "",
    "url": "https://sweatpals.com/event/the-run-club-in-the-morning-a3",
    "why": "A social run or walk through downtown Winston-Salem that starts and ends at a coffee shop.",
    "tag": "outdoors",
@@ -105,7 +105,10 @@
    "ages": "",
    "checked": "2026-12-21",
    "job": "fitness: group workouts, run clubs, park",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "The Run Club at Bailey Park",
@@ -162,7 +165,7 @@
    "end": "",
    "place": "Creekside Park",
    "town": "Archdale",
-   "cost": "Free",
+   "cost": "",
    "url": "https://findarace.com/us/parkrun/creekside-parkrun",
    "why": "A free, timed 5K open to every ability, held in the park each Saturday morning.",
    "tag": "sport",
@@ -174,7 +177,10 @@
    "ages": "",
    "checked": "2026-12-21",
    "job": "fitness: group workouts, run clubs, park",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Adult Stained Glass (Beginner) Class",
@@ -194,10 +200,13 @@
    "beginner": true,
    "solo": true,
    "trial": null,
-   "ages": "18+",
+   "ages": "",
    "checked": "2026-12-21",
    "job": "style and self-expression: thrift and vi",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "ages"
+   ]
   },
   {
    "title": "Adult Watercolor Class (Beginner)",
@@ -217,10 +226,14 @@
    "beginner": true,
    "solo": true,
    "trial": null,
-   "ages": "18+",
+   "ages": "",
    "checked": "2026-12-21",
    "job": "style and self-expression: thrift and vi",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "startsOn": "2027-01-01",
+   "unsupported": [
+    "ages"
+   ]
   },
   {
    "title": "New Year's Day Hike at Hanging Rock",
@@ -312,7 +325,8 @@
    "ages": "",
    "checked": "2026-12-21",
    "job": "competitions or anything with real stake",
-   "failedChecks": 0
+   "failedChecks": 1,
+   "lastProblem": "listing is at a different venue"
   },
   {
    "title": "Elf – Carolina Classic Holiday Film",
@@ -566,7 +580,7 @@
    "end": "",
    "place": "Comedy Zone Greensboro",
    "town": "Greensboro",
-   "cost": "$33+",
+   "cost": "",
    "url": "https://comedy-zone-greensboro.ticketsgreensboro.org/",
    "why": "A Friday night comedy show to start the new year out of your phone.",
    "tag": "comedy",
@@ -576,7 +590,10 @@
    "trial": null,
    "ages": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Greensboro Gargoyles vs. Norfolk Admirals",
@@ -586,7 +603,7 @@
    "end": "",
    "place": "First Horizon Coliseum",
    "town": "Greensboro",
-   "cost": "$10+",
+   "cost": "",
    "url": "https://greensboro.events/calendar/",
    "why": "A fast-paced ECHL hockey game you can walk up to on a weekend night.",
    "tag": "sport",
@@ -596,7 +613,10 @@
    "trial": null,
    "ages": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "World Meditation Day",
@@ -626,7 +646,7 @@
    "end": "",
    "place": "Novant Health Fieldhouse at the Greensboro Complex",
    "town": "Greensboro",
-   "cost": "From $27",
+   "cost": "",
    "url": "https://greensboro.events/sports/greensboro-swarm/",
    "why": "G League basketball under the lights on a Monday night.",
    "tag": "sport",
@@ -636,7 +656,10 @@
    "trial": null,
    "ages": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Run Club @ Hidden Gate Brewing",
@@ -646,12 +669,15 @@
    "end": "",
    "place": "Hidden Gate Brewing",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run, beer after",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia/Game Night",
@@ -661,12 +687,15 @@
    "end": "",
    "place": "The Bearded Goat",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Boxcar Bar + Arcade",
@@ -676,12 +705,15 @@
    "end": "",
    "place": "Boxcar Bar + Arcade",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Joymongers",
@@ -691,12 +723,15 @@
    "end": "",
    "place": "Joymongers",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Gate City Jazz Trio",
@@ -721,12 +756,15 @@
    "end": "",
    "place": "Bonnie's Tavern",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Run Club @ Little Brother Brewing",
@@ -736,12 +774,15 @@
    "end": "",
    "place": "Little Brother Brewing",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Vamos! Run Club",
@@ -751,12 +792,15 @@
    "end": "",
    "place": "LeBauer Park",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ SouthEnd Brewing",
@@ -766,12 +810,15 @@
    "end": "",
    "place": "SouthEnd Brewing",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Chandler's",
@@ -781,12 +828,15 @@
    "end": "",
    "place": "Chandler's",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Game Night @ George's Garage",
@@ -796,12 +846,15 @@
    "end": "",
    "place": "George's Garage",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Open Mic Night",
@@ -811,12 +864,15 @@
    "end": "",
    "place": "Hidden Gate Brewing",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Get up and play, or just watch",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Dirty Pictionary/Sip & Paint",
@@ -841,12 +897,15 @@
    "end": "",
    "place": "Boxcar Bar + Arcade",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Karaoke @ Boxcar Bar + Arcade",
@@ -856,12 +915,15 @@
    "end": "",
    "place": "Boxcar Bar + Arcade",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Watercolor Wednesday",
@@ -901,12 +963,15 @@
    "end": "",
    "place": "LeBauer Park",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Outdoor dance workout",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Run Club @ Natty Greene's",
@@ -916,12 +981,15 @@
    "end": "",
    "place": "Natty Greene's",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Run Club @ Yokai",
@@ -931,12 +999,15 @@
    "end": "",
    "place": "Yokai",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Gate City Jazz Trio",
@@ -976,12 +1047,15 @@
    "end": "",
    "place": "OneThirteen Brewhouse",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Stumble Stilskins",
@@ -991,12 +1065,15 @@
    "end": "",
    "place": "Stumble Stilskins",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Hidden Gate Brewing",
@@ -1006,12 +1083,15 @@
    "end": "",
    "place": "Hidden Gate Brewing",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Sushi & Paint",
@@ -1036,12 +1116,15 @@
    "end": "",
    "place": "Boxcar Bar + Arcade",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "The Session w/ Matt Laird & Friends",
@@ -1051,12 +1134,15 @@
    "end": "",
    "place": "Common Grounds",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Open music session",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Taproom Bingo",
@@ -1066,12 +1152,15 @@
    "end": "",
    "place": "Joymongers",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Piano Man Night",
@@ -1081,12 +1170,15 @@
    "end": "",
    "place": "Hidden Gate Brewing",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Music Bingo @ The Bearded Goat",
@@ -1096,12 +1188,15 @@
    "end": "",
    "place": "The Bearded Goat",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Grey's Tavern",
@@ -1111,12 +1206,15 @@
    "end": "",
    "place": "Grey's Tavern",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Little Brother Brewing",
@@ -1126,12 +1224,15 @@
    "end": "",
    "place": "Little Brother Brewing",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Live Blues Jam",
@@ -1141,12 +1242,15 @@
    "end": "",
    "place": "Ritchy's",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Bring an instrument or just listen",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Karaoke @ Ziggy's",
@@ -1156,12 +1260,15 @@
    "end": "",
    "place": "Ziggy's",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Storytime in the Park w/ GSO Public Library",
@@ -1171,12 +1278,15 @@
    "end": "",
    "place": "LeBauer Park",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Downtown Greenway Run Club",
@@ -1186,12 +1296,15 @@
    "end": "",
    "place": "LoFi Park",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free run/walk, free beer after",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Cycle Club",
@@ -1216,12 +1329,15 @@
    "end": "",
    "place": "SouthEnd Brewing",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Natty Greene's",
@@ -1231,12 +1347,15 @@
    "end": "",
    "place": "Natty Greene's",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ The Abbey Taphouse",
@@ -1246,12 +1365,15 @@
    "end": "",
    "place": "The Abbey Taphouse",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Karaoke @ Hidden Gate Brewing",
@@ -1261,12 +1383,15 @@
    "end": "",
    "place": "Hidden Gate Brewing",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Music Bingo @ Boxcar Bar + Arcade",
@@ -1276,12 +1401,15 @@
    "end": "",
    "place": "Boxcar Bar + Arcade",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Karaoke @ George's Garage",
@@ -1291,12 +1419,15 @@
    "end": "",
    "place": "George's Garage",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "DJ Night @ The Bearded Goat",
@@ -1321,12 +1452,15 @@
    "end": "",
    "place": "Ritchy's",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "College Night @ Limelight",
@@ -1381,12 +1515,15 @@
    "end": "",
    "place": "Chandler's",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Trivia @ Stumble Stilskins",
@@ -1396,12 +1533,15 @@
    "end": "",
    "place": "Stumble Stilskins",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "DJ Night @ Ritchy's",
@@ -1516,12 +1656,15 @@
    "end": "",
    "place": "Union Coffee",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Yoga",
@@ -1546,12 +1689,15 @@
    "end": "",
    "place": "Yokai",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Sunday Jazz",
@@ -1591,12 +1737,15 @@
    "end": "",
    "place": "Blacc Thumb Tattoo",
    "town": "Greensboro",
-   "cost": "Free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Music Bingo w/ Hugs",
@@ -1606,12 +1755,15 @@
    "end": "",
    "place": "Hidden Gate Brewing",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Karaoke @ Neighbors",
@@ -1621,12 +1773,15 @@
    "end": "",
    "place": "Neighbors",
    "town": "Greensboro",
-   "cost": "Likely free",
+   "cost": "",
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
    "checked": "2026-12-21",
-   "failedChecks": 0
+   "failedChecks": 0,
+   "unsupported": [
+    "cost"
+   ]
   },
   {
    "title": "Winter Wonderlights",
@@ -1637,10 +1792,15 @@
    "end": "22:00",
    "place": "Greensboro Science Center",
    "town": "Greensboro",
-   "cost": "Tickets",
+   "cost": "",
    "url": "https://www.greensboroscience.org/winterwonderlights",
    "why": "Over a million lights and a glowing tunnel. Select nights through Jan 3, check their schedule.",
-   "tag": "festival"
+   "tag": "festival",
+   "unsupported": [
+    "cost"
+   ],
+   "checked": "2026-12-21",
+   "failedChecks": 0
   }
  ],
  "dropped": [
