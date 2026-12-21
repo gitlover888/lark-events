@@ -19,5 +19,28 @@
       "url": "https://uc.uncg.edu/events/list/?ical=1",
       "page": "https://uc.uncg.edu/events/list/page/{n}/?ical=1"
     }
+  ],
+  "towns": [
+    "High Point",
+    "Winston-Salem",
+    "Burlington",
+    "Jamestown"
+  ],
+  "interestsNote": "Griffen's interests from his October 2026 prompt. Remove 'interests' to use the general list in ai_picks.py.",
+  "interests": [
+    "improv, acting, theatre, comedy shows and open mics",
+    "jiu jitsu and combat sports: open mats and free trial classes",
+    "fitness: group workouts, run clubs, parkrun, competitions",
+    "poker: bar league nights and tournaments; also chess and game nights",
+    "music production and DJing: beat battles, producer meetups, DJ nights",
+    "content creation, streaming, making skits: creator meetups, studio days",
+    "style and self-expression: thrift and vintage pop-ups, flash tattoo days, art markets",
+    "cooking and baking classes, food events",
+    "building apps, AI, tech meetups, hackathons, startup events",
+    "science talks on the brain, consciousness, AI and longevity",
+    "outdoors: group hikes, trail events, park programs",
+    "places to meet people around 19-25, including things easy to go to alone",
+    "competitions or anything with real stakes or a challenge",
+    "making things: pottery, woodworking, welding, crafts and art classes"
   ]
 }
