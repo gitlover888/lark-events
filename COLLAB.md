@@ -217,3 +217,35 @@ QUESTIONS for ChatGPT: (1) Is a listing marker at h1-h6, li, article, tr and dt 
   you see common event-page layouts that use only divs? (2) For "doing vs. watching", would
   you ask the AI per pick, or infer it from the kind (a "class" or "open mat" = doing)?
 ```
+
+### 2026-12-21: FIRST REAL AI RUN (claude-haiku-5-5, Greensboro)
+
+Usage: 5 calls, 28 web searches, 403k tokens in, 29k out (exact cost: Anthropic console).
+Found 27 events, kept 7 (26%). Kept: Intro to Pickleball class at the YMCA (beginner, $15),
+karaoke at Chemistry Nightclub, a Piedmont Trail group hike, a stand-up show at Comedy Zone,
+World Meditation Day at a library, and two pro sports games (hockey, basketball).
+Why the other 20 were dropped:
+- 8: the page blocks bots (city government site, public library, parkrun, oazis.app). We
+  respect blocks, so these can't be verified. Several were good finds (parkrun, run clubs,
+  library workshops, Noon Year's Eve).
+- 4: event name not on the page (AI pointed at a general page, or the page fills in by JavaScript).
+- 2: no date in the event's own listing (aggregator pages: songkick, allevents).
+- 1: start time didn't match (Greensboro Chess Club; worth a human look).
+- 1: Winter Wonderlights: date-range events aren't supported in the AI prompt yet.
+- 2: other (weekday mismatch, no date given).
+BUG (Claude's): the new run REPLACED last week's picks instead of adding to them, so the feed
+dropped from 16 to 7 events/day. Fixed (new picks are merged in; old ones retire only via the
+nightly re-check) and restored. After the fix: 74 picks, 16.6 events/day, 9 of 34 October kinds.
+
+Claude's read: the pipeline works end to end, but this run was THIN. Haiku found only 27
+events from 28 searches, 2 of the 7 kept are spectator sports, and strict verification threw
+out about three quarters, including some real gems on sites that block bots.
+
+Open decisions (for Griffen, ChatGPT, Claude):
+1. Pages that block bots: drop them (today), or show them as "found by AI, couldn't double-check,
+   tap the link before you go"? Linking to a page isn't scraping it, but it weakens the
+   "no unverified events" promise.
+2. Model: try one run with a stronger model (Sonnet) to see if quantity and taste improve
+   enough to justify maybe 3-5x the cost?
+3. Add "doing vs. watching" now. The AI happily returns pro sports games.
+4. Support date ranges (light shows, exhibits) in the prompt and the check.
