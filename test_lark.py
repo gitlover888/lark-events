@@ -625,6 +625,16 @@ class AIPicks(unittest.TestCase):
         self.assertEqual(len(ai_picks.recheck_picks(f, TODAY, self.page(""))["picks"]), 1)
         self.assertEqual(len(ai_picks.pick_events(f, TODAY)), 1)
 
+    def test_new_search_adds_to_old_picks(self):
+        old = [{"title": "Run Club", "weekday": "Monday", "place": "Hidden Gate"},
+               {"title": "Past Show", "date": day(-2).isoformat(), "place": "X"},
+               {"title": "Pickleball Intro", "weekday": "Thursday", "place": "YMCA", "cost": "?"}]
+        new = [{"title": "Pickleball Intro", "weekday": "Thursday", "place": "YMCA", "cost": "$15"},
+               {"title": "Chess Night", "date": day(3).isoformat(), "place": "Cafe"}]
+        out = ai_picks.merge_pick_lists(old, new, TODAY)
+        self.assertEqual(sorted(p["title"] for p in out), ["Chess Night", "Pickleball Intro", "Run Club"])
+        self.assertEqual([p for p in out if p["title"] == "Pickleball Intro"][0]["cost"], "$15")
+
     def test_bad_clock_times_are_rejected(self):
         self.assertEqual(ai_picks._clock("19:99"), "")
         self.assertEqual(ai_picks._clock("7:30 pm"), "07:30")

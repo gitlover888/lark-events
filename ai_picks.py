@@ -564,6 +564,25 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
             "picks": kept, "dropped": dropped}
 
 
+def merge_pick_lists(old: list[dict], new: list[dict], today: date) -> list[dict]:
+    """A new weekly search ADDS to the picks we already have: still-upcoming old picks stay
+    (the nightly re-check retires them when their page stops backing them up). If the same
+    event is in both, the new copy wins."""
+    def key(p):
+        return "|".join(re.sub(r"[^a-z0-9]", "", (p.get(f) or "").lower())[:30]
+                        for f in ("title", "date", "weekday", "place"))
+    out, seen = [], set()
+    for p in new + old:
+        last = (p.get("endDate") or p.get("date") or "")[:10]
+        if last and last < today.isoformat():
+            continue
+        if key(p) in seen:
+            continue
+        seen.add(key(p))
+        out.append(p)
+    return out
+
+
 def main() -> int:
     force = "--force" in sys.argv
     api_key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
@@ -580,9 +599,8 @@ def main() -> int:
             print(f"{city['name']}: picks are from {last}, next search in a few days.")
             continue
         result = find_picks(city, today, api_key)
-        if result["kept"] == 0 and old.get("picks"):
-            warn(f"{city['name']}: AI search kept 0 picks; keeping last week's.")
-            continue
+        result["newThisRun"] = result["kept"]
+        result["picks"] = merge_pick_lists(old.get("picks", []), result["picks"], today)
         save_safely(folder / "picks.json", result)
         print(f"{city['name']}: AI found {result['found']}, {result['kept']} held up against their pages, "
               f"{result['kinds']} different kinds of things. Used {USAGE['searches']} web searches, "
