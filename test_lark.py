@@ -574,6 +574,16 @@ class AIPicks(unittest.TestCase):
         wrong = {"title": "Trivia @ Joymongers", "weekday": "Tuesday", "url": u}
         self.assertEqual(ai_picks.check_pick(wrong, TODAY, self.page(html)), "weekday next to the event's name doesn't match")
 
+    def test_real_downtown_page_layout(self):
+        """The real page splits headings into bold pieces, and has an event named
+        "International Saturdays" right after Friday's last event."""
+        html = ("<h1><b>Mo</b><b>nday</b></h1><p>6:00 p.m. | Run Club @ Hidden Gate Brewing<br>7:00 p.m. | Trivia @ Boxcar</p>"
+                "<h1><b>Fri</b><b>day</b></h1><p>10:00 p.m. | DJ Party @ Grey's Tavern</p>"
+                "<h1><b>Saturday</b></h1><p>10:00 p.m. | International Saturdays @ Limelight</p>")
+        u = "https://dt.example/weekly"
+        for title, wd in [("Run Club @ Hidden Gate Brewing", "Monday"), ("DJ Party @ Grey's Tavern", "Friday")]:
+            self.assertEqual(ai_picks.check_pick({"title": title, "weekday": wd, "url": u}, TODAY, self.page(html)), "", title)
+
     def test_bad_clock_times_are_rejected(self):
         self.assertEqual(ai_picks._clock("19:99"), "")
         self.assertEqual(ai_picks._clock("7:30 pm"), "07:30")

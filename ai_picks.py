@@ -144,6 +144,8 @@ def parse_picks(text: str) -> list[dict]:
 
 def page_text(html: str) -> str:
     html = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", html)
+    # Inline tags (bold, links, spans) don't split words: <b>Mo</b><b>nday</b> is "monday".
+    html = re.sub(r"(?i)</?(b|i|em|strong|span|a|u|small|sup|sub|font|mark|abbr)\b[^>]*>", "", html)
     text = unescape(re.sub(r"<[^>]+>", " ", html))
     return re.sub(r"\s+", " ", text).lower()
 
@@ -221,10 +223,9 @@ WEEKDAY_RE = re.compile(r"\b(" + "|".join(WEEKDAYS) + r")s?\b")
 def _weekday_for(text: str, spot: int) -> str:
     """The weekday a listing belongs to: one written right with the name ("every Tuesday"),
     or else the nearest weekday heading above it."""
-    right_after = re.search(r"\b(?:every|each|on)\s+(" + "|".join(WEEKDAYS) + r")|\b(" + "|".join(WEEKDAYS) + r")s\b",
-                            text[spot: spot + 60])
+    right_after = re.search(r"\b(?:every|each)\s+(" + "|".join(WEEKDAYS) + r")", text[spot: spot + 60])
     if right_after:
-        return right_after.group(1) or right_after.group(2)
+        return right_after.group(1)
     above = list(WEEKDAY_RE.finditer(text[max(0, spot - WEEKDAY_REACH): spot]))
     return above[-1].group(1) if above else ""
 
