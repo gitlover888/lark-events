@@ -190,12 +190,25 @@ def call_ai(prompt: str, api_key: str, post=None, log: dict | None = None) -> st
         USAGE["output_tokens"] += t_out
         USAGE["searches"] += n_search
         USAGE["cost"] = round(USAGE["cost"] + cost, 4)
-        log["requests"].append({"inputTokens": t_in, "outputTokens": t_out, "searches": n_search, "cost": round(cost, 4)})
+        log["requests"].append({
+            "inputTokens": t_in, "outputTokens": t_out, "searches": n_search, "cost": round(cost, 4),
+            # the split, so cost can be reconciled with Anthropic's own usage page
+            "uncachedInput": u.get("input_tokens") or 0,
+            "cacheWrite": u.get("cache_creation_input_tokens") or 0,
+            "cacheRead": u.get("cache_read_input_tokens") or 0,
+            "stopReason": reply.get("stop_reason", "")})
+        log.setdefault("searchResults", [])
         for b in reply.get("content", []):
             if b.get("type") == "server_tool_use" and b.get("name") == "web_search":
                 log["queries"].append((b.get("input") or {}).get("query", ""))
-            if b.get("type") == "web_search_tool_result" and isinstance(b.get("content"), list):
-                log["resultUrls"] += [r.get("url", "") for r in b["content"] if isinstance(r, dict) and r.get("url")]
+            if b.get("type") == "web_search_tool_result":
+                c = b.get("content")
+                if isinstance(c, list):
+                    urls = [r.get("url", "") for r in c if isinstance(r, dict) and r.get("url")]
+                    log["resultUrls"] += urls
+                    log["searchResults"].append({"ok": True, "results": len(urls)})
+                else:  # an error result: such searches aren't billed
+                    log["searchResults"].append({"ok": False, "error": (c or {}).get("error_code", "unknown")})
         if reply.get("stop_reason") == "pause_turn":
             messages = messages[:1] + [{"role": "assistant", "content": reply["content"]}]
             continue
