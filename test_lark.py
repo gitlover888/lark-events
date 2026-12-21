@@ -655,6 +655,40 @@ class AIPicks(unittest.TestCase):
             ai_picks.USAGE.update(before)
         self.assertEqual(len(calls), 2)  # stopped once 12 searches were used
 
+    def test_token_budget_logs_and_unverified_report(self):
+        d = day(3)
+        reply = {"stop_reason": "end_turn", "usage": {"input_tokens": 60_000, "output_tokens": 2_000,
+                                                      "server_tool_use": {"web_search_requests": 2}},
+                 "content": [
+                     {"type": "server_tool_use", "name": "web_search", "input": {"query": "pottery class Testville"}},
+                     {"type": "web_search_tool_result", "content": [{"type": "web_search_result", "url": "https://clay.example/classes"}]},
+                     {"type": "server_tool_use", "name": "web_search", "input": {"query": "Clay Studio schedule December"}},
+                     {"type": "text", "text": json.dumps([
+                         {"title": "Wheel Pottery Intro", "date": d.isoformat(), "url": "https://clay.example/classes"},
+                         {"title": "Made Up Gala", "date": d.isoformat(), "url": "https://clay.example/classes"}])}]}
+        page = f"<article><h3>Wheel Pottery Intro</h3><p>{d.strftime('%B')} {d.day}</p></article>"
+        saved = dict(ai_picks.USAGE), ai_picks.MAX_INPUT_TOKENS
+        try:
+            ai_picks.USAGE.update({"calls": 0, "searches": 0, "input_tokens": 0, "output_tokens": 0, "cost": 0.0})
+            ai_picks.MAX_INPUT_TOKENS = 100_000  # second job would start at 60k, third is refused
+            city = {"name": "Testville, NC", "interests": ["pottery", "chess", "poker"]}
+            r = ai_picks.find_picks(city, TODAY, "k", post=lambda b, k: reply, get_page=self.page(page))
+        finally:
+            ai_picks.USAGE.update(saved[0])
+            ai_picks.MAX_INPUT_TOKENS = saved[1]
+        self.assertIn("input token budget", r["stoppedBy"])
+        self.assertEqual(r["research"]["jobs"][0]["queries"], ["pottery class Testville", "Clay Studio schedule December"])
+        self.assertEqual(r["research"]["jobs"][0]["resultUrls"], ["https://clay.example/classes"])
+        self.assertEqual([p["title"] for p in r["picks"]], ["Wheel Pottery Intro"])
+        self.assertEqual(r["unverified"][0]["title"], "Made Up Gala")
+        self.assertIn("rejectedBecause", r["unverified"][0])
+        # cost: Haiku 5.5, 60k tokens in (small-prompt rate), 2k out, 2 searches = 0.006 + 0.001 + 0.02
+        self.assertAlmostEqual(r["research"]["jobs"][0]["requests"][0]["cost"], 0.027, places=3)
+
+    def test_haiku_big_prompt_rate(self):
+        self.assertAlmostEqual(ai_picks.request_cost("claude-haiku-5-5", 200_000, 10_000, 0), 0.1 + 0.025)
+        self.assertAlmostEqual(ai_picks.request_cost("claude-sonnet-5-5", 1_000_000, 0, 1), 2.01)
+
     def test_date_range_pick(self):
         start, last = day(-10), day(12)
         html = (f"<h3>Winter Lights</h3><p>{start.strftime('%B')} {start.day}, {start.year} - "

@@ -69,6 +69,31 @@ INTERESTS = [
 ]
 TOWN_JOB = "anything fun happening in {town}: its event calendars, downtown, library, parks, colleges, breweries and venues"
 MAX_SEARCHES = int(os.environ.get("LARK_AI_MAX_SEARCHES", "140"))  # hard budget per city per run
+# Token budget too: the run stops starting new AI requests once either total is reached. A request
+# already in flight can finish, so the most it can go over is one request (at most 8,000 tokens out,
+# and input bounded by SEARCHES_PER_CALL searches).
+MAX_INPUT_TOKENS = int(os.environ.get("LARK_AI_MAX_INPUT_TOKENS", "2000000"))
+MAX_OUTPUT_TOKENS = int(os.environ.get("LARK_AI_MAX_OUTPUT_TOKENS", "150000"))
+# Dollars per million tokens (platform.claude.com pricing, Dec 2026). Haiku 5.5 charges a higher
+# rate for any single request whose prompt is over 100,000 tokens.
+PRICES = {
+    "claude-haiku-5-5": {"over": 100_000, "in": 0.10, "out": 0.50, "in_big": 0.50, "out_big": 2.50},
+    "claude-sonnet-5-5": {"over": None, "in": 2.0, "out": 10.0},
+}
+SEARCH_PRICE = 10 / 1000  # dollars per web search
+
+
+class BudgetUsed(Exception):
+    pass
+
+
+def request_cost(model: str, tokens_in: int, tokens_out: int, searches: int) -> float:
+    p = PRICES.get(model)
+    if not p:
+        return float("nan")
+    big = p.get("over") and tokens_in > p["over"]
+    rate_in, rate_out = (p["in_big"], p["out_big"]) if big else (p["in"], p["out"])
+    return tokens_in / 1e6 * rate_in + tokens_out / 1e6 * rate_out + searches * SEARCH_PRICE
 
 PROMPT = """You are the research engine for Lark, an app that gets people off their phones and out doing
 real things with other people.
@@ -122,15 +147,33 @@ MONTHS = ["january", "february", "march", "april", "may", "june", "july", "augus
 # Asking the AI
 # ---------------------------------------------------------------------------
 
-USAGE = {"calls": 0, "searches": 0, "input_tokens": 0, "output_tokens": 0}  # what this run used
+USAGE = {"calls": 0, "searches": 0, "input_tokens": 0, "output_tokens": 0, "cost": 0.0}  # what this run used
 
 
-def call_ai(prompt: str, api_key: str, post=None) -> str:
+def over_budget() -> str:
+    if USAGE["searches"] >= MAX_SEARCHES:
+        return f"search budget ({MAX_SEARCHES})"
+    if USAGE["input_tokens"] >= MAX_INPUT_TOKENS:
+        return f"input token budget ({MAX_INPUT_TOKENS:,})"
+    if USAGE["output_tokens"] >= MAX_OUTPUT_TOKENS:
+        return f"output token budget ({MAX_OUTPUT_TOKENS:,})"
+    return ""
+
+
+def call_ai(prompt: str, api_key: str, post=None, log: dict | None = None) -> str:
     """Send one prompt with web search turned on. Returns the AI's text reply.
+    If `log` is given, every search query, result link and request's usage is recorded in it.
     `post` is swapped out in tests."""
     post = post or _post
+    log = log if log is not None else {}
+    log.setdefault("queries", [])
+    log.setdefault("resultUrls", [])
+    log.setdefault("requests", [])
     messages = [{"role": "user", "content": prompt}]
     for _ in range(4):  # long searches can pause; we just let them continue
+        why = over_budget()
+        if why:
+            raise BudgetUsed(why)
         reply = post({
             "model": MODEL,
             "max_tokens": 8000,
@@ -138,10 +181,21 @@ def call_ai(prompt: str, api_key: str, post=None) -> str:
             "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": SEARCHES_PER_CALL}],
         }, api_key)
         u = reply.get("usage") or {}
+        t_in = (u.get("input_tokens") or 0) + (u.get("cache_creation_input_tokens") or 0) + (u.get("cache_read_input_tokens") or 0)
+        t_out = u.get("output_tokens") or 0
+        n_search = (u.get("server_tool_use") or {}).get("web_search_requests", 0) or 0
+        cost = request_cost(MODEL, t_in, t_out, n_search)
         USAGE["calls"] += 1
-        USAGE["input_tokens"] += u.get("input_tokens", 0) or 0
-        USAGE["output_tokens"] += u.get("output_tokens", 0) or 0
-        USAGE["searches"] += (u.get("server_tool_use") or {}).get("web_search_requests", 0) or 0
+        USAGE["input_tokens"] += t_in
+        USAGE["output_tokens"] += t_out
+        USAGE["searches"] += n_search
+        USAGE["cost"] = round(USAGE["cost"] + cost, 4)
+        log["requests"].append({"inputTokens": t_in, "outputTokens": t_out, "searches": n_search, "cost": round(cost, 4)})
+        for b in reply.get("content", []):
+            if b.get("type") == "server_tool_use" and b.get("name") == "web_search":
+                log["queries"].append((b.get("input") or {}).get("query", ""))
+            if b.get("type") == "web_search_tool_result" and isinstance(b.get("content"), list):
+                log["resultUrls"] += [r.get("url", "") for r in b["content"] if isinstance(r, dict) and r.get("url")]
         if reply.get("stop_reason") == "pause_turn":
             messages = messages[:1] + [{"role": "assistant", "content": reply["content"]}]
             continue
@@ -572,43 +626,68 @@ def search_jobs(city: dict) -> list[str]:
     return jobs + [TOWN_JOB.format(town=t) for t in towns]
 
 
+PICK_KEYS = ("title", "date", "endDate", "weekday", "start", "end", "place", "town", "cost", "url", "why",
+             "tag", "kind", "doing", "beginner", "solo", "trial", "ages")
+
+
 def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) -> dict:
-    found, kept, dropped, seen = 0, [], [], set()
+    """Runs every search job. Returns the picks file, plus two side reports kept OUT of the feed:
+    "research" (every job's exact search queries, result links, usage and cost) and
+    "unverified" (every candidate that failed the page check, with all its details and the reason)."""
+    found, kept, dropped, unverified, seen, research = 0, [], [], [], set(), []
     end = today + timedelta(days=LOOK_AHEAD_DAYS)
     towns = ", ".join(city.get("towns", [])) or "nearby towns"
-    jobs_done = 0
+    stopped = ""
     for job in search_jobs(city):
-        if USAGE["searches"] >= MAX_SEARCHES:
-            warn(f"{city['name']}: search budget ({MAX_SEARCHES}) used up; skipping the rest this week.")
+        stopped = over_budget()
+        if stopped:
+            warn(f"{city['name']}: {stopped} used up; skipping the rest this run.")
             break
-        jobs_done += 1
+        log = {"job": job}
+        research.append(log)
         prompt = PROMPT.format(city=city["name"], towns=towns, start=today.isoformat(), end=end.isoformat(), job=job)
         try:
-            picks = parse_picks(call_ai(prompt, api_key, post))
+            picks = parse_picks(call_ai(prompt, api_key, post, log))
+        except BudgetUsed as err:
+            stopped = str(err)
+            warn(f"{city['name']}: {stopped} used up mid-job; stopping.")
+            break
         except Exception as err:
+            log["error"] = str(err)[:300]
             warn(f"{city['name']}: AI search failed: {err}")
             continue
+        log["candidates"] = len(picks)
+        log["kept"] = 0
         for p in picks:
             found += 1
             k = re.sub(r"[^a-z0-9]", "", p["title"].lower()) + (p.get("date") or p.get("weekday") or "").lower()
             if k in seen:
+                log["duplicates"] = log.get("duplicates", 0) + 1
                 continue
             seen.add(k)
+            details = {f: p.get(f, "") for f in PICK_KEYS}
             if (p.get("doing") or "").lower() == "watch" and re.search(r"\b(vs\.?|game|match)\b", p["title"], re.I):
-                dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": "a game to watch", "job": job[:40]})
-                continue
-            reason = check_pick(p, today, get_page)
+                reason = "a game to watch"
+            else:
+                reason = check_pick(p, today, get_page)
+                details["start"], details["end"] = p.get("start", ""), p.get("end", "")  # check may clear a guessed time
             if reason:
                 dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": reason, "job": job[:40]})
+                unverified.append({**details, "rejectedBecause": reason, "job": job})
             else:
-                kept.append({f: p.get(f, "") for f in
-                             ("title", "date", "endDate", "weekday", "start", "end", "place", "town", "cost", "url", "why",
-                              "tag", "kind", "doing", "beginner", "solo", "trial", "ages")}
-                            | {"checked": today.isoformat(), "job": job[:40]})
-    return {"note": "Written by ai_picks.py once a week. Every pick was checked against its own page.",
-            "updated": today.isoformat(), "model": MODEL, "usage": dict(USAGE), "jobs": jobs_done,
-            "found": found, "kept": len(kept), "kinds": len({kind_of(p) for p in kept}),
-            "picks": kept, "dropped": dropped}
+                log["kept"] += 1
+                kept.append(details | {"checked": today.isoformat(), "job": job[:40]})
+    places = sorted({(p.get("place") or "").strip() for p in kept} - {""})
+    kinds = sorted({kind_of(p) for p in kept})
+    return {"note": "Written by ai_picks.py. Every pick was checked against its own page.",
+            "updated": today.isoformat(), "model": MODEL, "usage": dict(USAGE), "stoppedBy": stopped,
+            "jobs": len(research), "found": found, "kept": len(kept), "kinds": len(kinds),
+            "picks": kept, "dropped": dropped,
+            "research": {"model": MODEL, "date": today.isoformat(), "usage": dict(USAGE), "stoppedBy": stopped,
+                         "budgets": {"searches": MAX_SEARCHES, "inputTokens": MAX_INPUT_TOKENS,
+                                     "outputTokens": MAX_OUTPUT_TOKENS},
+                         "keptKinds": kinds, "keptPlaces": places, "jobs": research},
+            "unverified": unverified}
 
 
 def merge_pick_lists(old: list[dict], new: list[dict], today: date) -> list[dict]:
@@ -646,12 +725,18 @@ def main() -> int:
             print(f"{city['name']}: picks are from {last}, next search in a few days.")
             continue
         result = find_picks(city, today, api_key)
+        research, unverified = result.pop("research"), result.pop("unverified")
+        stamp = today.isoformat()
+        save_safely(folder / "ai-research-log.json", research)
+        save_safely(folder / "ai-unverified.json", {
+            "note": "Candidates the AI found that did NOT pass the page check. Not in the feed. For review only.",
+            "date": stamp, "model": MODEL, "count": len(unverified), "candidates": unverified})
         result["newThisRun"] = result["kept"]
         result["picks"] = merge_pick_lists(old.get("picks", []), result["picks"], today)
         save_safely(folder / "picks.json", result)
         print(f"{city['name']}: AI found {result['found']}, {result['kept']} held up against their pages, "
               f"{result['kinds']} different kinds of things. Used {USAGE['searches']} web searches, "
-              f"{USAGE['input_tokens']:,} tokens in, {USAGE['output_tokens']:,} out.")
+              f"{USAGE['input_tokens']:,} tokens in, {USAGE['output_tokens']:,} out, about ${USAGE['cost']:.2f}.")
     return 0
 
 
