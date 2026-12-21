@@ -29,11 +29,13 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
 from html import unescape
 
 from common import DATA_DIR, FetchError, fetch, load_cities, local_now, read_json, save_safely, warn
+import evidence
 from formats import banned
 
 API_URL = "https://api.anthropic.com/v1/messages"
@@ -43,6 +45,7 @@ REFRESH_DAYS = 6          # search again once the picks are this old
 LOOK_AHEAD_DAYS = 14      # what the AI is asked about
 KEEP_DAYS = 21            # a dated pick further out than this is dropped
 WEEKLY_SHOW_DAYS = 14     # weekly picks are shown this far ahead
+VERIFIER_VERSION = "2026-12-21-records"  # bump when the page check changes; recorded with every run
 HOLIDAYS = {"01-01", "07-04", "12-24", "12-25", "12-31"}  # weekly things are often off on these
 FEATURED_PER_KIND_PER_DAY = 2  # variety rule: in the "Picks" view, at most this many of one kind per day
 WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -255,16 +258,6 @@ def page_text(html: str) -> str:
 BREAK = "\x1e"  # marks the start of a listing in page_text()
 
 
-def _listing(text: str, spot: int) -> tuple[int, int]:
-    """Start and end of the listing that holds `spot`. On pages with no structure
-    (no headings, list items or cards) it's the whole page."""
-    if BREAK not in text:
-        return 0, len(text)
-    start = text.rfind(BREAK, 0, spot + 1)
-    end = text.find(BREAK, spot + 1)
-    return (start if start >= 0 else 0), (end if end >= 0 else len(text))
-
-
 def _words(title: str) -> list[str]:
     return [w for w in re.findall(r"[a-z0-9']{4,}", title.lower()) if w not in STOP]
 
@@ -273,31 +266,44 @@ _MON = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?"
 DATE_MENTION = re.compile(
     r"(?<![a-z0-9])" + _MON + r"\s+(\d{1,2})(?:st|nd|rd|th)?(?![0-9])(?:,?\s+(\d{4}))?"   # December 23, 2026
     r"|(?<![0-9/])(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?(?![0-9/])"                      # 12/23 or 12/23/2026
-    r"|(\d{4})-(\d{2})-(\d{2})")                                                      # 2026-12-23
+    r"|(\d{4})-(\d{2})-(\d{2})"                                                      # 2026-12-23
+    r"|(?<![0-9])(\d{1,2})(?:st|nd|rd|th)?\s+" + _MON.replace("(jan", "(?P<m2>jan") + r"(?![a-z])(?:,?\s+(\d{4}))?")  # 23 Dec 2026
 TIME_MENTION = re.compile(r"(?<![0-9:])(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)|(?<![0-9:])([01]?\d|2[0-3]):([0-5]\d)(?![0-9])")
-CANCELLED = re.compile(r"\b(cancel+ed|postponed|rescheduled|archived?|past event|event has ended|has passed)\b")
-NEAR = 160          # characters: how close the words of an event's name must sit to count as one listing
+CANCELLED = re.compile(r"\b(cancel+ed|postponed|rescheduled)\b")
+OVER = re.compile(r"\b(archived?|past event|event has ended|has passed)\b")  # only for one-time events
+CLOSED = re.compile(r"\bclosed\b")
 DATE_REACH = 700    # how far from the name we look for its date
 WEEKDAY_REACH = 2500  # weekly lists often have the weekday as a heading above many lines
+DETAIL_REACH = 1500  # on a page about this one event, its date can be further down ("Date and time")
+ORDINAL = {"first": 1, "1st": 1, "second": 2, "2nd": 2, "third": 3, "3rd": 3, "fourth": 4, "4th": 4, "last": -1}
+MONTHLY = re.compile(r"\b(first|1st|second|2nd|third|3rd|fourth|4th|last)\s+(" + "|".join(WEEKDAYS) +
+                     r")s?\s+(?:of\s+)?(?:the|each|every)\s+month")
+# Words too common to tell one place from another.
+GENERIC_PLACE = {"brewing", "brewery", "company", "park", "library", "branch", "center", "centre", "club", "gallery",
+                 "studio", "theatre", "theater", "school", "public", "county", "coffee", "house", "taphouse", "market",
+                 "street", "road", "greensboro", "winston", "salem", "high", "point", "burlington", "jamestown", "north",
+                 "carolina", "downtown", "lifelong", "learning", "community", "recreation", "arts", "visual", "bar",
+                 "grill", "lounge", "shop", "bottle", "beer", "suite", "drive", "avenue", "family", "music", "events"}
 
 
-def _mentions(text: str):
-    """Every date written on the page: (position, month, day, year or None)."""
-    out = []
-    for m in DATE_MENTION.finditer(text):
-        try:
-            if m.group(1):
-                month = [x[:3] for x in MONTHS].index(m.group(1)[:3]) + 1
-                out.append((m.start(), month, int(m.group(2)), int(m.group(3)) if m.group(3) else None))
-            elif m.group(4):
-                year = m.group(6)
-                year = int(year) + (2000 if len(year) == 2 else 0) if year else None
-                out.append((m.start(), int(m.group(4)), int(m.group(5)), year))
-            else:
-                out.append((m.start(), int(m.group(8)), int(m.group(9)), int(m.group(7))))
-        except (ValueError, TypeError):
-            continue
-    return [x for x in out if 1 <= x[1] <= 12 and 1 <= x[2] <= 31]
+def _place_words(place: str) -> list[str]:
+    return [w for w in re.findall(r"[a-z0-9']{3,}", (place or "").lower().split("(")[0])
+            if w not in GENERIC_PLACE and w not in STOP and len(w) >= 4]
+
+
+def clean_title(pick: dict) -> list[str]:
+    """The words that name the EVENT itself. The AI often glues on the venue or organizer
+    ("Open mat, Institute of Human Combat", "Trivia @ Chandler's") or extra notes in
+    brackets ("Yokai Run Club (with Buffalo Creek Run Club)"); those aren't how the page
+    names the event, so they're left out of the name match (the venue is checked separately)."""
+    title = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", pick.get("title", ""))
+    place = pick.get("place") or ""
+    parts = re.split(r"\s+(?:@|at|w/|with)\s+|,\s+|\s+[-–:|]\s+", title, flags=re.I)
+    pw = set(_place_words(place))
+    kept_parts = [x for x in parts if not (pw and set(_words(x)) and set(_words(x)) <= pw | GENERIC_PLACE)]
+    words = _words(" ".join(kept_parts) or title)
+    words = [w for w in words if w not in pw] or words
+    return words or re.findall(r"[a-z0-9']{3,}", title.lower())
 
 
 def _name_spots(text: str, words: list[str]) -> list[int]:
@@ -305,6 +311,8 @@ def _name_spots(text: str, words: list[str]) -> list[int]:
     order, close together. If the page words it in another order, a tight window is
     used instead. Words scattered across nearby listings don't count."""
     uniq = list(dict.fromkeys(words))
+    if not uniq:
+        return []
     need = len(uniq) if len(uniq) <= 2 else max(2, round(len(uniq) * 0.6))
     span = sum(len(w) + 3 for w in uniq) + 25
 
@@ -313,7 +321,7 @@ def _name_spots(text: str, words: list[str]) -> list[int]:
         for m in re.finditer(re.escape(uniq[0]) if need == len(uniq) else "|".join(map(re.escape, uniq)), text):
             if ok(m.start()):
                 out.append(m.start())
-            if len(out) > 60:
+            if len(out) > 80:
                 break
         return out
 
@@ -332,15 +340,54 @@ def _name_spots(text: str, words: list[str]) -> list[int]:
     return spots_where(in_order) or spots_where(close_by)
 
 
+def _phrase_end(text: str, spot: int, words: list[str]) -> int:
+    """Where the event's name, found at `spot`, ends: after the last of its words close by."""
+    end, pos = spot + len(words[0]), spot
+    span = sum(len(w) + 3 for w in words) + 25
+    for w in dict.fromkeys(words):
+        i = text.find(w, pos, spot + span)
+        if i >= 0:
+            pos = end = max(end, i + len(w))
+    return end
+
+
+def _host_is_place(url: str, place: str) -> bool:
+    """True when the page is the venue's own site (fiddlinfish.com for Fiddlin' Fish)."""
+    host = re.sub(r"[^a-z0-9]", "", urllib.parse.urlsplit(url).hostname or "")
+    words = _place_words(place)
+    return bool(words) and all(w.replace("'", "")[:6] in host for w in words[:2])
+
+
 WEEKDAY_RE = re.compile(r"\b(" + "|".join(WEEKDAYS) + r")s?\b")
+ABBR = {"mon": "monday", "tue": "tuesday", "tues": "tuesday", "wed": "wednesday", "thu": "thursday", "thur": "thursday",
+        "thurs": "thursday", "fri": "friday", "sat": "saturday", "sun": "sunday"}
+# "Wed 23 Dec", "Sat, Jan 3": a short weekday counts only right next to a date.
+WEEKDAY_SHORT = re.compile(r"\b(" + "|".join(sorted(ABBR, key=len, reverse=True)) + r")\.?,?\s+(?=\d|" + _MON + r"\s*\d)")
 
 
-def _weekday_for(text: str, spot: int) -> str:
-    """The weekday a listing belongs to: one written right with the name ("every Tuesday"),
-    or else the nearest weekday heading above it."""
-    right_after = re.search(r"\b(?:every|each)\s+(" + "|".join(WEEKDAYS) + r")", text[spot: spot + 60])
-    if right_after:
-        return right_after.group(1)
+def weekdays_in(text: str) -> set[str]:
+    return {m.group(1) for m in WEEKDAY_RE.finditer(text)} | {ABBR[m.group(1)] for m in WEEKDAY_SHORT.finditer(text)}
+
+
+def _weekday_for(text: str, spot: int, name_len: int, own_len: int | None = None) -> str:
+    """The weekday a listing belongs to: one in the event's own name ("The Saturday
+    Roasters"), one written with it ("every Tuesday", "Run club: Saturdays 8 am"), or else
+    the nearest weekday heading above it."""
+    def within_listing(a, b):  # never read across into the next listing or heading
+        chunk = text[a:b]
+        cut = chunk.find(BREAK)
+        return chunk if cut < 0 else chunk[:cut]
+    own = WEEKDAY_RE.search(within_listing(spot, spot + (own_len or name_len)))
+    if own:
+        return own.group(1)
+    after = within_listing(spot + name_len, spot + name_len + 30)
+    # "The Saturday Roasters: Saturdays 8 am" yes; a schedule grid's next row ("open mat saturday 9am") no.
+    same_line = re.match(r" *[:\-–|,] *(?:every|each|on)?\s*(" + "|".join(WEEKDAYS) + r")s?\b", after)
+    if same_line:
+        return same_line.group(1)
+    every = re.search(r"\b(?:every|each)\s+(" + "|".join(WEEKDAYS) + r")", within_listing(spot, spot + name_len + 80))
+    if every:
+        return every.group(1)
     above = list(WEEKDAY_RE.finditer(text[max(0, spot - WEEKDAY_REACH): spot]))
     return above[-1].group(1) if above else ""
 
@@ -356,12 +403,55 @@ def _hour(m) -> int:
     return h + 12 if m.group(3).startswith("p") else h
 
 
-def check_pick(pick: dict, today: date, get_page=None) -> str:
+TIME_RANGE = re.compile(r"(?<![0-9:])(\d{1,2})(?::(\d{2}))?\s*(?:-|–|—|to)\s*(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)")
+
+
+def _times(window: str) -> set[tuple[int, int]]:
+    """Every start time written in a bit of text, as (hour, minute). In a range like
+    "1:30 - 3:30 pm" the first time takes the second one's am/pm."""
+    out = {(_hour(m), _minute(m)) for m in TIME_MENTION.finditer(window)}
+    for m in TIME_RANGE.finditer(window):
+        h = int(m.group(1)) % 12 + (12 if m.group(5).startswith("p") else 0)
+        if m.group(5).startswith("p") and int(m.group(1)) > int(m.group(3)) and int(m.group(3)) != 12:
+            h -= 12  # "11 - 1 pm" starts in the morning
+        out.add((h, int(m.group(2) or 0)))
+    return out
+
+
+def _nth_weekday(d: date) -> tuple[int, bool]:
+    """(which occurrence of its weekday in the month, is it the last one)."""
+    return (d.day - 1) // 7 + 1, (d + timedelta(days=7)).month != d.month
+
+
+def _page_title(html: str) -> str:
+    bits = re.findall(r"(?is)<title[^>]*>(.*?)</title>|<h1[^>]*>(.*?)</h1>|property=[\"']og:title[\"'][^>]*content=[\"']([^\"']+)", html)
+    return " ".join(x for b in bits for x in b).lower()
+
+
+def _home_state(pick: dict, area: dict | None) -> str:
+    """The state the city is in ("nc"), from the city file, or the pick's own town/place."""
+    if area and area.get("state"):
+        return evidence.state_code(area["state"])
+    for f in ("town", "place"):
+        m = re.search(r",\s*([A-Za-z]{2})\b\s*$", pick.get(f) or "")
+        if m and evidence.state_code(m.group(1)):
+            return m.group(1).lower()
+    return ""
+
+
+def area_of(city: dict) -> dict:
+    m = re.search(r",\s*([A-Za-z .]+)$", city.get("name", ""))
+    return {"state": evidence.state_code(m.group(1)) if m else "", "towns": [city.get("name", "").split(",")[0]] + list(city.get("towns", []))}
+
+
+def check_pick(pick: dict, today: date, get_page=None, area: dict | None = None) -> str:
     """Returns "" if the pick holds up, otherwise the reason it doesn't.
 
-    The name, date (or weekday) and start time have to belong to the SAME listing on the
-    page: the date closest to where the name appears must be the pick's date (and year,
-    if the page gives one). Words scattered around the page don't count."""
+    Every fact has to come from the event's OWN record on the page (see evidence.py):
+    structured event data first, then the card, list item, table row or heading section
+    that holds its name, plus a date-or-weekday group heading above it. A start time, end
+    date, price or age that record doesn't show is removed from the pick rather than kept
+    as a guess (the pick is changed in place; removed fields are in pick["unsupported"])."""
     get_page = get_page or (lambda url: fetch(url, accept="text/html,*/*")[2])
     url = (pick.get("url") or "").strip()
     if not re.match(r"https?://", url):
@@ -369,90 +459,411 @@ def check_pick(pick: dict, today: date, get_page=None) -> str:
     if banned(url):
         return "a site Lark doesn't collect from"
     weekday = (pick.get("weekday") or "").strip().lower().rstrip("s")
-    when = None
+    when = last = None
     if pick.get("date"):
         try:
-            when = date.fromisoformat(pick["date"][:10])
+            when = last = date.fromisoformat(pick["date"][:10])
+            if pick.get("endDate"):
+                last = date.fromisoformat(pick["endDate"][:10])
         except ValueError:
             return "bad date"
-        last = when
-        if pick.get("endDate"):
-            try:
-                last = date.fromisoformat(pick["endDate"][:10])
-            except ValueError:
-                return "bad end date"
         if last < today or when > today + timedelta(days=KEEP_DAYS):
             return "date isn't in the next three weeks"
     elif weekday not in WEEKDAYS:
         return "no date or weekday"
     try:
-        text = page_text(get_page(url))
+        html = get_page(url)
     except FetchError as err:
         return f"page didn't load ({err})"
     except Exception as err:
         return f"page didn't load ({str(err)[:80]})"
+    doc = evidence.Doc(html)
+    title = _page_title(html)
+    home = _home_state(pick, area)
+    host_is_place = _host_is_place(url, pick.get("place", ""))
 
-    words = _words(pick["title"]) or re.findall(r"[a-z0-9']{3,}", pick["title"].lower())
+    if when:
+        verdict = _check_structured(pick, doc, when, last, home, host_is_place, today)
+        if verdict is not None:
+            return verdict
+    first_reason, best = "", None
+    for words in _name_options(pick, host_is_place):
+        trial = dict(pick)
+        reason = _check_with_name(trial, words, doc, title, url, host_is_place, when, last, weekday, today, home)
+        if reason:
+            first_reason = first_reason or reason
+            continue
+        if best is None or len(trial.get("unsupported") or []) < len(best.get("unsupported") or []):
+            best = trial  # the way of naming it whose record backs up the most details
+        if not trial.get("unsupported"):
+            break
+    if best is None:
+        return first_reason
+    pick.clear()
+    pick.update(best)
+    return ""
+
+
+def _name_options(pick: dict, host_is_place: bool) -> list[list[str]]:
+    """Ways the page might name the event, best first: the AI's title without the venue;
+    on the venue's own site, the kind of thing ("trivia night"); and when the title
+    contains the place, the place itself ("Piedmont Trail" for a hike named after it)."""
+    options = [clean_title(pick)]
+    # "Saturday No-Gi Open Mat" on a schedule grouped by day: there the weekday is the group, not the name
+    wd = (pick.get("weekday") or "").strip().lower().rstrip("s")
+    no_day = [w for w in options[0] if w.rstrip("s") != wd]
+    if wd and no_day and no_day != options[0]:
+        options.append(no_day)
+    host = re.sub(r"[^a-z0-9]", "", urllib.parse.urlsplit(pick.get("url") or "").hostname or "")
+    no_org = [w for w in options[0] if w.replace("'", "") not in host]  # "Fleet Feet Rock Runners" on fleetfeet.com
+    if no_org and no_org != options[0]:
+        options.append(no_org)
+    if host_is_place and pick.get("kind"):
+        options.append(_words(pick["kind"]))
+    pw = _place_words(pick.get("place", ""))
+    if pw and all(w in pick.get("title", "").lower() for w in pw):
+        options.append(pw)
+    out = []
+    for o in options:
+        if o and o not in out:
+            out.append(o)
+    return out
+
+
+def _ages_shown(ages: str, text: str) -> bool:
+    """An age rule the AI claims ("18+", "ages 8-12", "all ages") has to be written on the page."""
+    ages = (ages or "").strip().lower()
+    if not ages or ages == "?":
+        return True
+    nums = re.findall(r"\d+", ages)
+    if nums:
+        return all(re.search(r"(?<![0-9$])" + n + r"(?![0-9])", text) for n in nums)
+    if "all ages" in ages or "everyone" in ages:
+        return bool(re.search(r"all ages|all-ages|any age|ages welcome", text))
+    return ages in text
+
+
+def _apply(pick: dict, unsupported: list[str], fixed: dict | None = None) -> str:
+    for f in unsupported:
+        pick[f] = ""
+    for f, v in (fixed or {}).items():
+        pick[f] = v
+    if unsupported:
+        pick["unsupported"] = sorted(set(unsupported) | set(pick.get("unsupported") or []))
+    return ""
+
+
+def _check_structured(pick, doc, when, last, home, host_is_place, today):
+    """Checks a dated pick against the page's structured event data, if the page has an entry
+    for it. Returns "" (holds up), a reason, or None (no entry for this event: use the layout)."""
+    words = clean_title(pick)
+    for ev in evidence.structured_events(doc):
+        if not _name_spots(ev["name"], words):
+            continue
+        start, end = ev["start"][:10], (ev["end"] or ev["start"])[:10]
+        try:
+            s_day, e_day = date.fromisoformat(start), date.fromisoformat(end)
+        except ValueError:
+            continue
+        if not (s_day <= when <= e_day or s_day <= last <= e_day):
+            continue  # another date of the same series; the layout may list ours
+        if re.search(r"cancel|postpon|reschedul", ev["status"]):
+            return "event is marked cancelled or postponed"
+        region = evidence.state_code(ev["region"]) or next(iter(evidence.states_named(ev["address"])), "")
+        if home and region and region != home:
+            return "page puts it in another state"
+        pw = _place_words(pick.get("place", ""))
+        if pw and not host_is_place and not any(w in " ".join((ev["name"], ev["place"], ev["address"])) for w in pw):
+            continue  # its data doesn't name our venue (often just a street address): let the layout decide
+        unsupported, fixed = [], {}
+        m = re.match(r"\d{4}-\d{2}-\d{2}[T ](\d{2}):(\d{2})", ev["start"])
+        ld_time = (int(m.group(1)), int(m.group(2))) if m and (m.group(1), m.group(2)) != ("00", "00") else None
+        want = _clock(pick.get("start", ""))
+        cost = (pick.get("cost") or "").strip()
+        if (want and not ld_time) or (cost and cost != "?" and not ev["prices"] and not ev["free"]):
+            return None  # the data leaves out a detail the pick claims: check it all against the layout
+        if want and (int(want[:2]), int(want[3:])) != ld_time:
+            return "start time doesn't match the page"
+        if pick.get("endDate"):
+            if e_day != s_day and e_day >= today:
+                fixed["endDate"] = e_day.isoformat()
+            elif e_day.isoformat() != pick["endDate"][:10]:
+                unsupported.append("endDate")
+        if cost and cost != "?":
+            nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", cost)]
+            if "free" in cost.lower() and not nums:
+                ok = ev["free"] or (ev["prices"] and max(ev["prices"]) == 0)
+            else:
+                ok = bool(nums) and any(abs(nums[0] - p) < 0.01 for p in ev["prices"])
+            if not ok:
+                unsupported.append("cost")
+        if not _ages_shown(pick.get("ages", ""), doc.text):
+            unsupported.append("ages")
+        return _apply(pick, unsupported, fixed)
+    return None
+
+
+def _spans(text: str):
+    """Every date written in the text: (start, end, month, day, year or None)."""
+    out = []
+    months = [x[:3] for x in MONTHS]
+    for m in DATE_MENTION.finditer(text):
+        try:
+            if m.group(1):
+                v = (months.index(m.group(1)[:3]) + 1, int(m.group(2)), int(m.group(3)) if m.group(3) else None)
+            elif m.group(4):
+                y = m.group(6)
+                v = (int(m.group(4)), int(m.group(5)), int(y) + (2000 if len(y) == 2 else 0) if y else None)
+            elif m.group(7):
+                v = (int(m.group(8)), int(m.group(9)), int(m.group(7)))
+            else:
+                y = m.groups()[-1]
+                v = (months.index(m.group("m2")[:3]) + 1, int(m.group(10)), int(y) if y else None)
+        except (ValueError, TypeError, IndexError):
+            continue
+        if 1 <= v[0] <= 12 and 1 <= v[1] <= 31:
+            out.append((m.start(), m.end()) + v)
+    return out
+
+
+def _as_date(month: int, day_: int, year, near: date):
+    """A written month/day as a date, in the year that puts it closest to `near`."""
+    years = [year] if year else [near.year - 1, near.year, near.year + 1]
+    best = None
+    for y in years:
+        try:
+            d = date(y, month, day_)
+        except ValueError:
+            continue
+        if best is None or abs((d - near).days) < abs((best - near).days):
+            best = d
+    return best
+
+
+RANGE_JOIN = re.compile(r"^\s*(?:-|–|—|to|through|thru|until|till)\s*$")
+
+
+def _ranges(text: str, near: date) -> list[tuple[date, date]]:
+    """Date ranges written in the text: "Dec 20 - Jan 3", "December 20-23", "through Jan 3"."""
+    spans = _spans(text)
+    out = []
+    for a, b in zip(spans, spans[1:]):
+        if RANGE_JOIN.match(text[a[1]:b[0]]):
+            d1, d2 = _as_date(a[2], a[3], a[4] or b[4], near), _as_date(b[2], b[3], b[4], near)
+            if d1 and d2:
+                if d2 < d1:
+                    d2 = _as_date(b[2], b[3], d1.year + 1, near) or d2
+                out.append((d1, d2))
+    for m in re.finditer(r"(?<![a-z0-9])" + _MON + r"\s+(\d{1,2})\s*(?:-|–|—)\s*(\d{1,2})(?![0-9:/])", text):
+        mon = [x[:3] for x in MONTHS].index(m.group(1)[:3]) + 1
+        d1, d2 = _as_date(mon, int(m.group(2)), None, near), _as_date(mon, int(m.group(3)), None, near)
+        if d1 and d2 and d2 > d1:
+            out.append((d1, d2))
+    for m in re.finditer(r"\b(?:through|thru|until|till)\s+", text):
+        nxt = [s for s in spans if s[0] == m.end()]
+        if nxt:
+            d2 = _as_date(nxt[0][2], nxt[0][3], nxt[0][4], near)
+            if d2:
+                out.append((date.min, d2))
+    return out
+
+
+TRACE = None  # set to a list to see why each spot on a page was turned down (debugging)
+
+
+class _Reasons(set):
+    spot = 0
+
+    def add(self, r):
+        if TRACE is not None:
+            TRACE.append((self.spot, r))
+        super().add(r)
+
+
+def _check_with_name(pick, words, doc, title, url, host_is_place, when, last, weekday, today, home) -> str:
+    text = doc.text
     spots = _name_spots(text, words)
     if not spots:
         return "event name isn't on the page"
-    dates = _mentions(text) if when else []
-    reasons = set()
+    host = re.sub(r"[^a-z0-9]", "", urllib.parse.urlsplit(url).hostname or "")
+    # Is the page about this one event? Judge by the event's own words, not the organizer's
+    # ("Fleet Feet ..." on fleetfeet.com is every page of that site).
+    own = [w for w in words if w.replace("'", "") not in host] or words
+    detail_page = bool(own) and sum(1 for w in own if w in title) >= max(1, (len(own) + 1) // 2)
+    place_words = _place_words(pick.get("place", ""))
+    organizer_site = any(len(w) >= 5 and w in host for w in words)  # greensborochess.org for a chess night
+    place_known = host_is_place or organizer_site or not place_words or any(w in title for w in place_words)
+    name_len = sum(len(w) + 3 for w in words) + 10
+    reasons = _Reasons()
+    passes = []
     for spot in spots:
-        lo, hi = _listing(text, spot)
-        date_pos = spot
-        if when:
-            own = [d for d in dates if lo <= d[0] < hi and abs(d[0] - spot) <= DATE_REACH]
-            if not own and lo > 0:
-                # Short blocks right above the name are often its date badge: "DEC 24" then "Chess Club".
-                back = lo
-                for _ in range(3):
-                    prev = max(text.rfind(BREAK, 0, back), 0)
-                    if lo - prev > 80:
-                        break
-                    back = prev
-                    if back == 0:
-                        break
-                own = [d for d in dates if back <= d[0] < lo]
-            if not own:
-                reasons.add("no date in the event's own listing")
+        reasons.spot = spot
+        rec = evidence.record_for(doc, spot, _phrase_end(text, spot, words))
+        page_wide = rec.kind == "page" or detail_page  # a page about this one event: the page is its record
+        if page_wide:  # no layout to go by: stay close to the name
+            lo = max(0, spot - (300 if detail_page else DATE_REACH))
+            hi = min(len(text), spot + (DETAIL_REACH if detail_page else DATE_REACH))
+        else:
+            lo, hi = rec.start, rec.end
+        body = text[lo:hi]
+        head = None if page_wide else evidence.group_heading(doc, rec)
+        head_text = text[head[0]:head[1]] if head else ""
+        if not place_known:
+            near = text[max(lo, spot - 220): min(hi, spot + 400)] if page_wide else body
+            if not any(w in near for w in place_words):
+                reasons.add("listing is at a different venue")
                 continue
-            date_pos, month, day, year = min(own, key=lambda d: abs(d[0] - spot))
-            ok_days = {(when.month, when.day, when.year)} | ({(last.month, last.day, last.year)} if last != when else set())
-            if not any((month, day) == (m, d) and (not year or year == y) for m, d, y in ok_days):
-                reasons.add("the date next to the event's name is a different date")
+        date_pos = spot
+        fixed, unsupported = {}, []
+        if when:
+            spans = [x for x in _spans(body)]
+            if page_wide:
+                spans = [x for x in spans if (abs(lo + x[0] - spot) <= DATE_REACH) and
+                         (not detail_page or lo + x[0] >= spot - 300)]
+            spans = [(lo + x[0],) + x[1:] for x in spans]
+            head_spans = [(head[0] + x[0],) + x[1:] for x in _spans(head_text)] if head else []
+            ranges = _ranges(body, when) + (_ranges(head_text, when) if head else [])
+
+            def shown(d):
+                return [x for x in spans + head_spans if (x[2], x[3]) == (d.month, d.day) and (not x[4] or x[4] == d.year)]
+            start_hits = shown(when)
+            covering = [r for r in ranges if r[0] <= when <= r[1]]
+            end_hits = shown(last) if last != when else []
+            if not (start_hits or covering or end_hits):
+                rule = MONTHLY.search(body)
+                if rule:
+                    nth, is_last = _nth_weekday(when)
+                    want_n = ORDINAL[rule.group(1)]
+                    if rule.group(2) == WEEKDAYS[when.weekday()] and (want_n == nth or (want_n == -1 and is_last)):
+                        start_hits = [(lo + rule.start(), 0, when.month, when.day, when.year)]
+            if not (start_hits or covering or end_hits):
+                reasons.add("the date next to the event's name is a different date" if spans or head_spans
+                            else "no date in the event's own listing")
+                continue
+            hits = start_hits or end_hits
+            if hits:
+                date_pos = min(hits, key=lambda x: abs(x[0] - spot))[0]
+            if last != when and not end_hits:
+                ends = [r[1] for r in ranges if r[0] <= when <= r[1] and r[1] >= today and r[1] != date.max]
+                if ends:
+                    fixed["endDate"] = max(ends).isoformat()
+                else:
+                    unsupported.append("endDate")
+            near_date = text[max(lo, date_pos - 60): min(hi + 80, date_pos + 80)]
+            if CLOSED.search(near_date) and not re.search(r"\bopen\b", near_date):
+                reasons.add("the venue is closed that day")
                 continue
         else:
             line = text[max(lo, spot - 40): min(hi, spot + 120)]
-            if re.search(r"(?<![a-z0-9])" + _MON + r"\s+\d{1,2}(?![0-9])", line):
+            if re.search(r"(?<![a-z0-9])" + _MON + r"\s+\d{1,2}(?![0-9])", line) and not re.search(
+                    r"\b(every|each|weekly)\b|" + WEEKDAY_RE.pattern.replace(r"s?\b", r"s\b"), line):
                 reasons.add("page shows one date, not a weekly event")
                 continue
-            if _weekday_for(text, spot) != weekday:
+            if page_wide:
+                found = _weekday_for(text, spot, name_len, len(" ".join(words)) + 5)
+            else:
+                days_here = weekdays_in(body)
+                if weekday in days_here:
+                    found = weekday
+                elif days_here:
+                    found = _weekday_for(text, spot, name_len, len(" ".join(words)) + 5)
+                    found = found if found in days_here else sorted(days_here)[0]
+                else:
+                    found = next(iter(weekdays_in(head_text)), "") if head else ""
+                    if not found:
+                        found = _weekday_for(text, spot, name_len, len(" ".join(words)) + 5) if rec.kind == "page" else ""
+            if found != weekday:
                 reasons.add("weekday next to the event's name doesn't match")
                 continue
-        listing_end = (date_pos + 90) if when else spot + NEAR
-        lead = text[max(lo, spot - 25): spot].split(".")[-1]  # "CANCELLED: Chess Club", but not the listing before
-        listing = lead + text[spot: min(hi, max(listing_end, spot + 40))]
-        if CANCELLED.search(listing):
+        # The bit of text that speaks for this event: its record, or (with no layout) the
+        # stretch around its name and date.
+        if page_wide or hi - lo > 1500:
+            a = max(lo, min(spot, date_pos) - 40)
+            b = min(hi, max(spot + name_len + 160, date_pos + 140))
+            window = text[a:b]
+        else:
+            window = body
+        lead = text[max(0, spot - 25): spot].split(".")[-1] if page_wide else ""
+        if CANCELLED.search(lead + window) or (when and OVER.search(lead + window)):
             reasons.add("event is marked cancelled or postponed")
             continue
+        named = evidence.states_named(window)
+        if home and named and home not in named:
+            reasons.add("page puts it in another state")
+            continue
+        starts = evidence.start_times(window)
+        if not starts and not page_wide:
+            pair = evidence.paired_row(doc, rec)
+            if pair:
+                window = window + " " + text[pair[0]:pair[1]]
+                starts = evidence.start_times(window)
         want = _clock(pick.get("start", ""))
         if want:
-            name_end = spot + sum(len(w) + 3 for w in words) + 10
-            times = list(TIME_MENTION.finditer(text, max(lo, spot - 40), min(hi, name_end + 60)))
-            if not times:
-                pick["start"] = ""  # the page doesn't publish a time; don't keep one the AI guessed
-                pick["end"] = ""
-            elif not any((_hour(m), _minute(m)) == (int(want[:2]), int(want[3:])) for m in times):
+            if not starts:
+                unsupported += ["start", "end"]
+            elif (int(want[:2]), int(want[3:])) not in starts:
                 reasons.add("start time doesn't match the page")
                 continue
-        return ""
-    for r in ("event is marked cancelled or postponed", "the date next to the event's name is a different date",
-              "page shows one date, not a weekly event", "start time doesn't match the page",
+        end = _clock(pick.get("end", ""))
+        if end and "end" not in unsupported and (int(end[:2]), int(end[3:])) not in _times(window):
+            unsupported.append("end")
+        if not evidence.cost_supported(pick.get("cost", ""), window):
+            unsupported.append("cost")
+        if not _ages_shown(pick.get("ages", ""), window):
+            unsupported.append("ages")
+        if not when:
+            # Copyright footers and "since 2013" say nothing about whether a schedule is current.
+            years = [int(m.group(1)) for m in re.finditer(r"\b(20[0-9]{2})\b", text)
+                     if not re.search(r"(©|\(c\)|copyright|since|est\.?|established|founded|opened)\W*$",
+                                      text[max(0, m.start() - 16): m.start()])]
+            if years and max(years) < today.year:
+                fixed["freshness"] = f"page shows nothing newer than {max(years)}"
+            months = {MONTHS.index(m) + 1 for m in re.findall(r"\b(" + "|".join(MONTHS) + r")\b", window)}
+            if months and today.month not in months:
+                ahead = sorted(((m - today.month) % 12, m) for m in months)[0][1]
+                fixed["startsOn"] = date(today.year + (ahead < today.month), ahead, 1).isoformat()
+        passes.append((len(set(unsupported)), unsupported, fixed))
+        if not unsupported:
+            break  # every field backed up: no better spot to find
+    if passes:
+        # Several spots on the page can name the event (a menu, a schedule, a footer); keep the
+        # record that backs up the most of what the pick claims.
+        _, unsupported, fixed = min(passes, key=lambda x: x[0])
+        return _apply(pick, unsupported, fixed)
+    for r in ("event is marked cancelled or postponed", "page puts it in another state", "the venue is closed that day",
+              "the date next to the event's name is a different date", "page shows one date, not a weekly event",
+              "start time doesn't match the page", "listing is at a different venue",
               "weekday next to the event's name doesn't match", "no date in the event's own listing"):
         if r in reasons:
             return r
     return "event name isn't on the page"
+
+
+FREE_TRIAL = re.compile(r"(?<![a-z-])free (?:three[- ]day |3[- ]day |one[- ]week |first |intro |introductory |trial |drop[- ]in )?"
+                        r"(?:trial|class|lesson|visit|week|session|try[- ]?out)"
+                        r"|first (?:class|lesson|session|visit|week) (?:is |for )?free|book (?:your|a) free|try (?:a|your first|us) (?:class )?(?:for )?free")
+
+
+def check_experience(pick: dict, get_page=None) -> str:
+    """Bookable, undated experiences (a free first class at a gym) are kept apart from
+    dated events. They need: the page loads, it's the venue's page or names the venue,
+    and it plainly offers the free trial or class."""
+    get_page = get_page or (lambda url: fetch(url, accept="text/html,*/*")[2])
+    url = (pick.get("url") or "").strip()
+    if not re.match(r"https?://", url) or banned(url):
+        return "no usable link"
+    try:
+        html = get_page(url)
+    except Exception as err:
+        return f"page didn't load ({str(err)[:80]})"
+    text = page_text(html)
+    pw = _place_words(pick.get("place", ""))
+    if pw and not (_host_is_place(url, pick.get("place", "")) or any(w in text for w in pw)):
+        return "page isn't the venue's"
+    offer = FREE_TRIAL.search(text)
+    if pick.get("trial") is True and not offer:
+        return "page doesn't offer a free trial"
+    return ""
 
 
 # ---------------------------------------------------------------------------
@@ -493,9 +904,12 @@ def pick_events(picks_file: dict, today: date) -> list[dict]:
                 days = [today + timedelta(days=i) for i in range(WEEKLY_SHOW_DAYS)
                         if (today + timedelta(days=i)).weekday() == WEEKDAYS.index(wd)]
         last_day = date.fromisoformat(p["endDate"][:10]) if p.get("endDate") else None
+        starts = date.fromisoformat(p["startsOn"]) if p.get("startsOn") else None
         for d in days:
             if d < today and not (last_day and last_day >= today):
                 continue
+            if starts and d < starts:
+                continue  # a class series that hasn't begun yet
             weekly = not p.get("date")
             note = p.get("why", "")
             if weekly:
@@ -533,9 +947,12 @@ def pick_events(picks_file: dict, today: date) -> list[dict]:
                 event["status"] = "unconfirmed"
             if weekly:
                 event["weekly"] = True
-                if d.strftime("%m-%d") in HOLIDAYS:
-                    event["status"] = "unconfirmed"
-                    event["note"] += " Holiday: may be off, check first."
+            if d.strftime("%m-%d") in HOLIDAYS:  # calendars often repeat a listing right through a holiday
+                event["status"] = "unconfirmed"
+                event["note"] += " Holiday: may be off, check first."
+            if p.get("freshness"):
+                event["status"] = "unconfirmed"
+                event["note"] += f" Its page may be out of date ({p['freshness']})."
             out.append(event)
     return varied(out)
 
@@ -592,9 +1009,10 @@ def add_picks(events: list[dict], picks: list[dict], stamp: str, previous: list[
 
 
 def recheck_picks(picks_file: dict, today: date, get_page=None) -> dict:
-    """Every night, check each pick against its page again (one download per page).
-    Picks that still hold up get today's date as "checked". Ones that don't are kept
-    but marked, and their events show as unconfirmed. After 3 failed nights they're dropped."""
+    """Every night, check each pick against its page again (one download per page), multi-day
+    ones included. Picks that still hold up get today's date as "checked". Ones that don't are
+    kept but marked, and their events show as unconfirmed; after 3 failed nights they're dropped.
+    One marked cancelled or postponed is dropped at once."""
     cache: dict = {}
     base = get_page or (lambda url: fetch(url, accept="text/html,*/*")[2])
 
@@ -613,14 +1031,14 @@ def recheck_picks(picks_file: dict, today: date, get_page=None) -> dict:
     for p in picks_file.get("picks", []):
         if p.get("date") and (p.get("endDate") or p["date"])[:10] < today.isoformat():
             continue  # already over
-        if p.get("date") and p.get("endDate"):
-            kept.append(p)  # multi-day things (a light show) aren't re-checked by date
-            continue
-        reason = check_pick(p, today, cached)
+        p = dict(p)
+        reason = check_pick(p, today, cached, picks_file.get("area"))
         if not reason:
             p = {**p, "checked": today.isoformat(), "failedChecks": 0}
             p.pop("lastProblem", None)
         else:
+            if reason == "event is marked cancelled or postponed":
+                continue
             p = {**p, "failedChecks": p.get("failedChecks", 0) + 1, "lastProblem": reason}
             if p["failedChecks"] >= 3:
                 continue
@@ -639,7 +1057,7 @@ def search_jobs(city: dict) -> list[str]:
     return jobs + [TOWN_JOB.format(town=t) for t in towns]
 
 
-PICK_KEYS = ("title", "date", "endDate", "weekday", "start", "end", "place", "town", "cost", "url", "why",
+PICK_KEYS = ("startsOn", "freshness", "unsupported", "title", "date", "endDate", "weekday", "start", "end", "place", "town", "cost", "url", "why",
              "tag", "kind", "doing", "beginner", "solo", "trial", "ages")
 
 
@@ -647,7 +1065,7 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
     """Runs every search job. Returns the picks file, plus two side reports kept OUT of the feed:
     "research" (every job's exact search queries, result links, usage and cost) and
     "unverified" (every candidate that failed the page check, with all its details and the reason)."""
-    found, kept, dropped, unverified, seen, research = 0, [], [], [], set(), []
+    found, kept, dropped, unverified, seen, research, experiences = 0, [], [], [], set(), [], []
     end = today + timedelta(days=LOOK_AHEAD_DAYS)
     towns = ", ".join(city.get("towns", [])) or "nearby towns"
     stopped = ""
@@ -679,11 +1097,21 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
                 continue
             seen.add(k)
             details = {f: p.get(f, "") for f in PICK_KEYS}
+            if not p.get("date") and not p.get("weekday") and p.get("trial") is True:
+                # A free first class you can book any day: an experience, not a dated event. Kept apart.
+                reason = check_experience(p, get_page)
+                if reason:
+                    dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": reason, "job": job[:40]})
+                    unverified.append({**{f: p.get(f, "") for f in PICK_KEYS}, "rejectedBecause": reason, "job": job})
+                else:
+                    experiences.append({f: p.get(f, "") for f in PICK_KEYS} | {"checked": today.isoformat(), "job": job[:40]})
+                continue
             if (p.get("doing") or "").lower() == "watch" and re.search(r"\b(vs\.?|game|match)\b", p["title"], re.I):
                 reason = "a game to watch"
             else:
-                reason = check_pick(p, today, get_page)
-                details["start"], details["end"] = p.get("start", ""), p.get("end", "")  # check may clear a guessed time
+                reason = check_pick(p, today, get_page, area_of(city))
+                for f in ("start", "end", "endDate", "cost", "ages", "unsupported", "startsOn", "freshness"):
+                    details[f] = p.get(f, "")  # the check removes or corrects fields the page doesn't back up
             if reason:
                 dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": reason, "job": job[:40]})
                 unverified.append({**details, "rejectedBecause": reason, "job": job})
@@ -693,14 +1121,15 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
     places = sorted({(p.get("place") or "").strip() for p in kept} - {""})
     kinds = sorted({kind_of(p) for p in kept})
     return {"note": "Written by ai_picks.py. Every pick was checked against its own page.",
-            "updated": today.isoformat(), "model": MODEL, "usage": dict(USAGE), "stoppedBy": stopped,
+            "updated": today.isoformat(), "model": MODEL, "area": area_of(city),
+            "verifier": VERIFIER_VERSION, "usage": dict(USAGE), "stoppedBy": stopped,
             "jobs": len(research), "found": found, "kept": len(kept), "kinds": len(kinds),
             "picks": kept, "dropped": dropped,
-            "research": {"model": MODEL, "date": today.isoformat(), "usage": dict(USAGE), "stoppedBy": stopped,
+            "research": {"model": MODEL, "verifier": VERIFIER_VERSION, "date": today.isoformat(), "usage": dict(USAGE), "stoppedBy": stopped,
                          "budgets": {"searches": MAX_SEARCHES, "inputTokens": MAX_INPUT_TOKENS,
                                      "outputTokens": MAX_OUTPUT_TOKENS},
                          "keptKinds": kinds, "keptPlaces": places, "jobs": research},
-            "unverified": unverified}
+            "unverified": unverified, "experiences": experiences}
 
 
 def merge_pick_lists(old: list[dict], new: list[dict], today: date) -> list[dict]:
@@ -739,11 +1168,15 @@ def main() -> int:
             continue
         result = find_picks(city, today, api_key)
         research, unverified = result.pop("research"), result.pop("unverified")
+        experiences = result.pop("experiences")
+        save_safely(folder / "experiences.json", {
+            "note": "Bookable experiences with no set date (free first classes, trials). Kept apart from dated events.",
+            "date": today.isoformat(), "experiences": experiences})
         stamp = today.isoformat()
         save_safely(folder / "ai-research-log.json", research)
         save_safely(folder / "ai-unverified.json", {
             "note": "Candidates the AI found that did NOT pass the page check. Not in the feed. For review only.",
-            "date": stamp, "model": MODEL, "count": len(unverified), "candidates": unverified})
+            "date": stamp, "model": MODEL, "verifier": VERIFIER_VERSION, "count": len(unverified), "candidates": unverified})
         result["newThisRun"] = result["kept"]
         result["picks"] = merge_pick_lists(old.get("picks", []), result["picks"], today)
         save_safely(folder / "picks.json", result)

@@ -706,6 +706,46 @@ class AIPicks(unittest.TestCase):
         self.assertEqual(r["kept"], 0)
         self.assertEqual(r["dropped"][0]["why"], "a game to watch")
 
+    def test_audit_patterns(self):
+        """Patterns found in the hand audit of AI run 2 (see benchmark/verification-benchmark.json)."""
+        d = day(9)  # some Tuesday-or-other; the page writes it day-first
+        u = "https://x.example/e"
+        page = f"<li>{d.strftime('%A')} {d.day} {d.strftime('%B')} {d.year}</li><li>DJ Logic and Shakedown The Pyrle</li>"
+        self.assertEqual(ai_picks.check_pick({"title": "DJ Logic and Shakedown", "date": d.isoformat(), "url": u},
+                                             TODAY, self.page(page)), "")
+        # a matching phrase at a DIFFERENT venue must not count (the George's Garage case)
+        page = "<li>Tuesday Trivia! hosted by Zero Dark Nerdy at George's Garage 7pm - 9pm</li>"
+        pick = {"title": "Tuesday Trivia at SouthEnd Brewing", "weekday": "Tuesday", "place": "SouthEnd Brewing Co.",
+                "url": "https://calendar.example/all"}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(page)), "listing is at a different venue")
+        # venue glued to the name, notes in brackets, weekday on the same line
+        page = "<p>The Saturday Roasters: Saturdays 8:00 AM - Fleet Feet Clemmons with John</p>"
+        pick = {"title": "Clemmons Run Club: The Saturday Roasters (social)", "weekday": "Saturday", "start": "08:00",
+                "place": "Fleet Feet Clemmons", "url": "https://www.fleetfeet.com/clemmons"}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(page)), "")
+        # "1:30 - 3:30 pm" starts at 13:30
+        self.assertIn((13, 30), ai_picks._times("mondays, 1:30 - 3:30 pm"))
+        # a class series that starts next month isn't shown weekly this month
+        page = "<li>Tuesday Beginner Watercolor with April. Tuesdays, January, 1:00 - 3:00 pm</li>"
+        pick = {"title": "Beginner Watercolor", "weekday": "Tuesday", "url": u}
+        self.assertEqual(ai_picks.check_pick(pick, date(2026, 12, 21), self.page(page)), "")
+        self.assertEqual(pick["startsOn"], "2027-01-01")
+        # monthly rule: "first Tuesday of the month"
+        page = "<p>Evening Book Club. Day: first Tuesday of the month. Time: 6:30 pm</p>"
+        pick = {"title": "Evening Book Club", "date": "2027-01-05", "start": "18:30", "url": u}
+        self.assertEqual(ai_picks.check_pick(pick, date(2026, 12, 21), self.page(page)), "")
+        # unsupported price is removed, not kept as a guess
+        page = f"<li><h3>Chess Night</h3><p>{d.strftime('%B')} {d.day}</p></li>"
+        pick = {"title": "Chess Night", "date": d.isoformat(), "cost": "$25", "url": u}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(page)), "")
+        self.assertEqual((pick["cost"], pick["unsupported"]), ("", ["cost"]))
+
+    def test_free_trials_are_experiences(self):
+        ok = {"title": "Free trial class", "place": "Konquer Thai Boxing", "trial": True, "url": "https://konquer-thaiboxing.com/"}
+        self.assertEqual(ai_picks.check_experience(ok, self.page("Konquer Thai Boxing. Book free class today")), "")
+        self.assertEqual(ai_picks.check_experience(ok, self.page("Konquer Thai Boxing. Memberships $150")),
+                         "page doesn't offer a free trial")
+
     def test_bad_clock_times_are_rejected(self):
         self.assertEqual(ai_picks._clock("19:99"), "")
         self.assertEqual(ai_picks._clock("7:30 pm"), "07:30")
@@ -766,6 +806,123 @@ class AIPicks(unittest.TestCase):
                                      get_page=self.page(html))
         self.assertEqual([p["title"] for p in result["picks"]], ["Open Mic"])
         self.assertEqual(result["dropped"][0]["why"], "event name isn't on the page")
+
+
+
+class FieldEvidence(unittest.TestCase):
+    """ChatGPT's round-four false accepts (synthetic pages). Every field the pick claims has to
+    come from that event's OWN record on the page, not from a neighbour or a coincidence."""
+
+    U = "https://venue.example/events"
+
+    def page(self, html):
+        return lambda url: html
+
+    def md(self, d):
+        return f"{d.strftime('%B')} {d.day}"
+
+    def test_date_is_not_borrowed_from_the_next_event(self):
+        a, b = day(5), day(6)
+        html = (f"<div class='list'><h3>Pottery Night</h3><p>Hands-on clay for beginners.</p>"
+                f"<h3>Jazz Jam {self.md(b)}</h3><p>{self.md(b)}, 8pm</p></div>")
+        self.assertNotEqual(ai_picks.check_pick({"title": "Pottery Night", "date": b.isoformat(), "url": self.U},
+                                                TODAY, self.page(html)), "")
+        cards = (f"<ul><li><h3>Pottery Night</h3><p>Clay for beginners</p></li>"
+                 f"<li><h3>Jazz Jam</h3><p>{self.md(b)} 8pm</p></li></ul>")
+        self.assertNotEqual(ai_picks.check_pick({"title": "Pottery Night", "date": b.isoformat(), "url": self.U},
+                                                TODAY, self.page(cards)), "")
+
+    def test_end_time_is_not_a_start_time(self):
+        d = day(4)
+        html = f"<li><h3>Swing Dance</h3><p>{self.md(d)}, 7:00 pm - 9:00 pm</p></li><li><h3>Other</h3></li>"
+        self.assertEqual(ai_picks.check_pick({"title": "Swing Dance", "date": d.isoformat(), "start": "21:00",
+                                              "url": self.U}, TODAY, self.page(html)), "start time doesn't match the page")
+        pick = {"title": "Swing Dance", "date": d.isoformat(), "start": "19:00", "url": self.U}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+        html = f"<li><h3>Swing Dance</h3><p>{self.md(d)}, runs until 9pm</p></li><li><h3>Other</h3></li>"
+        pick = {"title": "Swing Dance", "date": d.isoformat(), "start": "21:00", "url": self.U}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+        self.assertIn("start", pick.get("unsupported", []))
+
+    def test_price_needs_a_price_not_a_day_number(self):
+        d = date(TODAY.year, 12, 27) if TODAY <= date(TODAY.year, 12, 27) - timedelta(days=1) else day(6)
+        html = f"<li><h3>Comedy Showcase</h3><p>{self.md(d)}, 8pm. Admission $50.</p></li><li><h3>Other</h3></li>"
+        pick = {"title": "Comedy Showcase", "date": d.isoformat(), "cost": f"${d.day}", "url": self.U}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+        self.assertEqual(pick["cost"], "")
+        self.assertIn("cost", pick["unsupported"])
+        pick = {"title": "Comedy Showcase", "date": d.isoformat(), "cost": "$50", "url": self.U}
+        ai_picks.check_pick(pick, TODAY, self.page(html))
+        self.assertEqual(pick["cost"], "$50")
+
+    def test_free_parking_is_not_free_admission(self):
+        d = day(5)
+        html = f"<li><h3>Holiday Concert</h3><p>{self.md(d)} 7pm. Tickets $20. Free parking.</p></li><li><h3>x</h3></li>"
+        pick = {"title": "Holiday Concert", "date": d.isoformat(), "cost": "Free", "url": self.U}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+        self.assertEqual(pick["cost"], "")
+        html = f"<li><h3>Holiday Concert</h3><p>{self.md(d)} 7pm. Free admission! $5 parking.</p></li><li><h3>x</h3></li>"
+        pick = {"title": "Holiday Concert", "date": d.isoformat(), "cost": "Free", "url": self.U}
+        ai_picks.check_pick(pick, TODAY, self.page(html))
+        self.assertEqual(pick["cost"], "Free")
+
+    def test_end_date_must_be_on_the_page(self):
+        d = day(5)
+        html = f"<li><h3>Winter Market</h3><p>{self.md(d)}, 10am</p></li><li><h3>x</h3></li>"
+        pick = {"title": "Winter Market", "date": d.isoformat(), "endDate": day(9).isoformat(), "url": self.U}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+        self.assertEqual(pick["endDate"], "")
+        self.assertIn("endDate", pick["unsupported"])
+        html = f"<li><h3>Winter Market</h3><p>{self.md(d)} - {self.md(day(9))}</p></li><li><h3>x</h3></li>"
+        pick = {"title": "Winter Market", "date": d.isoformat(), "endDate": day(9).isoformat(), "url": self.U}
+        ai_picks.check_pick(pick, TODAY, self.page(html))
+        self.assertEqual(pick["endDate"], day(9).isoformat())
+
+    def test_other_state_on_the_page_is_rejected(self):
+        d = day(4)
+        html = (f"<li><h3>Rock n Roll Poker</h3><p>{self.md(d)} 7pm, Carolina Ale House, "
+                f"1450 Weston Rd, Weston, Florida 33326</p></li><li><h3>x</h3></li>")
+        pick = {"title": "Rock n Roll Poker", "date": d.isoformat(), "place": "Carolina Ale House",
+                "town": "Greensboro", "url": self.U}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html), area={"state": "NC"}),
+                         "page puts it in another state")
+        self.assertEqual(ai_picks.check_pick(dict(pick), TODAY, self.page(html.replace("Florida", "FL")), area={"state": "North Carolina"}),
+                         "page puts it in another state")
+        ok = html.replace("1450 Weston Rd, Weston, Florida 33326", "Greensboro, NC 27407")
+        self.assertEqual(ai_picks.check_pick(dict(pick), TODAY, self.page(ok), area={"state": "NC"}), "")
+
+    def test_paid_trial_is_not_a_free_trial(self):
+        p = {"title": "Trial class", "place": "Iron Gym", "trial": True, "url": "https://irongym.example/"}
+        self.assertEqual(ai_picks.check_experience(p, self.page("Iron Gym. Trial class: $25. Book now.")),
+                         "page doesn't offer a free trial")
+        self.assertEqual(ai_picks.check_experience(p, self.page("Iron Gym. Your first class is free!")), "")
+
+    def test_cancelled_multi_day_event_is_rechecked_and_dropped(self):
+        html = f"<li><h3>Winter Lights</h3><p>CANCELLED due to weather. {self.md(day(-3))} - {self.md(day(10))}</p></li><li>x</li>"
+        f = {"updated": TODAY.isoformat(), "picks": [{"title": "Winter Lights", "date": day(-3).isoformat(),
+                                                      "endDate": day(10).isoformat(), "url": self.U}]}
+        self.assertEqual(ai_picks.recheck_picks(f, TODAY, self.page(html))["picks"], [])
+        ok = html.replace("CANCELLED due to weather. ", "")
+        kept = ai_picks.recheck_picks(f, TODAY, self.page(ok))["picks"]
+        self.assertEqual((len(kept), kept[0]["failedChecks"]), (1, 0))
+
+    def test_structured_event_data_is_used_first(self):
+        d = day(6)
+        ld = {"@context": "https://schema.org", "@type": "Event", "name": "Open Mic Night",
+              "startDate": f"{d.isoformat()}T19:30:00-05:00", "eventStatus": "https://schema.org/EventScheduled",
+              "location": {"@type": "Place", "name": "Common Grounds",
+                           "address": {"addressLocality": "Greensboro", "addressRegion": "NC"}},
+              "offers": {"price": "5", "priceCurrency": "USD"}}
+        html = f"<script type='application/ld+json'>{json.dumps(ld)}</script><h1>Open Mic Night</h1><p>Sign up at the door.</p>"
+        pick = {"title": "Open Mic Night", "date": d.isoformat(), "start": "19:30", "cost": "$5",
+                "place": "Common Grounds", "url": "https://cal.example/e/1"}
+        self.assertEqual(ai_picks.check_pick(pick, TODAY, self.page(html)), "")
+        self.assertEqual(pick.get("unsupported"), None)
+        bad = dict(pick, start="21:00")
+        self.assertEqual(ai_picks.check_pick(bad, TODAY, self.page(html)), "start time doesn't match the page")
+        ld["eventStatus"] = "https://schema.org/EventCancelled"
+        html2 = f"<script type='application/ld+json'>{json.dumps(ld)}</script><h1>Open Mic Night</h1>"
+        self.assertEqual(ai_picks.check_pick(dict(pick), TODAY, self.page(html2)), "event is marked cancelled or postponed")
 
 
 if __name__ == "__main__":
