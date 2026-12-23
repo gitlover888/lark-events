@@ -1,0 +1,12 @@
+{
+  "name": "Cape Coral, FL",
+  "timezone": "America/New_York",
+  "radiusKm": 40,
+  "note": "Second city, added Dec 2026 to test the whole engine somewhere it was never tuned. Uses the general interest list in ai_picks.py.",
+  "towns": [
+    "Fort Myers",
+    "North Fort Myers",
+    "Punta Gorda",
+    "Bonita Springs"
+  ]
+}
