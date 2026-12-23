@@ -906,6 +906,20 @@ class FieldEvidence(unittest.TestCase):
         kept = ai_picks.recheck_picks(f, TODAY, self.page(ok))["picks"]
         self.assertEqual((len(kept), kept[0]["failedChecks"]), (1, 0))
 
+    def test_original_claims_are_kept_for_scoring(self):
+        d = day(5)
+        html = f"<li><h3>Winter Market</h3><p>{self.md(d)}</p></li><li><h3>x</h3></li>"
+        reply = {"content": [{"type": "text", "text": json.dumps([{"title": "Winter Market", "date": d.isoformat(),
+                 "start": "10:00", "cost": "$5", "url": self.U, "place": "Market Hall"}])}],
+                 "usage": {"input_tokens": 10, "output_tokens": 10}, "stop_reason": "end_turn"}
+        city = {"name": "Testville, NC", "slug": "t", "interests": ["markets"], "towns": []}
+        ai_picks.USAGE.update(calls=0, searches=0, input_tokens=0, output_tokens=0, cost=0.0)
+        r = ai_picks.find_picks(city, TODAY, "k", post=lambda *a, **k: reply, get_page=lambda u: html.replace("Winter Market", "Winter Market at Market Hall"))
+        p = r["picks"][0]
+        self.assertEqual((p["start"], p["cost"]), ("", ""))
+        self.assertEqual(p["claimed"]["start"], "10:00")
+        self.assertEqual(p["claimed"]["cost"], "$5")
+
     def test_structured_event_data_is_used_first(self):
         d = day(6)
         ld = {"@context": "https://schema.org", "@type": "Event", "name": "Open Mic Night",

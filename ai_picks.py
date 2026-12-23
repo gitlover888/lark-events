@@ -1057,6 +1057,7 @@ def search_jobs(city: dict) -> list[str]:
     return jobs + [TOWN_JOB.format(town=t) for t in towns]
 
 
+CLAIM_KEYS = ("date", "endDate", "weekday", "start", "end", "cost", "ages", "place", "town")
 PICK_KEYS = ("startsOn", "freshness", "unsupported", "title", "date", "endDate", "weekday", "start", "end", "place", "town", "cost", "url", "why",
              "tag", "kind", "doing", "beginner", "solo", "trial", "ages")
 
@@ -1097,6 +1098,9 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
                 continue
             seen.add(k)
             details = {f: p.get(f, "") for f in PICK_KEYS}
+            # What the AI said, before the page check removes or corrects anything: kept so each
+            # detail's accuracy can be scored later (a blank in the app could be a removed guess).
+            claimed = {f: p[f] for f in CLAIM_KEYS if p.get(f) not in (None, "")}
             if not p.get("date") and not p.get("weekday") and p.get("trial") is True:
                 # A free first class you can book any day: an experience, not a dated event. Kept apart.
                 reason = check_experience(p, get_page)
@@ -1114,10 +1118,10 @@ def find_picks(city: dict, today: date, api_key: str, post=None, get_page=None) 
                     details[f] = p.get(f, "")  # the check removes or corrects fields the page doesn't back up
             if reason:
                 dropped.append({"title": p["title"][:100], "url": p.get("url", "")[:200], "why": reason, "job": job[:40]})
-                unverified.append({**details, "rejectedBecause": reason, "job": job})
+                unverified.append({**details, "rejectedBecause": reason, "job": job, "claimed": claimed})
             else:
                 log["kept"] += 1
-                kept.append(details | {"checked": today.isoformat(), "job": job[:40]})
+                kept.append(details | {"checked": today.isoformat(), "job": job[:40], "claimed": claimed})
     places = sorted({(p.get("place") or "").strip() for p in kept} - {""})
     kinds = sorted({kind_of(p) for p in kept})
     return {"note": "Written by ai_picks.py. Every pick was checked against its own page.",
