@@ -4,6 +4,11 @@ name: Save candidate pages
 # so the page check can be tested offline. No AI is used, so this costs nothing.
 on:
   workflow_dispatch:
+    inputs:
+      city:
+        description: "City (file name in cities/, without .json)"
+        type: string
+        default: greensboro-nc
 
 permissions:
   contents: read
@@ -17,11 +22,13 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Save the pages
-        run: python3 snapshot_pages.py greensboro-nc snapshots
+        run: python3 snapshot_pages.py "$CITY" snapshots
+        env:
+          CITY: ${{ github.event.inputs.city || 'greensboro-nc' }}
 
       - name: Upload them (kept 90 days, not committed)
         uses: actions/upload-artifact@v4
         with:
-          name: candidate-pages
+          name: candidate-pages-${{ github.event.inputs.city || 'greensboro-nc' }}
           path: snapshots
           retention-days: 90
