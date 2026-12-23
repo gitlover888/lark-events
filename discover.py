@@ -88,7 +88,7 @@ def research(prompt: str, api_key: str, model: str, max_rounds: int, per_request
         if why:
             log["stoppedBy"] = why
             break
-        body = {"model": model, "max_tokens": 32000, "messages": messages,
+        body = {"model": model, "max_tokens": 64000, "messages": messages,
                 "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": per_request}]}
         reply = post(body, api_key)
         u = reply.get("usage") or {}
@@ -109,7 +109,11 @@ def research(prompt: str, api_key: str, model: str, max_rounds: int, per_request
             if b.get("type") == "web_search_tool_result" and isinstance(b.get("content"), list):
                 log["resultUrls"] += [r.get("url", "") for r in b["content"] if isinstance(r, dict)]
         so_far += reply.get("content", [])
-        if reply.get("stop_reason") == "pause_turn":
+        if reply.get("stop_reason") in ("pause_turn", "max_tokens"):
+            # Paused mid-research, or ran out of room mid-answer: hand back everything so far and
+            # let it carry on from exactly where it stopped.
+            if so_far and so_far[-1].get("type") == "text":
+                so_far[-1] = {**so_far[-1], "text": so_far[-1]["text"].rstrip()}
             messages = [messages[0], {"role": "assistant", "content": so_far}]
             continue
         break
@@ -161,6 +165,7 @@ def main(argv=None, post=None) -> int:
     (out / "prompt.md").write_text(prompt + "\n", encoding="utf-8")
     log = {"model": a.model, "city": a.city, "start": a.start, "days": a.days, "queries": [], "resultUrls": [], "requests": []}
     answer = research(prompt, api_key, a.model, a.max_rounds, 50, log, post)
+    log["stopReasons"] = [r["stopReason"] for r in log["requests"]]
     (out / "answer.md").write_text(answer + "\n", encoding="utf-8")
     rows = to_rows(answer, api_key, post) if answer else []
     (out / "items.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
