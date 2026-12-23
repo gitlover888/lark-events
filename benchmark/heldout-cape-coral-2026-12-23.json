@@ -1,0 +1,1500 @@
+{
+ "note": "Held-out test of page check 2026-12-21-records on a city it was never tuned on. 40 candidates drawn at random (seed 20261223) from the 2026-12-23 Cape Coral AI run (claude-haiku-5-5). Labels were written from the saved pages BEFORE the checker's verdicts were opened. Fields shown are what the AI claimed.",
+ "city": "cape-coral-fl",
+ "date": "2026-12-23",
+ "verifier": "2026-12-21-records",
+ "candidates": [
+  {
+   "id": 1,
+   "title": "Punta Gorda Pub Run",
+   "url": "https://puntagordapubrun.com",
+   "place": "Punta Gorda",
+   "town": "Punta Gorda",
+   "kind": "group run",
+   "doing": "join",
+   "trial": null,
+   "why": "A free weekly walk or run that ends with a stop at local businesses.",
+   "weekday": "Wednesday",
+   "cost": "Free",
+   "label": {
+    "id": 1,
+    "expected": "fail",
+    "why": "weekday not on the cited home page"
+   },
+   "checker": {
+    "id": 1,
+    "verdict": "rejected:page didn't load (HTTP 403)",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "Free",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 2,
+   "title": "Naples Big Band",
+   "url": "https://americanarenas.com/venue/hinman-auditorium-at-center-for-the-arts-of-bonita-springs/",
+   "place": "Hinman Auditorium at Center for the Arts of Bonita Springs",
+   "town": "Bonita Springs",
+   "kind": "big band concert",
+   "doing": "watch",
+   "trial": null,
+   "why": "A jazz big band concert with a full orchestra sound in a historic-feel hall.",
+   "date": "2027-01-16",
+   "weekday": "Saturday",
+   "start": "19:30",
+   "label": {
+    "id": 2,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 2,
+    "verdict": "rejected:date isn't in the next three weeks",
+    "afterCheck": {
+     "date": "2027-01-16",
+     "endDate": "",
+     "start": "19:30",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 3,
+   "title": "The Paul Thorn Band",
+   "url": "https://nightout.com/venues/center-for-the-arts-of-bonita-springs",
+   "place": "Hinman Auditorium at Center for the Arts of Bonita Springs",
+   "town": "Bonita Springs",
+   "kind": "concert",
+   "doing": "watch",
+   "trial": null,
+   "why": "A country and folk show in the Center for the Arts' main auditorium.",
+   "date": "2027-01-08",
+   "weekday": "Friday",
+   "start": "19:30",
+   "label": {
+    "id": 3,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 3,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2027-01-08",
+     "endDate": "",
+     "start": "19:30",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 4,
+   "title": "Cape Coral Farmers' Market (weekly)",
+   "url": "https://capecoralchamber.com/event/cape-coral-farmers-market-club-square-36/",
+   "place": "Club Square, SE 47th Terrace and SE 10th Place",
+   "town": "Cape Coral",
+   "kind": "farmers market",
+   "doing": "join",
+   "trial": null,
+   "why": "Year-round Saturday market with 125-plus vendors, food trucks, and live musicians.",
+   "weekday": "Saturday",
+   "start": "08:00",
+   "end": "13:00",
+   "cost": "Free",
+   "label": {
+    "id": 4,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown",
+     "cost": "not shown"
+    },
+    "note": "event page shows one past Saturday (Dec 12) but says it is the Saturday morning market for 37 years"
+   },
+   "checker": {
+    "id": 4,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "cost",
+     "end",
+     "start"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 5,
+   "title": "Stretch & Tone at the Recreation Center",
+   "url": "https://www.bonitaspringsparks.org/home",
+   "place": "Bonita Springs Recreation Center",
+   "town": "Bonita Springs",
+   "kind": "fitness class",
+   "doing": "join",
+   "trial": null,
+   "why": "A group fitness class that mixes cardio and strength in a friendly, low-key setting; it runs Monday, Wednesday and Friday mornings.",
+   "weekday": "Monday",
+   "start": "08:00",
+   "end": "09:00",
+   "label": {
+    "id": 5,
+    "expected": "fail",
+    "why": "not on the page"
+   },
+   "checker": {
+    "id": 5,
+    "verdict": "rejected:page shows one date, not a weekly event",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "08:00",
+     "end": "09:00",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 6,
+   "title": "Team Marcelo Pereira adult open mat",
+   "url": "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
+   "place": "Team Marcelo Pereira Brazilian Jiu-Jitsu, Fort Myers",
+   "town": "Fort Myers",
+   "kind": "bjj open mat",
+   "doing": "join",
+   "trial": true,
+   "why": "A Saturday open mat in a large, air-conditioned gym, with a free first class offered.",
+   "weekday": "Saturday",
+   "start": "11:00",
+   "end": "12:30",
+   "label": {
+    "id": 6,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown"
+    }
+   },
+   "checker": {
+    "id": 6,
+    "verdict": "rejected:event name isn't on the page",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "11:00",
+     "end": "12:30",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 7,
+   "title": "City of Cape Coral New Year's Eve Celebration",
+   "url": "https://www.capecoral.gov/news_detail_T4_R858.php",
+   "place": "South Cape, SE 47th Terrace and SE 10th Place",
+   "town": "Cape Coral",
+   "kind": "street festival",
+   "doing": "watch",
+   "trial": null,
+   "why": "Free street festival with a headliner, vendors, kids' activities, and two countdowns.",
+   "date": "2026-12-31",
+   "weekday": "Thursday",
+   "start": "18:00",
+   "end": "00:00",
+   "cost": "Free",
+   "label": {
+    "id": 7,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown",
+     "cost": "not shown"
+    },
+    "note": "free not stated on the city page"
+   },
+   "checker": {
+    "id": 7,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2026-12-31",
+     "endDate": "",
+     "start": "18:00",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "cost",
+     "end"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 8,
+   "title": "Free trial judo and jiu-jitsu class",
+   "url": "https://capejudo.com/",
+   "place": "Kodokan Judo & Jiu-Jitsu of Cape Coral",
+   "town": "Cape Coral",
+   "kind": "judo jiu-jitsu class",
+   "doing": "join",
+   "trial": true,
+   "why": "Walk in during any scheduled class for a free lesson on the mat, with a gi ready if you call ahead.",
+   "label": {
+    "id": 8,
+    "expected": "experience",
+    "why": "free first class shown"
+   },
+   "checker": {
+    "id": 8,
+    "verdict": "experience",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 9,
+   "title": "Complimentary Wine & Craft Beer Tasting Saturdays",
+   "url": "https://everythingpuntagorda.com/event/punta-gorda-chocolate-wine-wine-craft-beer-tastings-129/",
+   "place": "Punta Gorda Chocolate & Wine",
+   "town": "Punta Gorda",
+   "kind": "wine and beer tasting",
+   "doing": "join",
+   "trial": null,
+   "why": "A weekly, free walk through wines, beers and ports with the owner, with a charcuterie board available afterward. Recurs every Saturday, including Jan 2, 2027. Hours on the visitor site (10 am–5 pm) differ, so confirm before going.",
+   "date": "2026-12-26",
+   "weekday": "Saturday",
+   "start": "09:30",
+   "end": "14:30",
+   "cost": "Free",
+   "label": {
+    "id": 9,
+    "expected": "fail",
+    "why": "404"
+   },
+   "checker": {
+    "id": 9,
+    "verdict": "rejected:page didn't load (HTTP 404)",
+    "afterCheck": {
+     "date": "2026-12-26",
+     "endDate": "",
+     "start": "09:30",
+     "end": "14:30",
+     "cost": "Free",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 10,
+   "title": "Trivia Night with ZIMCO Entertainment",
+   "url": "https://www.fmbrew.com/event/trivia-night/",
+   "place": "Fort Myers Brewing Company",
+   "town": "Fort Myers",
+   "kind": "trivia night",
+   "doing": "join",
+   "trial": null,
+   "why": "Free weekly trivia with food trucks and beer; bring a team or go solo.",
+   "weekday": "Tuesday",
+   "start": "19:00",
+   "end": "22:00",
+   "cost": "Free",
+   "label": {
+    "id": 10,
+    "expected": "fail",
+    "why": "404"
+   },
+   "checker": {
+    "id": 10,
+    "verdict": "rejected:page didn't load (HTTP 404)",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "19:00",
+     "end": "22:00",
+     "cost": "Free",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 11,
+   "title": "Trivia Wednesdays at Chuck Lager",
+   "url": "https://www.chucklager.com/happenings-fort-myers/event-one-rg2bh-mx2wm-3ea3j-k9lm2-w6c95-7hmr2-pjt67-93lep",
+   "place": "Chuck Lager Legendary Kitchen",
+   "town": "Fort Myers",
+   "kind": "team trivia night",
+   "doing": "join",
+   "trial": null,
+   "why": "Midweek team trivia with prizes, food and drink specials; runs through the end of December.",
+   "weekday": "Wednesday",
+   "start": "18:30",
+   "end": "20:30",
+   "label": {
+    "id": 11,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown"
+    },
+    "note": "series runs June 17 to Dec 30, 2026 per the page"
+   },
+   "checker": {
+    "id": 11,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "18:30",
+     "end": "20:30",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 12,
+   "title": "Friday Night Magic",
+   "url": "https://coolcomicsandgames.com/",
+   "place": "Cool Comics and Games",
+   "town": "Cape Coral",
+   "kind": "card game night",
+   "doing": "join",
+   "trial": null,
+   "why": "Weekly trading card game night at a comic and game shop; bring a friend or come alone and grab a seat.",
+   "weekday": "Friday",
+   "start": "19:00",
+   "label": {
+    "id": 12,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 12,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "19:00",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 13,
+   "title": "Team Trivia Night at Fort Myers Brewing Co.",
+   "url": "https://www.fmbrew.com/event/trivia-night/",
+   "place": "Fort Myers Brewing Company",
+   "town": "Fort Myers",
+   "kind": "team trivia night",
+   "doing": "join",
+   "trial": null,
+   "why": "Free team trivia at a brewery with food trucks and a chance to win prizes.",
+   "weekday": "Tuesday",
+   "start": "19:00",
+   "end": "22:00",
+   "cost": "Free",
+   "label": {
+    "id": 13,
+    "expected": "fail",
+    "why": "404"
+   },
+   "checker": {
+    "id": 13,
+    "verdict": "rejected:page didn't load (HTTP 404)",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "19:00",
+     "end": "22:00",
+     "cost": "Free",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 14,
+   "title": "Festive Gingerbread House Decorating Class",
+   "url": "https://www.visitnaplesfl.com/listing/sweet-revenge-master-class",
+   "place": "Sweet Revenge Cooking School",
+   "town": "Bonita Springs",
+   "kind": "gingerbread decorating class",
+   "doing": "join",
+   "trial": null,
+   "why": "A hands-on holiday craft session where you leave with your own gingerbread house.",
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "start": "10:00",
+   "cost": "$70",
+   "label": {
+    "id": 14,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "cost": "shown"
+    }
+   },
+   "checker": {
+    "id": 14,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2026-12-23",
+     "endDate": "",
+     "start": "10:00",
+     "end": "",
+     "cost": "$70",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 15,
+   "title": "Miccosukee Tribe history presentation (Americans exhibition lecture)",
+   "url": "https://www.wgcu.org/arts-and-culture/2026-12-10/smithsonian-exhibition-on-indigenous-people-to-open-at-edison-ford-winter-estates",
+   "place": "South Florida Water Management Lecture Hall, Edison & Ford Winter Estates",
+   "town": "Fort Myers",
+   "kind": "history talk",
+   "doing": "watch",
+   "trial": null,
+   "why": "A Miccosukee Archives staffer gives a local history talk, tied to a Smithsonian exhibit at the Edison estate; reservation is required.",
+   "date": "2027-01-13",
+   "weekday": "Wednesday",
+   "start": "18:30",
+   "end": "20:00",
+   "cost": "Free, suggested $5-10 donation",
+   "label": {
+    "id": 15,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown",
+     "cost": "shown"
+    }
+   },
+   "checker": {
+    "id": 15,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2027-01-13",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "cost",
+     "end",
+     "start"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 16,
+   "title": "Stet's Bar First Tuesday Open Mic",
+   "url": "https://openmikes.org/open-mics-in-Fort+Myers-FL",
+   "place": "Stet's Bar",
+   "town": "Fort Myers",
+   "kind": "open mic",
+   "doing": "join",
+   "trial": null,
+   "why": "Bring your instrument or your whole band; house drums, amps, mics and a sound coordinator are provided.",
+   "date": "2027-01-05",
+   "weekday": "Tuesday",
+   "start": "19:00",
+   "label": {
+    "id": 16,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 16,
+    "verdict": "rejected:event is marked cancelled or postponed",
+    "afterCheck": {
+     "date": "2027-01-05",
+     "endDate": "",
+     "start": "19:00",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 17,
+   "title": "The Everglades, Florida, and the Politics of Paradise (Michael Grunwald talk)",
+   "url": "https://beachtalkradionews.com/museum-lecture-to-focus-on-everglades/",
+   "place": "Bailey-Matthews National Shell Museum & Aquarium",
+   "town": "Sanibel",
+   "kind": "museum lecture",
+   "doing": "watch",
+   "trial": null,
+   "why": "A journalist unpacks how the Everglades got damaged and how restoration efforts started, tied to a new museum exhibit.",
+   "date": "2027-01-20",
+   "weekday": "Wednesday",
+   "start": "17:30",
+   "cost": "$20",
+   "label": {
+    "id": 17,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "cost": "shown"
+    }
+   },
+   "checker": {
+    "id": 17,
+    "verdict": "rejected:date isn't in the next three weeks",
+    "afterCheck": {
+     "date": "2027-01-20",
+     "endDate": "",
+     "start": "17:30",
+     "end": "",
+     "cost": "$20",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 18,
+   "title": "Donna the Buffalo",
+   "url": "https://americanarenas.com/city/bonita-springs-events/january/",
+   "place": "Hinman Auditorium, Center for the Arts of Bonita Springs",
+   "town": "Bonita Springs",
+   "kind": "live concert",
+   "doing": "watch",
+   "trial": null,
+   "why": "Long-running jam-rock band in a small, intimate theater.",
+   "date": "2027-01-02",
+   "weekday": "Saturday",
+   "start": "19:30",
+   "label": {
+    "id": 18,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 18,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2027-01-02",
+     "endDate": "",
+     "start": "19:30",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 19,
+   "title": "New Year's Eve Celebration & Fireworks",
+   "url": "https://www.fishermensvillage.com/event/new-year-s-eve-celebration-fireworks-display-2026-12-31",
+   "place": "Fishermen's Village",
+   "town": "Punta Gorda",
+   "kind": "new year party",
+   "doing": "join",
+   "trial": null,
+   "why": "Ring in 2027 on the waterfront with live music by DJ Michael White, a family-friendly vendor scene, and midnight fireworks over the harbor.",
+   "date": "2026-12-31",
+   "weekday": "Thursday",
+   "start": "18:00",
+   "end": "00:30",
+   "cost": "Free",
+   "label": {
+    "id": 19,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "wrong",
+     "cost": "shown"
+    },
+    "note": "end 12:30 am is the fireworks cruise return; the event runs 6 pm to 12:01 am"
+   },
+   "checker": {
+    "id": 19,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2026-12-31",
+     "endDate": "",
+     "start": "18:00",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "cost",
+     "end"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 20,
+   "title": "South Cape Run Club (weekly group run)",
+   "url": "https://ccrg.club/",
+   "place": "No. 3 Craft Brews & Beer Bar",
+   "town": "Cape Coral",
+   "kind": "group run",
+   "doing": "join",
+   "trial": null,
+   "why": "Free no-drop-in-needed group run with routes from a couple of blocks to 5K, then social time after.",
+   "weekday": "Wednesday",
+   "start": "18:00",
+   "cost": "Free",
+   "label": {
+    "id": 20,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "cost": "not shown"
+    }
+   },
+   "checker": {
+    "id": 20,
+    "verdict": "rejected:weekday next to the event's name doesn't match",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "18:00",
+     "end": "",
+     "cost": "Free",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 21,
+   "title": "Tuesday adults gi class",
+   "url": "https://mattrackapp.com/gym/city-of-palms-jiu-jitsu-fort-myers/",
+   "place": "City of Palms Jiu Jitsu",
+   "town": "Fort Myers",
+   "kind": "bjj class",
+   "doing": "join",
+   "trial": true,
+   "why": "Evening adult class at 11931 Metro Pkwy, and the gym offers a free trial class.",
+   "weekday": "Tuesday",
+   "start": "18:45",
+   "label": {
+    "id": 21,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 21,
+    "verdict": "rejected:weekday next to the event's name doesn't match",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "18:45",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 22,
+   "title": "Drive-In at Jax Friday cruise-in",
+   "url": "https://www.corvettesofnaplesfl.com/event/drive-in-at-jax-fridays/2027-01-01/",
+   "place": "Jax (1870 N Tamiami Trail)",
+   "town": "North Fort Myers",
+   "kind": "car cruise-in",
+   "doing": "join",
+   "trial": null,
+   "why": "A casual Friday-evening car gathering where you can wander among classic and enthusiast cars.",
+   "date": "2027-01-01",
+   "weekday": "Friday",
+   "start": "17:00",
+   "end": "22:00",
+   "label": {
+    "id": 22,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown"
+    },
+    "note": "Jan 1 holiday date"
+   },
+   "checker": {
+    "id": 22,
+    "verdict": "rejected:event name isn't on the page",
+    "afterCheck": {
+     "date": "2027-01-01",
+     "endDate": "",
+     "start": "17:00",
+     "end": "22:00",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 23,
+   "title": "Bonita Improv Group Improv Comedy Art Show",
+   "url": "https://www.eventsbonita.com/events/improv-comedy-art-show-improv-10e2125b",
+   "place": "Moe Auditorium at Center for the Arts of Bonita Springs",
+   "town": "Bonita Springs",
+   "kind": "improv show",
+   "doing": "watch",
+   "trial": null,
+   "why": "Local improv group performing live, unscripted comedy for a fun evening out.",
+   "date": "2027-01-15",
+   "weekday": "Friday",
+   "start": "19:00",
+   "end": "21:00",
+   "label": {
+    "id": 23,
+    "expected": "fail",
+    "why": "event not in the saved page text"
+   },
+   "checker": {
+    "id": 23,
+    "verdict": "rejected:date isn't in the next three weeks",
+    "afterCheck": {
+     "date": "2027-01-15",
+     "endDate": "",
+     "start": "19:00",
+     "end": "21:00",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 24,
+   "title": "Cosmic Love - Blacklight Paint Night",
+   "url": "https://www.paintingwithatwist.com/studio/fort-myers/calendar/",
+   "place": "Painting with a Twist, Fort Myers",
+   "town": "Fort Myers",
+   "kind": "paint and sip",
+   "doing": "join",
+   "trial": null,
+   "why": "Guided paint-and-sip session you can book solo or with friends.",
+   "date": "2026-12-30",
+   "weekday": "Wednesday",
+   "start": "19:00",
+   "end": "21:00",
+   "label": {
+    "id": 24,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown"
+    }
+   },
+   "checker": {
+    "id": 24,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2026-12-30",
+     "endDate": "",
+     "start": "19:00",
+     "end": "21:00",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 25,
+   "title": "Punta Gorda Winter Artisans Market",
+   "url": "https://www.fairsandfestivals.net/events/details/2026-punta-gorda-winter-artisans-market_1",
+   "place": "Punta Gorda History Park, 501 Shreve St",
+   "town": "Punta Gorda",
+   "kind": "artisan market",
+   "doing": "join",
+   "trial": null,
+   "why": "Local produce, honey, handmade crafts, and vintage finds in the historic park.",
+   "date": "2026-12-27",
+   "weekday": "Sunday",
+   "start": "09:00",
+   "end": "13:00",
+   "cost": "Free",
+   "label": {
+    "id": 25,
+    "expected": "pass",
+    "fields": {
+     "start": "not shown",
+     "end": "not shown",
+     "cost": "not shown"
+    }
+   },
+   "checker": {
+    "id": 25,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2026-12-27",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "cost",
+     "end",
+     "start"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 26,
+   "title": "D&D Adventurers League drop-in",
+   "url": "https://coolcomicsandgames.com/",
+   "place": "Cool Comics and Games",
+   "town": "Cape Coral",
+   "kind": "dnd drop-in game",
+   "doing": "join",
+   "trial": null,
+   "why": "Drop-in tabletop role-playing campaign where new players are taught the game at the table.",
+   "weekday": "Saturday",
+   "start": "13:00",
+   "label": {
+    "id": 26,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 26,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "end",
+     "start"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 27,
+   "title": "Fort Myers Farmers Market (weekly)",
+   "url": "https://www.capecorallivingmagazine.com/2026/10/01/586195/buy-local-and-buy-fresh-",
+   "place": "First Street and Broadway, downtown",
+   "town": "Fort Myers",
+   "kind": "farmers market",
+   "doing": "join",
+   "trial": null,
+   "why": "Open-air Saturday market in downtown Fort Myers running all year.",
+   "weekday": "Saturday",
+   "start": "09:00",
+   "end": "13:00",
+   "label": {
+    "id": 27,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown"
+    }
+   },
+   "checker": {
+    "id": 27,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "09:00",
+     "end": "13:00",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 28,
+   "title": "Comedy on the BLVD",
+   "url": "https://anthonysontheblvd.net/comedy/",
+   "place": "Anthony's on the BLVD",
+   "town": "Cape Coral",
+   "kind": "comedy show",
+   "doing": "watch",
+   "trial": null,
+   "why": "Every Thursday the restaurant becomes a comedy club with local and national comedians, so it's an easy night out with friends.",
+   "weekday": "Thursday",
+   "cost": "Free with food or drink purchase",
+   "label": {
+    "id": 28,
+    "expected": "fail",
+    "why": "404"
+   },
+   "checker": {
+    "id": 28,
+    "verdict": "rejected:event name isn't on the page",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "Free with food or drink purchase",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 29,
+   "title": "Friday open mat, drop in and roll",
+   "url": "https://www.openmatlocator.com/events/jom-om-1748-5-1100",
+   "place": "Gracie Jiu Jitsu Fort Myers",
+   "town": "Fort Myers",
+   "kind": "bjj open mat",
+   "doing": "join",
+   "trial": null,
+   "why": "A free, weekly drop-in session at 12951 Metro Pkwy where you just show up and roll.",
+   "weekday": "Friday",
+   "start": "11:00",
+   "end": "12:30",
+   "cost": "Free",
+   "label": {
+    "id": 29,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown",
+     "cost": "shown"
+    }
+   },
+   "checker": {
+    "id": 29,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "11:00",
+     "end": "12:30",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "cost"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 30,
+   "title": "DeepStack Bar Poker at B's Grillhouse",
+   "url": "https://npptpoker.com/swfl",
+   "place": "B's Grillhouse",
+   "town": "Cape Coral",
+   "kind": "bar poker league",
+   "doing": "join",
+   "trial": null,
+   "why": "Weekly bar poker tournament run through the No Limit Pub Poker Tour, with bounty games.",
+   "weekday": "Tuesday",
+   "start": "19:00",
+   "label": {
+    "id": 30,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 30,
+    "verdict": "rejected:event name isn't on the page",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "19:00",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 31,
+   "title": "Open Sewing Studio",
+   "url": "https://fashionfirstworkshops.com/sw-florida-adults/",
+   "place": "Fashion First Workshops Design Studio at Alliance for the Arts",
+   "town": "Fort Myers",
+   "kind": "open sewing studio",
+   "doing": "join",
+   "trial": null,
+   "why": "Drop-in sewing time on Fridays and Saturdays; no experience needed, but confirm holiday-week hours before going.",
+   "weekday": "Friday",
+   "ages": "16+",
+   "label": {
+    "id": 31,
+    "expected": "fail",
+    "why": "not on the page"
+   },
+   "checker": {
+    "id": 31,
+    "verdict": "rejected:event name isn't on the page",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "",
+     "ages": "16+"
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 32,
+   "title": "Paint & Heal: A New Heart, A New Start",
+   "url": "https://venunite.com/events/paint-heal-a-new-heart-a-new-start-2027-edition",
+   "place": "Bonita Springs Public Library",
+   "town": "Bonita Springs",
+   "kind": "art workshop",
+   "doing": "join",
+   "trial": null,
+   "why": "A library art workshop that blends painting with a wellness focus.",
+   "date": "2027-01-16",
+   "weekday": "Saturday",
+   "start": "13:30",
+   "label": {
+    "id": 32,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 32,
+    "verdict": "rejected:date isn't in the next three weeks",
+    "afterCheck": {
+     "date": "2027-01-16",
+     "endDate": "",
+     "start": "13:30",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 33,
+   "title": "Wednesday Trivia Night (general knowledge and music rounds)",
+   "url": "https://coastaldayzbrewery.com/events/general-knowledge-trivia-21/",
+   "place": "Coastal Dayz Brewery",
+   "town": "Fort Myers",
+   "kind": "trivia night",
+   "doing": "join",
+   "trial": null,
+   "why": "Weekly trivia downtown that alternates between music and general-knowledge rounds, with free beer for winners.",
+   "weekday": "Wednesday",
+   "start": "18:30",
+   "end": "20:00",
+   "label": {
+    "id": 33,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown"
+    },
+    "note": "page spells it 'every wednezday'; published Oct 2025"
+   },
+   "checker": {
+    "id": 33,
+    "verdict": "rejected:event name isn't on the page",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "18:30",
+     "end": "20:00",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 34,
+   "title": "Free first BJJ class",
+   "url": "https://lcctbjjcapecoral.com",
+   "place": "LCCT BJJ Cape Coral",
+   "town": "Cape Coral",
+   "kind": "bjj free trial",
+   "doing": "join",
+   "trial": true,
+   "why": "No experience needed; a free trial class for new students who want to try grappling.",
+   "label": {
+    "id": 34,
+    "expected": "fail",
+    "why": "no free trial offered on the page"
+   },
+   "checker": {
+    "id": 34,
+    "verdict": "rejected:page doesn't offer a free trial",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 35,
+   "title": "First Friday Open Mic Night",
+   "url": "https://www.snapperscomedyclub.com/events/144282",
+   "place": "Snappers Comedy Club Fort Myers",
+   "town": "Fort Myers",
+   "kind": "comedy open mic",
+   "doing": "join",
+   "trial": null,
+   "why": "Sign up to try a few minutes of stand-up at an old-school comedy club, or just watch the newcomers.",
+   "date": "2027-01-01",
+   "weekday": "Friday",
+   "start": "21:30",
+   "cost": "$5",
+   "label": {
+    "id": 35,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "cost": "shown"
+    }
+   },
+   "checker": {
+    "id": 35,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2027-01-01",
+     "endDate": "",
+     "start": "21:30",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "cost"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 36,
+   "title": "Keller Williams at Point Ybel Brewing",
+   "url": "https://fortmyersflconcerts.com/",
+   "place": "Point Ybel Brewing Company",
+   "town": "Fort Myers",
+   "kind": "live concert",
+   "doing": "watch",
+   "trial": null,
+   "why": "Folk and acoustic show at a brewery on a Sunday night.",
+   "date": "2027-01-03",
+   "weekday": "Sunday",
+   "start": "19:00",
+   "label": {
+    "id": 36,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    }
+   },
+   "checker": {
+    "id": 36,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "2027-01-03",
+     "endDate": "",
+     "start": "19:00",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 37,
+   "title": "First Monday Open Mic at Coastal Dayz Brewery",
+   "url": "https://openmikes.org/open-mics-in-Fort+Myers-FL",
+   "place": "Coastal Dayz Brewery",
+   "town": "Fort Myers",
+   "kind": "open mic",
+   "doing": "join",
+   "trial": null,
+   "why": "Bring your instrument; the brewery has a PA and an audio engineer, and sets are 15 minutes or 4 songs.",
+   "date": "2027-01-04",
+   "weekday": "Monday",
+   "start": "18:30",
+   "label": {
+    "id": 37,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    },
+    "note": "first Monday rule; listing last updated Aug 2025"
+   },
+   "checker": {
+    "id": 37,
+    "verdict": "rejected:event is marked cancelled or postponed",
+    "afterCheck": {
+     "date": "2027-01-04",
+     "endDate": "",
+     "start": "18:30",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 38,
+   "title": "Downtown Fort Myers New Year's Eve Celebration",
+   "url": "https://www.mustdo.com/events/downtown-fort-myers-new-years-eve-celebration/",
+   "place": "Downtown Fort Myers (First Street)",
+   "town": "Fort Myers",
+   "kind": "new year's festival",
+   "doing": "watch",
+   "trial": null,
+   "why": "Live music on five stages, food and vendors, then fireworks and a midnight ball drop.",
+   "date": "2026-12-31",
+   "weekday": "Thursday",
+   "start": "18:00",
+   "end": "00:15",
+   "cost": "Free",
+   "ages": "all ages",
+   "label": {
+    "id": 38,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown",
+     "cost": "shown",
+     "ages": "shown"
+    }
+   },
+   "checker": {
+    "id": 38,
+    "verdict": "rejected:page didn't load (<urlopen error timed out>)",
+    "afterCheck": {
+     "date": "2026-12-31",
+     "endDate": "",
+     "start": "18:00",
+     "end": "00:15",
+     "cost": "Free",
+     "ages": "all ages"
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 39,
+   "title": "Gracie Jiu Jitsu Fort Myers open mat",
+   "url": "https://www.openmatlocator.com/events/jom-om-1748-5-1100",
+   "place": "Gracie Jiu Jitsu Fort Myers",
+   "town": "Fort Myers",
+   "kind": "bjj open mat",
+   "doing": "join",
+   "trial": null,
+   "why": "Drop in and roll with a friendly BJJ crowd at no charge.",
+   "weekday": "Friday",
+   "start": "11:00",
+   "end": "12:30",
+   "cost": "Free",
+   "label": {
+    "id": 39,
+    "expected": "pass",
+    "fields": {
+     "start": "shown",
+     "end": "shown",
+     "cost": "shown"
+    }
+   },
+   "checker": {
+    "id": 39,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "11:00",
+     "end": "12:30",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": [
+     "cost"
+    ],
+    "startsOn": "",
+    "freshness": ""
+   }
+  },
+  {
+   "id": 40,
+   "title": "Oobies Open Mic Comedy",
+   "url": "https://comedy.openmikes.org/listings/oobiescomedyclub",
+   "place": "Oobies Comedy Club",
+   "town": "Fort Myers",
+   "kind": "comedy open mic",
+   "doing": "join",
+   "trial": null,
+   "why": "A weekly Monday open mic for amateurs to work on new material, with headliner nights featuring the best performers.",
+   "weekday": "Monday",
+   "start": "19:00",
+   "label": {
+    "id": 40,
+    "expected": "pass",
+    "fields": {
+     "start": "shown"
+    },
+    "note": "listing last updated Aug 2025"
+   },
+   "checker": {
+    "id": 40,
+    "verdict": "kept",
+    "afterCheck": {
+     "date": "",
+     "endDate": "",
+     "start": "19:00",
+     "end": "",
+     "cost": "",
+     "ages": ""
+    },
+    "unsupported": "",
+    "startsOn": "",
+    "freshness": "page shows nothing newer than 2025"
+   }
+  }
+ ]
+}
