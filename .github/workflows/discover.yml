@@ -1,0 +1,66 @@
+name: Discovery experiment (October prompt)
+
+# Manual only. Runs the October prompt with one model and saves the raw list, unchecked, to
+# experiments/. Nothing here changes the app's feed. Costs money (AI + web searches).
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "Area"
+        type: string
+        default: "Cape Coral, FL"
+      start:
+        description: "First day (YYYY-MM-DD)"
+        type: string
+        default: "2026-12-24"
+      days:
+        description: "How many days"
+        type: string
+        default: "7"
+      towns:
+        description: "Towns within about 45 minutes"
+        type: string
+        default: "Cape Coral, Fort Myers, North Fort Myers, Pine Island, Punta Gorda, Bonita Springs, Estero"
+      sources:
+        description: "Local sources to check"
+        type: string
+        default: "Eventbrite, Meetup, Facebook Events, Instagram, AllEvents, Reddit r/CapeCoral and r/fortmyers, Gulfshore Life, the Fort Myers News-Press, the Downtown Fort Myers River District, city and library calendars (Cape Coral, Fort Myers, Lee County Library), college calendars (FGCU, FSW), venues (Barbara B. Mann Hall, Hertz Arena, Caloosa Sound Amphitheater, Alliance for the Arts, Florida Repertory Theatre)"
+      model:
+        description: "AI model"
+        type: choice
+        options: [claude-sonnet-5-5, claude-haiku-5-5]
+        default: claude-sonnet-5-5
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Research
+        run: python3 discover.py --city "$CITY" --start "$START" --days "$DAYS" --towns "$TOWNS" --sources "$SOURCES" --model "$MODEL" --label "$MODEL"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CITY: ${{ github.event.inputs.city }}
+          START: ${{ github.event.inputs.start }}
+          DAYS: ${{ github.event.inputs.days }}
+          TOWNS: ${{ github.event.inputs.towns }}
+          SOURCES: ${{ github.event.inputs.sources }}
+          MODEL: ${{ github.event.inputs.model }}
+
+      - name: Save the results
+        run: |
+          git config user.name "lark-collector"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash || true
+          git add -A experiments
+          git diff --staged --quiet || (git commit -m "Discovery experiment $(date -u +%Y-%m-%d)" && git push)
