@@ -1,270 +1,270 @@
 {
  "note": "Written by collect.py every night. Don't edit by hand.",
  "city": "Greensboro, NC",
- "updated": "2026-12-23T09:50:55",
+ "updated": "2026-12-23T11:44:03",
  "sources": {
   "uncg": {
-   "lastTry": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
    "lastSuccess": "2026-12-23T09:50:55",
-   "ok": true,
+   "ok": false,
    "found": 14,
-   "failsInARow": 0
+   "failsInARow": 1
   },
   "uncg-uc": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 6,
    "failsInARow": 0
   },
   "emeraldpointe-com-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 61,
    "failsInARow": 0
   },
   "hirschwellnessnetwork-org-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 57,
    "failsInARow": 0
   },
   "chsnc-org-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-22T11:57:02",
-   "ok": false,
-   "found": 37,
-   "failsInARow": 1
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
+   "ok": true,
+   "found": 38,
+   "failsInARow": 0
   },
   "vpa-uncg-edu-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 19,
    "failsInARow": 0
   },
   "vpa-uncg-edu-tribe-2": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 14,
    "failsInARow": 0
   },
   "library-uncg-edu-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 14,
    "failsInARow": 0
   },
   "physics-uncg-edu-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 14,
    "failsInARow": 0
   },
   "peabodypark-uncg-edu-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 14,
    "failsInARow": 0
   },
   "recwell-uncg-edu-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 14,
    "failsInARow": 0
   },
   "uncg-edu-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 14,
    "failsInARow": 0
   },
   "macspeedshop-com-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 8,
    "failsInARow": 0
   },
   "uncg-edu-tribe-2": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 4,
    "failsInARow": 0
   },
   "greensborohistory-org-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 6,
    "failsInARow": 0
   },
   "library-uncg-edu-tribe-2": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 2,
    "failsInARow": 0
   },
   "peabodypark-uncg-edu-tribe-2": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "pleasantneighbors-com-tribe": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-22T11:57:02",
-   "ok": false,
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
+   "ok": true,
    "found": 1,
-   "failsInARow": 1
+   "failsInARow": 0
   },
   "trumba-com-calendars-gc-main-ics-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 200,
    "failsInARow": 0
   },
   "giblib-org-events-ics-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-22T11:57:02",
-   "ok": false,
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
+   "ok": true,
    "found": 40,
-   "failsInARow": 1
+   "failsInARow": 0
   },
   "greensborocollegesports-com-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 40,
    "failsInARow": 0
   },
   "elonphoenix-com-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 51,
    "failsInARow": 0
   },
   "ncataggies-com-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 20,
    "failsInARow": 0
   },
   "gtcc-edu-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 10,
    "failsInARow": 0
   },
   "mbcmuseum-com-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-22T11:57:02",
-   "ok": false,
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
+   "ok": true,
    "found": 8,
-   "failsInARow": 1
+   "failsInARow": 0
   },
   "greensborohistory-org-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 7,
    "failsInARow": 0
   },
   "trumba-com-calendars-master-event-calendar-ics-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 3,
    "failsInARow": 0
   },
   "tastingroomgso-com-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "tastingroomgso-com-ical-2": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "unfetteredbooks-com-ical": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 0,
    "failsInARow": 0
   },
   "unfetteredbooks-com-ical-2": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "elonphoenix-com-jsonld": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 15,
    "failsInARow": 0
   },
   "greensborocollegesports-com-jsonld": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 14,
    "failsInARow": 0
   },
   "thecomedyzone-com-jsonld": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 5,
    "failsInARow": 0
   },
   "pigpounder-com-jsonld": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "indigo-art-studio-com-jsonld": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "indigo-art-studio-com-jsonld-2": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "thecomedyzone-com-jsonld-2": {
-   "lastTry": "2026-12-23T09:50:55",
-   "lastSuccess": "2026-12-23T09:50:55",
+   "lastTry": "2026-12-23T11:44:03",
+   "lastSuccess": "2026-12-23T11:44:03",
    "ok": true,
    "found": 0,
    "failsInARow": 0
@@ -287,7 +287,7 @@
    "from": "greensborohistory-org-ical",
    "endDate": "2027-01-03",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -328,7 +328,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -346,7 +346,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/scrapbook-crop-open-studio-in-person-with-dalene-j-lowery-12/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -456,7 +456,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -680,7 +680,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -882,7 +882,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -900,7 +900,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -918,7 +918,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -959,7 +959,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -977,7 +977,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -995,7 +995,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1106,7 +1106,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1238,7 +1238,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1279,7 +1279,7 @@
    "link": "https://macspeedshop.com/event/thursday-night-football/2026-12-24/",
    "from": "macspeedshop-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1484,7 +1484,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1502,7 +1502,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1635,7 +1635,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1653,7 +1653,7 @@
    "link": "https://macspeedshop.com/event/college-football-saturday/2026-12-26/",
    "from": "macspeedshop-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1696,7 +1696,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1738,7 +1738,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/therapeutic-aquatics-in-person-at-club-fitness-oak-branch-location-26/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -1990,7 +1990,7 @@
    "link": "https://macspeedshop.com/event/sunday-football/2026-12-27/",
    "from": "macspeedshop-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2193,7 +2193,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2212,8 +2212,8 @@
    "from": "mbcmuseum-com-ical",
    "endDate": "2026-12-29",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020915",
@@ -2230,7 +2230,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2248,7 +2248,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2266,7 +2266,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2307,7 +2307,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/taiji-qigong-in-person-online-with-bill-savage-37/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2393,7 +2393,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2457,7 +2457,7 @@
    "link": "https://macspeedshop.com/event/monday-night-football-4/2026-12-28/",
    "from": "macspeedshop-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2500,12 +2500,12 @@
    "pick": true,
    "kind": "group run",
    "doing": "join",
-   "lastChecked": "2026-12-22",
+   "lastChecked": "2026-12-23",
    "solo": true,
-   "status": "unconfirmed",
    "weekly": true,
    "featured": true,
-   "firstSeen": "2026-12-21T16:33:18"
+   "firstSeen": "2026-12-21T16:33:18",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020804",
@@ -2522,7 +2522,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2540,7 +2540,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2558,7 +2558,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2576,7 +2576,7 @@
    "link": "https://e3endure.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2594,7 +2594,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2612,7 +2612,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10039&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2630,7 +2630,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6390&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2648,7 +2648,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2666,7 +2666,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/tuesdays-at-triad-yoga-online-and-in-person-with-terry-brown-34/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2684,7 +2684,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2702,8 +2702,8 @@
    "link": "https://pleasantneighbors.com/event/la-callejera-food-truck/",
    "from": "pleasantneighbors-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "pick-62ec6b6a11c5",
@@ -2790,7 +2790,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -2901,7 +2901,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020770",
@@ -2918,7 +2918,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3030,7 +3030,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3140,7 +3140,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3251,7 +3251,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "pick-e4182b4fa174",
@@ -3360,7 +3360,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3562,7 +3562,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3580,7 +3580,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3598,7 +3598,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3639,7 +3639,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9910&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3657,7 +3657,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3675,7 +3675,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3693,8 +3693,8 @@
    "link": "https://www.giblib.org/events/new-years-eve-around-the-world/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-21T12:21:20",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020727",
@@ -3711,7 +3711,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3822,7 +3822,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3932,7 +3932,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -3973,7 +3973,7 @@
    "link": "https://macspeedshop.com/event/thursday-night-football/2026-12-31/",
    "from": "macspeedshop-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4178,7 +4178,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4219,7 +4219,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6391&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4237,7 +4237,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4356,29 +4356,6 @@
    "firstSeen": "2026-12-21T15:11:19"
   },
   {
-   "id": "pick-278f1f80d792",
-   "title": "Drew Thomas stand-up show",
-   "date": "2027-01-01",
-   "start": "",
-   "end": "",
-   "place": "Comedy Zone Greensboro",
-   "area": "Greensboro",
-   "cost": "?",
-   "age": "?",
-   "tag": "comedy",
-   "note": "A Friday night comedy show to start the new year out of your phone. Holiday: may be off, check first.",
-   "link": "https://comedy-zone-greensboro.ticketsgreensboro.org/",
-   "from": "ai-picks",
-   "pick": true,
-   "kind": "stand-up comedy",
-   "doing": "",
-   "lastChecked": "2026-12-21",
-   "solo": true,
-   "status": "unconfirmed",
-   "featured": true,
-   "firstSeen": "2026-12-21T15:06:33"
-  },
-  {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020968",
    "title": "ONSA Swim - Korey McCulley",
    "date": "2027-01-02",
@@ -4393,7 +4370,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4459,7 +4436,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/botanical-bliss-thyroid-in-person-with-dr-brianna-jones/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4477,7 +4454,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4495,7 +4472,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4513,7 +4490,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9911&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4532,7 +4509,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "pick-36499b1bc2e6",
@@ -4573,7 +4550,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/therapeutic-aquatics-in-person-at-club-fitness-oak-branch-location-27/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4780,7 +4757,7 @@
    "link": "https://macspeedshop.com/event/sunday-football/2027-01-03/",
    "from": "macspeedshop-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4821,7 +4798,7 @@
    "link": "https://www.pigpounder.com/event-details/pig-pounder-sunday-walk-run-club-2027-01-03-13-00",
    "from": "pigpounder-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -4863,7 +4840,7 @@
    "link": "https://www.indigo-art-studio.com/event-details/desert-winter-5",
    "from": "indigo-art-studio-com-jsonld-2",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5019,7 +4996,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5037,8 +5014,8 @@
    "link": "https://www.giblib.org/events/room-reserved-654/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "hirschwellnessnetwork-org-tribe-540260",
@@ -5055,7 +5032,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/speak-your-heart-in-person-with-kim-cuny/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5073,7 +5050,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5091,7 +5068,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5109,7 +5086,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5127,7 +5104,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5168,7 +5145,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/taiji-qigong-in-person-online-with-bill-savage-38/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5232,7 +5209,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5296,7 +5273,7 @@
    "link": "https://macspeedshop.com/event/monday-night-football-4/2027-01-04/",
    "from": "macspeedshop-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5363,12 +5340,12 @@
    "pick": true,
    "kind": "group run",
    "doing": "join",
-   "lastChecked": "2026-12-22",
+   "lastChecked": "2026-12-23",
    "solo": true,
-   "status": "unconfirmed",
    "weekly": true,
    "featured": true,
-   "firstSeen": "2026-12-22T11:57:02"
+   "firstSeen": "2026-12-22T11:57:02",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020806",
@@ -5385,7 +5362,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5403,7 +5380,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5421,7 +5398,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5439,7 +5416,7 @@
    "link": "https://e3endure.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5457,7 +5434,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5475,8 +5452,8 @@
    "link": "https://www.giblib.org/events/story-time-2027-01-05/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7335",
@@ -5493,8 +5470,8 @@
    "link": "https://www.giblib.org/events/room-reserved-642/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020920",
@@ -5511,7 +5488,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5529,7 +5506,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/tuesdays-at-triad-yoga-online-and-in-person-with-terry-brown-35/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5547,7 +5524,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5565,7 +5542,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5653,7 +5630,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5763,7 +5740,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5900,7 +5877,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5918,7 +5895,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5936,7 +5913,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/dance-expression-online-in-person-with-maria-smith/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -5954,8 +5931,8 @@
    "link": "https://www.giblib.org/events/homeschool-2027-01-06/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7251",
@@ -5972,8 +5949,8 @@
    "link": "https://www.giblib.org/events/room-reservation-3-2027-01-06/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "hirschwellnessnetwork-org-tribe-540345",
@@ -5990,7 +5967,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/cozy-winter-wreaths-in-person-with-kim-shue/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6008,7 +5985,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6026,7 +6003,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6044,7 +6021,7 @@
    "link": "",
    "from": "tastingroomgso-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6062,7 +6039,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6080,7 +6057,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6098,7 +6075,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6116,7 +6093,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6134,7 +6111,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6152,7 +6129,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6170,7 +6147,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6188,8 +6165,8 @@
    "link": "https://www.giblib.org/events/needlework-social-thursdays/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020730",
@@ -6206,7 +6183,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6224,7 +6201,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6242,7 +6219,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6260,7 +6237,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6278,7 +6255,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6296,7 +6273,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6411&amp;sport_id=25",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6314,7 +6291,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6332,7 +6309,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6350,7 +6327,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6368,7 +6345,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/reiki-i-certification-in-person-with-dr-beverly-vaughn/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6386,7 +6363,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6404,8 +6381,8 @@
    "link": "https://mbcmuseum.com/event/sourdoughwbreadservice/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "elonphoenix-com-ical-vcal-9930-elonphoenix-com",
@@ -6422,7 +6399,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9930&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6440,7 +6417,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6393&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6458,7 +6435,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6476,7 +6453,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6494,7 +6471,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6512,7 +6489,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/friendly-fiber-circle-in-person-with-xin-roberson/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6530,8 +6507,8 @@
    "link": "https://www.giblib.org/events/book-club-2/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "library-uncg-edu-tribe-2-7684",
@@ -6548,7 +6525,7 @@
    "link": "https://library.uncg.edu/event/lego-at-the-main-library/",
    "from": "library-uncg-edu-tribe-2",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6566,7 +6543,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6584,7 +6561,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10570&amp;sport_id=12",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6602,7 +6579,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/therapeutic-aquatics-in-person-at-club-fitness-oak-branch-location-29/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6643,7 +6620,7 @@
    "link": "https://macspeedshop.com/event/sunday-football/2027-01-10/",
    "from": "macspeedshop-com-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6661,7 +6638,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9931&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6679,7 +6656,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6394&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6697,7 +6674,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6715,7 +6692,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/happy-painting-in-person-with-warren-moses-jr-6/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6733,7 +6710,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6751,7 +6728,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6769,7 +6746,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6787,7 +6764,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6805,7 +6782,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/taiji-qigong-in-person-online-with-bill-savage-40/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6823,7 +6800,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6841,7 +6818,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9913&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6859,7 +6836,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6877,7 +6854,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6895,7 +6872,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6913,7 +6890,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6931,7 +6908,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6949,7 +6926,7 @@
    "link": "https://e3endure.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -6967,8 +6944,8 @@
    "link": "https://mbcmuseum.com/event/family-book-cook-2/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020881",
@@ -6985,7 +6962,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7003,8 +6980,8 @@
    "link": "https://www.giblib.org/events/story-time-2027-01-12/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "elonphoenix-com-ical-vcal-10146-elonphoenix-com",
@@ -7021,7 +6998,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10146&amp;sport_id=17",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7039,7 +7016,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7057,7 +7034,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/tuesdays-at-triad-yoga-online-and-in-person-with-terry-brown-36/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7075,7 +7052,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7093,7 +7070,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7111,8 +7088,8 @@
    "link": "https://chsnc.org/event/adoption-journeys-support-group-2-2/2027-01-12/",
    "from": "chsnc-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "greensborocollegesports-com-ical-vcal-10597-greensborocollegesports-com",
@@ -7129,7 +7106,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10597&amp;sport_id=5",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7147,7 +7124,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7165,7 +7142,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7183,7 +7160,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7201,7 +7178,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7219,7 +7196,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/dance-expression-online-in-person-with-maria-smith-2/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7237,8 +7214,8 @@
    "link": "https://www.giblib.org/events/homeschool-2027-01-13/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7252",
@@ -7255,8 +7232,8 @@
    "link": "https://www.giblib.org/events/room-reservation-3-2027-01-13/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "hirschwellnessnetwork-org-tribe-540377",
@@ -7273,7 +7250,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/creative-writing-poetry-circle-in-person-online-with-molly-haile/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7291,7 +7268,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7309,7 +7286,7 @@
    "link": "",
    "from": "tastingroomgso-com-ical-2",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7327,7 +7304,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/ballet-the-art-of-movement-in-person-with-beatrice-wooster/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7345,7 +7322,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7364,7 +7341,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020779",
@@ -7381,7 +7358,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7399,7 +7376,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7417,8 +7394,8 @@
    "link": "https://chsnc.org/event/sayso-yalc-meeting-virtual-2/",
    "from": "chsnc-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020857",
@@ -7435,7 +7412,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7453,7 +7430,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7471,7 +7448,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7489,7 +7466,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/painted-page-tiny-book-in-person-with-ann-chapin/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7507,7 +7484,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7525,7 +7502,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7543,7 +7520,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7561,7 +7538,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9914&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7579,7 +7556,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7597,7 +7574,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7615,7 +7592,7 @@
    "link": "https://thecomedyzone.com/shows/336844",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7633,7 +7610,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6413&amp;sport_id=25",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7651,7 +7628,7 @@
    "link": "https://vpa.uncg.edu/single-event/haven-trio-2/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7669,7 +7646,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7687,7 +7664,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7705,7 +7682,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/the-joy-of-painting-in-person-with-betsy-bevan/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7723,7 +7700,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7741,7 +7718,7 @@
    "link": "https://thecomedyzone.com/shows/336845",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7759,7 +7736,7 @@
    "link": "https://thecomedyzone.com/shows/336846",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7777,7 +7754,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7795,7 +7772,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7813,7 +7790,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10170&amp;sport_id=10",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7831,7 +7808,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/herbal-tea-explorations-in-person-with-xin-roberson-4/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7849,7 +7826,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7867,7 +7844,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10598&amp;sport_id=5",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7885,7 +7862,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7904,7 +7881,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "ncataggies-com-ical-vcal-6414-ncataggies-com",
@@ -7921,7 +7898,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6414&amp;sport_id=25",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7939,7 +7916,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/therapeutic-aquatics-in-person-at-club-fitness-oak-branch-location-28/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7957,7 +7934,7 @@
    "link": "https://vpa.uncg.edu/single-event/gagnon-feris-crossroads/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7975,7 +7952,7 @@
    "link": "https://thecomedyzone.com/shows/336848",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -7993,7 +7970,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9915&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8011,7 +7988,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8029,7 +8006,7 @@
    "link": "https://thecomedyzone.com/shows/336847",
    "from": "thecomedyzone-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8047,7 +8024,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10171&amp;sport_id=10",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8065,7 +8042,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9932&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8083,7 +8060,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8101,8 +8078,8 @@
    "link": "https://mbcmuseum.com/event/day-camp-naturemakers/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "mbcmuseum-com-ical-10012132-1800261000-1800284400",
@@ -8119,8 +8096,8 @@
    "link": "https://mbcmuseum.com/event/day-camp-shapeshifters/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020927",
@@ -8137,7 +8114,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8155,7 +8132,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8173,7 +8150,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8191,7 +8168,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8209,7 +8186,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/taiji-qigong-in-person-online-with-bill-savage-39/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8227,7 +8204,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8245,7 +8222,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6415&amp;sport_id=25",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8263,7 +8240,7 @@
    "link": "",
    "from": "trumba-com-calendars-master-event-calendar-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8281,7 +8258,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8299,7 +8276,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8317,7 +8294,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8335,7 +8312,7 @@
    "link": "https://e3endure.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8353,7 +8330,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8371,8 +8348,8 @@
    "link": "https://www.giblib.org/events/story-time-2027-01-19/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "hirschwellnessnetwork-org-tribe-540414",
@@ -8389,7 +8366,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/creative-writing-the-artists-way-in-person-online-with-molly-haile-xin-roberson-2/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8407,7 +8384,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8425,7 +8402,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/tuesdays-at-triad-yoga-online-in-person-with-terry-brown-6/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8443,7 +8420,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8461,7 +8438,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8479,7 +8456,7 @@
    "link": "https://vpa.uncg.edu/single-event/student-artist-competition-finals-5/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8497,7 +8474,7 @@
    "link": "https://alumni.uncg.edu/event/trivia-night-with-the-triangle-alumni-network/",
    "from": "uncg-edu-tribe-2",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8515,7 +8492,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8534,7 +8511,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020782",
@@ -8551,7 +8528,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8569,7 +8546,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8587,7 +8564,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8605,7 +8582,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/dance-expression-online-in-person-with-maria-smith-3/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8623,8 +8600,8 @@
    "link": "https://www.giblib.org/events/homeschool-2027-01-20/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7253",
@@ -8641,8 +8618,8 @@
    "link": "https://www.giblib.org/events/room-reservation-3-2027-01-20/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "hirschwellnessnetwork-org-tribe-540420",
@@ -8659,7 +8636,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/cre8art-altered-books-in-person-with-deveta-glenn-2/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8677,7 +8654,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8695,7 +8672,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/ballet-the-art-of-movement-in-person-with-beatrice-wooster-2/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8713,7 +8690,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8731,7 +8708,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10599&amp;sport_id=5",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8749,7 +8726,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8767,7 +8744,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8785,7 +8762,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8803,7 +8780,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8821,7 +8798,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8839,7 +8816,7 @@
    "link": "https://library.uncg.edu/event/free-hot-chocolate-at-the-main-library/",
    "from": "library-uncg-edu-tribe-2",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8857,7 +8834,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8875,7 +8852,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8893,7 +8870,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8911,8 +8888,8 @@
    "link": "https://www.giblib.org/events/needlework-social-7/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020736",
@@ -8929,7 +8906,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8947,7 +8924,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8965,7 +8942,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -8983,7 +8960,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9001,7 +8978,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9019,7 +8996,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9037,7 +9014,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/chrismons-in-person-with-bev-vaughn-3/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9055,7 +9032,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9073,7 +9050,7 @@
    "link": "https://vpa.uncg.edu/single-event/ciompi-quartet-portfolio-project-2027/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9091,7 +9068,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10062&amp;sport_id=18",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9109,7 +9086,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9127,7 +9104,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9145,8 +9122,8 @@
    "link": "https://mbcmuseum.com/event/pizza-pan-dough-day/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020953",
@@ -9163,7 +9140,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9181,7 +9158,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10574&amp;sport_id=12",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9199,7 +9176,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/therapeutic-aquatics-in-person-at-club-fitness-oak-branch-location-30/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9217,7 +9194,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9235,7 +9212,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10063&amp;sport_id=18",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9253,7 +9230,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9934&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9271,7 +9248,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9289,8 +9266,8 @@
    "link": "https://mbcmuseum.com/event/chicken-noodle-soup/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "mbcmuseum-com-ical-10012135-1800865800-1800889200",
@@ -9307,8 +9284,8 @@
    "link": "https://mbcmuseum.com/event/mini-worlds-day-camp/",
    "from": "mbcmuseum-com-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "gtcc-edu-ical-41e84a9bac103a025ab1d25e5a15b023",
@@ -9325,7 +9302,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9343,7 +9320,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9361,7 +9338,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9379,7 +9356,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9397,7 +9374,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9415,7 +9392,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/taiji-qigong-in-person-online-with-bill-savage-42/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9433,7 +9410,7 @@
    "link": "https://www.indigo-art-studio.com/event-details/bob-ross-inspired-acrylic-painting-course-part-1-7",
    "from": "indigo-art-studio-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9451,7 +9428,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9469,7 +9446,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9487,7 +9464,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9505,7 +9482,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9523,7 +9500,7 @@
    "link": "https://e3endure.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9541,7 +9518,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9559,8 +9536,8 @@
    "link": "https://www.giblib.org/events/story-time-2027-01-26/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-214020932",
@@ -9577,7 +9554,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9595,7 +9572,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/tuesdays-at-triad-yoga-online-and-in-person-with-terry-brown-37/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9613,7 +9590,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9631,7 +9608,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9649,7 +9626,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10601&amp;sport_id=5",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9667,7 +9644,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9685,7 +9662,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10575&amp;sport_id=12",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9703,7 +9680,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9721,7 +9698,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9739,7 +9716,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9757,7 +9734,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9775,7 +9752,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/dance-expression-online-in-person-with-maria-smith-4/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9793,8 +9770,8 @@
    "link": "https://www.giblib.org/events/homeschool-2027-01-27/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "hirschwellnessnetwork-org-tribe-540438",
@@ -9811,7 +9788,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/scrapbook-crop-open-studio-in-person-with-dalene-j-lowery-13/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9829,8 +9806,8 @@
    "link": "https://www.giblib.org/events/room-reservation-3-2027-01-27/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-211307185",
@@ -9847,7 +9824,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9865,7 +9842,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/ballet-the-art-of-movement-in-person-with-beatrice-wooster-3/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9883,7 +9860,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9901,7 +9878,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9919,7 +9896,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9937,7 +9914,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9955,7 +9932,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9973,7 +9950,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/reiki-ii-certification-part-1-in-person-with-dr-bev-vaughn/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -9991,7 +9968,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10009,7 +9986,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10027,7 +10004,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10045,7 +10022,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10063,7 +10040,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10081,7 +10058,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9918&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10099,7 +10076,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10117,7 +10094,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6418&amp;sport_id=25",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10136,7 +10113,7 @@
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "endDate": "2027-01-30",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10154,7 +10131,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10172,7 +10149,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10190,7 +10167,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10208,7 +10185,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/rhythms-of-resilience-in-person-with-mary-schneider-4/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10226,7 +10203,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9935&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10244,7 +10221,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6398&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10262,7 +10239,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10067&amp;sport_id=18",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10280,7 +10257,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10298,7 +10275,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10316,7 +10293,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/reiki-ii-certification-part-2-in-person-with-dr-bev-vaughn/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10334,7 +10311,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10638&amp;sport_id=9",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10352,7 +10329,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10647&amp;sport_id=16",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10370,7 +10347,7 @@
    "link": "https://greensborohistory.org/event/little-lions-saturday-3/",
    "from": "greensborohistory-org-tribe",
    "firstSeen": "2026-12-21T16:33:18",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10388,7 +10365,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10406,7 +10383,7 @@
    "link": "https://www.hirschwellnessnetwork.org/events-new/therapeutic-aquatics-in-person-at-club-fitness-oak-branch-location-31/",
    "from": "hirschwellnessnetwork-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10424,7 +10401,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10720&amp;sport_id=34",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10442,7 +10419,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9919&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10460,7 +10437,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10478,7 +10455,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10705&amp;sport_id=28",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10496,7 +10473,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10806&amp;sport_id=28",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10514,7 +10491,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10068&amp;sport_id=18",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10532,7 +10509,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10550,7 +10527,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9936&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10568,7 +10545,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6399&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10586,7 +10563,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10604,7 +10581,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10622,7 +10599,7 @@
    "link": "https://alumni.uncg.edu/event/uncg-connects-ft-lindsay-hancock-03-ceo-of-my-better-batch/",
    "from": "uncg-edu-tribe-2",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10640,7 +10617,7 @@
    "link": "https://e3endure.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10658,8 +10635,8 @@
    "link": "https://www.giblib.org/events/story-time-2027-02-02/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7336",
@@ -10676,8 +10653,8 @@
    "link": "https://www.giblib.org/events/room-reserved-644/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-213559406",
@@ -10694,7 +10671,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10712,7 +10689,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10730,7 +10707,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10748,7 +10725,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10766,8 +10743,8 @@
    "link": "https://www.giblib.org/events/homeschool-2027-02-03/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7255",
@@ -10784,8 +10761,8 @@
    "link": "https://www.giblib.org/events/room-reservation-3-2027-02-03/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-211307188",
@@ -10802,7 +10779,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10820,7 +10797,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10578&amp;sport_id=12",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10838,7 +10815,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10856,7 +10833,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10874,8 +10851,8 @@
    "link": "https://www.giblib.org/events/needlework-social-thursdays/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-211307222",
@@ -10892,7 +10869,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10910,7 +10887,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10706&amp;sport_id=28",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10928,7 +10905,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10946,7 +10923,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -10965,7 +10942,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-211307233",
@@ -10982,7 +10959,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11000,7 +10977,7 @@
    "link": "https://vpa.uncg.edu/music/degrees-and-programs/music-programs/keyboard-day/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11018,7 +10995,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10604&amp;sport_id=5",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11036,7 +11013,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11054,7 +11031,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10667&amp;sport_id=7",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11072,7 +11049,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10707&amp;sport_id=28",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11091,7 +11068,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "vpa-uncg-edu-tribe-10005341",
@@ -11108,7 +11085,7 @@
    "link": "https://vpa.uncg.edu/single-event/taylor-takeback-27/2027-02-06/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-21T12:21:20",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11126,8 +11103,8 @@
    "link": "https://chsnc.org/event/sayso-its-my-transition-halifax-county/",
    "from": "chsnc-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "ncataggies-com-ical-vcal-6401-ncataggies-com",
@@ -11144,7 +11121,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6401&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11162,7 +11139,7 @@
    "link": "https://vpa.uncg.edu/single-event/taylor-takeback-27/2027-02-07/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11180,7 +11157,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11198,7 +11175,7 @@
    "link": "https://www.facebook.com/GreensboroJudo/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11216,7 +11193,7 @@
    "link": "https://e3endure.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11234,8 +11211,8 @@
    "link": "https://www.giblib.org/events/story-time-2027-02-09/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-211307190",
@@ -11252,7 +11229,7 @@
    "link": "",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11270,8 +11247,8 @@
    "link": "https://chsnc.org/event/adoption-journeys-support-group-2-2/2027-02-09/",
    "from": "chsnc-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "trumba-com-calendars-gc-main-ics-ical-http-uid-trumba-com-event-180719095",
@@ -11288,7 +11265,7 @@
    "link": "https://www.spartanelitewrestlingclub.com/",
    "from": "trumba-com-calendars-gc-main-ics-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11306,8 +11283,8 @@
    "link": "https://www.giblib.org/events/homeschool-2027-02-10/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7256",
@@ -11324,8 +11301,8 @@
    "link": "https://www.giblib.org/events/room-reservation-3-2027-02-10/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "greensborocollegesports-com-ical-vcal-10639-greensborocollegesports-com",
@@ -11343,7 +11320,7 @@
    "from": "greensborocollegesports-com-ical",
    "endDate": "2027-02-12",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11362,7 +11339,7 @@
    "from": "greensborocollegesports-com-ical",
    "endDate": "2027-02-12",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11380,8 +11357,8 @@
    "link": "https://chsnc.org/event/sayso-yalc-meeting-virtual-3/2027-02-11/",
    "from": "chsnc-org-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "elonphoenix-com-ical-vcal-10244-elonphoenix-com",
@@ -11398,7 +11375,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10244&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11416,7 +11393,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10245&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11434,7 +11411,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11452,7 +11429,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9921&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11470,7 +11447,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6421&amp;sport_id=25",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11489,7 +11466,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "uncg-edu-tribe-2-5597",
@@ -11506,7 +11483,7 @@
    "link": "https://alumni.uncg.edu/event/coffee-with-vets/",
    "from": "uncg-edu-tribe-2",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11524,7 +11501,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10152&amp;sport_id=17",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11542,7 +11519,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10246&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11560,7 +11537,7 @@
    "link": "https://vpa.uncg.edu/single-event/kelly-reynolds-zandmane-recital/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11578,7 +11555,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6402&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11597,7 +11574,7 @@
    "from": "vpa-uncg-edu-tribe",
    "endDate": "2027-02-13",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11615,7 +11592,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10074&amp;sport_id=18",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11633,7 +11610,7 @@
    "link": "https://greensborohistory.org/event/lunar-new-year-and-asian-american-communities-celebration/",
    "from": "greensborohistory-org-tribe",
    "firstSeen": "2026-12-21T16:33:18",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11651,7 +11628,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10247&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11669,8 +11646,8 @@
    "link": "https://www.giblib.org/events/book-club-2/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "elonphoenix-com-ical-vcal-10129-elonphoenix-com",
@@ -11687,7 +11664,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10129&amp;sport_id=32",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11705,7 +11682,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10766&amp;sport_id=11",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11723,7 +11700,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10606&amp;sport_id=5",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11741,7 +11718,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11759,7 +11736,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6422&amp;sport_id=25",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11777,7 +11754,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10767&amp;sport_id=11",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11795,7 +11772,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10581&amp;sport_id=12",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11813,7 +11790,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10248&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11831,7 +11808,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9922&amp;sport_id=6",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11849,7 +11826,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11867,7 +11844,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10075&amp;sport_id=18",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11885,7 +11862,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10153&amp;sport_id=17",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11903,7 +11880,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9939&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11921,7 +11898,7 @@
    "link": "",
    "from": "gtcc-edu-ical",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11939,7 +11916,7 @@
    "link": "",
    "from": "trumba-com-calendars-master-event-calendar-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11957,8 +11934,8 @@
    "link": "https://www.giblib.org/events/story-time-2027-02-16/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "elonphoenix-com-ical-vcal-10249-elonphoenix-com",
@@ -11975,7 +11952,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10249&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -11994,7 +11971,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-20T17:12:15",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7228",
@@ -12011,8 +11988,8 @@
    "link": "https://www.giblib.org/events/homeschool-2027-02-17/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "giblib-org-events-ics-ical-7257",
@@ -12029,8 +12006,8 @@
    "link": "https://www.giblib.org/events/room-reservation-3-2027-02-17/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "vpa-uncg-edu-tribe-117475",
@@ -12047,7 +12024,7 @@
    "link": "https://vpa.uncg.edu/single-event/coro-di-belle-voci-8/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12065,7 +12042,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10607&amp;sport_id=5",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12083,7 +12060,7 @@
    "link": "https://greensborocollegesports.com/sports/mens-basketball/schedule",
    "from": "greensborocollegesports-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12101,7 +12078,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10582&amp;sport_id=12",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12119,7 +12096,7 @@
    "link": "https://vpa.uncg.edu/single-event/symphony-orchestra-12/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12137,8 +12114,8 @@
    "link": "https://www.giblib.org/events/needlework-social-7/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "elonphoenix-com-jsonld-1f1d13414f02",
@@ -12155,7 +12132,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-20T17:07:12",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12173,7 +12150,7 @@
    "link": "https://vpa.uncg.edu/single-event/black-history-month-perfromance/",
    "from": "vpa-uncg-edu-tribe",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12191,8 +12168,8 @@
    "link": "https://www.giblib.org/events/charter-day-2027-02-18/",
    "from": "giblib-org-events-ics-ical",
    "firstSeen": "2026-12-20T17:16:23",
-   "lastChecked": "2026-12-22T11:57:02",
-   "status": "unconfirmed"
+   "lastChecked": "2026-12-23T11:44:03",
+   "status": "confirmed"
   },
   {
    "id": "elonphoenix-com-ical-vcal-10250-elonphoenix-com",
@@ -12209,7 +12186,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10250&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-21T07:43:09",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12227,7 +12204,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10154&amp;sport_id=17",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12245,7 +12222,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10251&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-21T07:43:09",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12263,7 +12240,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10191&amp;sport_id=1",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-21T12:21:20",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12281,7 +12258,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10685&amp;sport_id=1",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-21T07:43:09",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12299,7 +12276,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9940&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-21T07:43:09",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12318,7 +12295,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-21T07:43:09",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "uncg-10001237-1803065400-1803070800",
@@ -12336,7 +12313,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-21T07:43:09",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "elonphoenix-com-ical-vcal-10252-elonphoenix-com",
@@ -12353,7 +12330,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10252&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12371,7 +12348,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10299&amp;sport_id=10",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12389,7 +12366,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10253&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12407,7 +12384,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10130&amp;sport_id=32",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12425,7 +12402,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10155&amp;sport_id=17",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12443,7 +12420,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10829&amp;sport_id=11",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12461,7 +12438,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10192&amp;sport_id=1",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12479,7 +12456,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10686&amp;sport_id=1",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12497,7 +12474,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6424&amp;sport_id=25",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12515,7 +12492,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10830&amp;sport_id=11",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12533,7 +12510,7 @@
    "link": "https://elonphoenix.com/sports/mens-basketball/schedule",
    "from": "elonphoenix-com-jsonld",
    "firstSeen": "2026-12-22T11:57:02",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12552,7 +12529,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-22T11:57:02",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "elonphoenix-com-ical-vcal-10300-elonphoenix-com",
@@ -12569,7 +12546,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10300&amp;sport_id=10",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12587,7 +12564,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10254&amp;sport_id=11",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12605,7 +12582,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=10193&amp;sport_id=1",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12623,7 +12600,7 @@
    "link": "https://elonphoenix.com/calendar.aspx?game_id=9941&amp;sport_id=12",
    "from": "elonphoenix-com-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12641,7 +12618,7 @@
    "link": "https://greensborocollegesports.com/calendar.aspx?game_id=10687&amp;sport_id=1",
    "from": "greensborocollegesports-com-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12659,7 +12636,7 @@
    "link": "https://greensborohistory.org/event/meet-mr-lincoln/",
    "from": "greensborohistory-org-tribe",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12677,7 +12654,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6404&amp;sport_id=26",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   },
   {
@@ -12696,7 +12673,7 @@
    "from": "uncg",
    "firstSeen": "2026-12-23T09:50:55",
    "lastChecked": "2026-12-23T09:50:55",
-   "status": "confirmed"
+   "status": "unconfirmed"
   },
   {
    "id": "ncataggies-com-ical-vcal-6447-ncataggies-com",
@@ -12713,7 +12690,7 @@
    "link": "https://ncataggies.com/calendar.aspx?game_id=6447&amp;sport_id=31",
    "from": "ncataggies-com-ical",
    "firstSeen": "2026-12-23T09:50:55",
-   "lastChecked": "2026-12-23T09:50:55",
+   "lastChecked": "2026-12-23T11:44:03",
    "status": "confirmed"
   }
  ]

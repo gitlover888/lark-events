@@ -1,5 +1,53 @@
 [
  {
+  "at": "2026-12-23T11:43:23",
+  "saved": 102,
+  "sources": 7,
+  "failed": {
+   "floridarep-org-ical": "The read operation timed out"
+  },
+  "quality": {
+   "days": 14,
+   "eventsPerDay": 5.6,
+   "confirmedFreePerDay": 0.4,
+   "likelyFreePerDay": 0.0,
+   "freeTrialsPerDay": 0.1,
+   "octoberKinds": "16 of 34",
+   "octoberKindsMissing": [
+    "fencing",
+    "welding",
+    "woodworking",
+    "weaving or fiber arts",
+    "improv or comedy class",
+    "pickleball",
+    "table tennis",
+    "chess",
+    "book club",
+    "public speaking",
+    "lecture or talk",
+    "film screening",
+    "art opening or art night",
+    "tasting",
+    "choir or ensemble",
+    "author event",
+    "content or creative studio",
+    "volunteering"
+   ],
+   "kindsOfThings": 26,
+   "categories": 10,
+   "places": 36,
+   "pctKnownPrice": 22,
+   "pctKnownStartTime": 85,
+   "pctKnownAge": 3,
+   "pct21Plus": 0,
+   "pctMaybeNotPublic": 0,
+   "pctBeginnerFriendly": 15,
+   "pctUnconfirmed": 26,
+   "aiPicks": 51,
+   "aiPickFailureRate": 48
+  }
+ },
+ {
   "at": "2026-12-23T09:50:06",
   "saved": 102,
   "sources": 7,

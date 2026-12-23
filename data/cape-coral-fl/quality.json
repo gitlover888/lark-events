@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T09:50:06",
+ "at": "2026-12-23T11:43:23",
  "days": 14,
  "eventsPerDay": 5.6,
  "confirmedFreePerDay": 0.4,
@@ -35,7 +35,7 @@
  "pct21Plus": 0,
  "pctMaybeNotPublic": 0,
  "pctBeginnerFriendly": 15,
- "pctUnconfirmed": 24,
+ "pctUnconfirmed": 26,
  "aiPicks": 51,
  "aiPickFailureRate": 48
 }
