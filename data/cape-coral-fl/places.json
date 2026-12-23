@@ -1,0 +1,2441 @@
+[
+ {
+  "site": "capecoralmuseum.org",
+  "url": "https://capecoralmuseum.org/",
+  "name": "Cape Coral Historical Society Museum",
+  "kind": "tourism=museum",
+  "town": "Cape Coral",
+  "lat": 26.6406379,
+  "lon": -81.9592429
+ },
+ {
+  "site": "shellfactory.com",
+  "url": "https://www.shellfactory.com/",
+  "name": "Shell Factory Museum",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 26.705798,
+  "lon": -81.897226
+ },
+ {
+  "site": "holocaustmuseumswfl.org",
+  "url": "https://www.holocaustmuseumswfl.org/",
+  "name": "Holocaust Museum & Cohen Educational Center",
+  "kind": "tourism=museum",
+  "town": "Naples",
+  "lat": 26.290111,
+  "lon": -81.8003266
+ },
+ {
+  "site": "shmarinas.com",
+  "url": "https://shmarinas.com/locations/safe-harbor-burnt-store/",
+  "name": "Safe Harbor Burnt Store",
+  "kind": "amenity=restaurant",
+  "town": "Punta Gorda",
+  "lat": 26.7597796,
+  "lon": -82.0582086
+ },
+ {
+  "site": "thefishmongerrestaurant.com",
+  "url": "https://www.thefishmongerrestaurant.com",
+  "name": "Fishmonger Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4645086,
+  "lon": -81.9519509
+ },
+ {
+  "site": "bips.org",
+  "url": "https://www.bips.org/port-boca-grande-lighthouse",
+  "name": "Boca Grande Lighthouse",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 26.7173328,
+  "lon": -82.2608614
+ },
+ {
+  "site": "jetspizza.com",
+  "url": "https://www.jetspizza.com/stores/florida/estero/10011-estero-town-commons-pl/",
+  "name": "Jet's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4289377,
+  "lon": -81.7878524
+ },
+ {
+  "site": "connorsrestaurant.com",
+  "url": "http://www.connorsrestaurant.com/",
+  "name": "Connors Steak and Seafood",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.4894588,
+  "lon": -81.7878064
+ },
+ {
+  "site": "rrmsf.org",
+  "url": "https://rrmsf.org/",
+  "name": "Railroad Museum of South Florida",
+  "kind": "tourism=museum",
+  "town": "Fort Myers",
+  "lat": 26.528022,
+  "lon": -81.8768353
+ },
+ {
+  "site": "octagonwildlife.org",
+  "url": "https://www.octagonwildlife.org",
+  "name": "Octagon Wildlife Sanctuary",
+  "kind": "tourism=zoo",
+  "town": "",
+  "lat": 26.7864142,
+  "lon": -81.7672561
+ },
+ {
+  "site": "theimag.org",
+  "url": "https://theimag.org/",
+  "name": "Imaginarium Science Center",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 26.6401898,
+  "lon": -81.8588577
+ },
+ {
+  "site": "hutrestaurant.com",
+  "url": "http://www.hutrestaurant.com/",
+  "name": "hutrestaurant.com",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.6692241,
+  "lon": -81.7326836
+ },
+ {
+  "site": "cheddars.com",
+  "url": "https://www.cheddars.com/",
+  "name": "Cheddar's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4920987,
+  "lon": -81.7842541
+ },
+ {
+  "site": "longhornsteakhouse.com",
+  "url": "https://www.longhornsteakhouse.com/",
+  "name": "LongHorn Steakhouse",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.4922523,
+  "lon": -81.7851742
+ },
+ {
+  "site": "bubbleroomrestaurant.com",
+  "url": "https://www.bubbleroomrestaurant.com/",
+  "name": "The Bubble Room",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5222958,
+  "lon": -82.1895312
+ },
+ {
+  "site": "locations.wafflehouse.com",
+  "url": "https://locations.wafflehouse.com/puntagorda-fl-522/",
+  "name": "Waffle House",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.8961427,
+  "lon": -82.0074679
+ },
+ {
+  "site": "outbacksteakhouse.com",
+  "url": "https://www.outbacksteakhouse.com/Restaurant/Locations/FL/Ft.-Myers/Ft.Myers-GulfCoastTownCtr",
+  "name": "Outback Steakhouse",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4876221,
+  "lon": -81.7901522
+ },
+ {
+  "site": "indiasgrills.com",
+  "url": "https://indiasgrills.com/",
+  "name": "India's Grill",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5928624,
+  "lon": -81.8724915
+ },
+ {
+  "site": "greenhousesanibel.com",
+  "url": "http://www.greenhousesanibel.com/",
+  "name": "Greenhouse Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4360856,
+  "lon": -82.0763782
+ },
+ {
+  "site": "cheeburger.com",
+  "url": "https://www.cheeburger.com/",
+  "name": "Cheeburger Cheeburger",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4389019,
+  "lon": -82.0655204
+ },
+ {
+  "site": "starbucks.com",
+  "url": "https://www.starbucks.com/store-locator/store/7710/target-fort-myers-sw-2363-15880-san-carlos-blvd-fort-myers-fl-339083383-us",
+  "name": "Starbucks",
+  "kind": "amenity=cafe",
+  "town": "Fort Myers",
+  "lat": 26.5101013,
+  "lon": -81.9446317
+ },
+ {
+  "site": "docsbeachhouse.com",
+  "url": "https://docsbeachhouse.com/",
+  "name": "Doc's Beach House",
+  "kind": "amenity=restaurant",
+  "town": "Bonita Springs",
+  "lat": 26.3319126,
+  "lon": -81.8459177
+ },
+ {
+  "site": "pelicanbay.org",
+  "url": "https://pelicanbay.org/",
+  "name": "Marker 36",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2358721,
+  "lon": -81.8196855
+ },
+ {
+  "site": "sushithaitoo.com",
+  "url": "https://www.sushithaitoo.com/",
+  "name": "Sushi Thai Too",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2418868,
+  "lon": -81.7706951
+ },
+ {
+  "site": "theboathouseusa.com",
+  "url": "https://www.theboathouseusa.com/",
+  "name": "Boat House Tiki Bar and Grill",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5417202,
+  "lon": -81.950363
+ },
+ {
+  "site": "downtownhouseofpizza.com",
+  "url": "https://downtownhouseofpizza.com/",
+  "name": "Downtown Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6438978,
+  "lon": -81.8696971
+ },
+ {
+  "site": "firehousesportsgrill.com",
+  "url": "https://www.firehousesportsgrill.com/",
+  "name": "Firehouse Sports Grill",
+  "kind": "amenity=restaurant",
+  "town": "North Fort Myers",
+  "lat": 26.6596868,
+  "lon": -81.8841288
+ },
+ {
+  "site": "ribcity.com",
+  "url": "https://ribcity.com/",
+  "name": "Rib City",
+  "kind": "amenity=restaurant",
+  "town": "North Fort Myers",
+  "lat": 26.6602621,
+  "lon": -81.8846858
+ },
+ {
+  "site": "southernbilliards.net",
+  "url": "https://www.southernbilliards.net/",
+  "name": "Southern Billiards",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 26.6116802,
+  "lon": -81.9746091
+ },
+ {
+  "site": "potomacbeads.com",
+  "url": "https://www.potomacbeads.com/",
+  "name": "Potomac Bead Company",
+  "kind": "shop=craft",
+  "town": "Fort Myers",
+  "lat": 26.6443678,
+  "lon": -81.8694897
+ },
+ {
+  "site": "blusushi.com",
+  "url": "https://blusushi.com/",
+  "name": "Blu Sushi",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.644484,
+  "lon": -81.869266
+ },
+ {
+  "site": "thelodgefl.com",
+  "url": "https://www.thelodgefl.com/",
+  "name": "The Lodge",
+  "kind": "amenity=bar",
+  "town": "Fort Myers",
+  "lat": 26.6446263,
+  "lon": -81.8689921
+ },
+ {
+  "site": "soniyogaflorida.com",
+  "url": "http://www.soniyogaflorida.com/",
+  "name": "Soni Yoga",
+  "kind": "leisure=sports_centre",
+  "town": "Fort Myers",
+  "lat": 26.6445897,
+  "lon": -81.8686792
+ },
+ {
+  "site": "reverieandrock.com",
+  "url": "http://www.reverieandrock.com/",
+  "name": "Reverie and Rock Art Gallery",
+  "kind": "shop=art",
+  "town": "Fort Myers",
+  "lat": 26.6442751,
+  "lon": -81.8685009
+ },
+ {
+  "site": "fordsgarageusa.com",
+  "url": "https://fordsgarageusa.com/",
+  "name": "Ford's Garage",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6441563,
+  "lon": -81.8705536
+ },
+ {
+  "site": "mycitytavern.com",
+  "url": "https://mycitytavern.com/",
+  "name": "City Tavern",
+  "kind": "amenity=bar",
+  "town": "Fort Myers",
+  "lat": 26.6445023,
+  "lon": -81.8707984
+ },
+ {
+  "site": "caponescoalfiredpizza.com",
+  "url": "https://www.caponescoalfiredpizza.com/",
+  "name": "Capone's Coal Fired Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.644267,
+  "lon": -81.870314
+ },
+ {
+  "site": "artsforactgallery.com",
+  "url": "https://www.artsforactgallery.com/",
+  "name": "Arts For Act Gallery",
+  "kind": "shop=art",
+  "town": "Fort Myers",
+  "lat": 26.6447655,
+  "lon": -81.8693697
+ },
+ {
+  "site": "floridarep.org",
+  "url": "https://www.floridarep.org/",
+  "name": "Florida Repertory Theatre",
+  "kind": "amenity=theatre",
+  "town": "Fort Myers",
+  "lat": 26.64519,
+  "lon": -81.8693895
+ },
+ {
+  "site": "grandillusion.net",
+  "url": "https://www.grandillusion.net/",
+  "name": "Grand Illusion",
+  "kind": "shop=art",
+  "town": "Fort Myers",
+  "lat": 26.6459012,
+  "lon": -81.8674091
+ },
+ {
+  "site": "rumrunnersrestaurant.com",
+  "url": "http://rumrunnersrestaurant.com/",
+  "name": "Rumrunners waterfront restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5439572,
+  "lon": -82.0075044
+ },
+ {
+  "site": "marker92.com",
+  "url": "https://marker92.com/",
+  "name": "Marker 92 Waterfront Bar & Bistro",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5400551,
+  "lon": -81.9987377
+ },
+ {
+  "site": "ajilimonperuvianrestaurant.com",
+  "url": "https://www.ajilimonperuvianrestaurant.com/",
+  "name": "Aji Limon Peruvian Cuisine",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5649547,
+  "lon": -81.9574862
+ },
+ {
+  "site": "lobsterladyseafood.com",
+  "url": "https://www.lobsterladyseafood.com/",
+  "name": "Lobster Lady Seafood Market",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5633959,
+  "lon": -82.0093449
+ },
+ {
+  "site": "dukeofgermany.com",
+  "url": "http://www.dukeofgermany.com/",
+  "name": "Duke of Germany",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5802334,
+  "lon": -82.0073333
+ },
+ {
+  "site": "mariaspizzafl.com",
+  "url": "https://www.mariaspizzafl.com/",
+  "name": "Maria's Pizzeria & Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5652035,
+  "lon": -81.948907
+ },
+ {
+  "site": "siamhutcapecoral.com",
+  "url": "https://siamhutcapecoral.com/",
+  "name": "Siam Hut Thai Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5678764,
+  "lon": -81.9434043
+ },
+ {
+  "site": "monarcasrestaurant.com",
+  "url": "http://www.monarcasrestaurant.com/",
+  "name": "Monarca's",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5664943,
+  "lon": -81.9433157
+ },
+ {
+  "site": "sakuracapecoral.com",
+  "url": "http://sakuracapecoral.com/",
+  "name": "Sakura Japanese Steakhouse and Sushi Bar",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5958224,
+  "lon": -81.9420352
+ },
+ {
+  "site": "mistobarandgrill.net",
+  "url": "https://mistobarandgrill.net/",
+  "name": "Misto Bar & Grill",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.6468132,
+  "lon": -81.9402854
+ },
+ {
+  "site": "lovinghut.us",
+  "url": "https://lovinghut.us/capecoral/",
+  "name": "Loving Hut",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.6164562,
+  "lon": -81.9413636
+ },
+ {
+  "site": "sanibelislandcow.com",
+  "url": "https://sanibelislandcow.com/",
+  "name": "The Island Cow",
+  "kind": "amenity=restaurant",
+  "town": "Sanibel",
+  "lat": 26.437493,
+  "lon": -82.0715341
+ },
+ {
+  "site": "broadwaypalm.com",
+  "url": "https://www.broadwaypalm.com/",
+  "name": "Broadway Palm Dinner Theater",
+  "kind": "amenity=theatre",
+  "town": "",
+  "lat": 26.5953456,
+  "lon": -81.8879268
+ },
+ {
+  "site": "mcgregorspublichouse.com",
+  "url": "https://mcgregorspublichouse.com/",
+  "name": "McGregor's Public House",
+  "kind": "amenity=pub",
+  "town": "Fort Myers",
+  "lat": 26.5496094,
+  "lon": -81.8699393
+ },
+ {
+  "site": "buffalowildwings.com",
+  "url": "http://www.buffalowildwings.com/",
+  "name": "Buffalo Wild Wings",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6137862,
+  "lon": -81.8013533
+ },
+ {
+  "site": "rocknsushigateway.com",
+  "url": "https://www.rocknsushigateway.com/",
+  "name": "Rock'n Sushi",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5705224,
+  "lon": -81.7510892
+ },
+ {
+  "site": "zushizushi.com",
+  "url": "http://www.zushizushi.com/",
+  "name": "Zushi Sushi",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers Beach",
+  "lat": 26.4543315,
+  "lon": -81.9558376
+ },
+ {
+  "site": "houseofbrewz.com",
+  "url": "http://www.houseofbrewz.com/",
+  "name": "House of Brewz",
+  "kind": "amenity=pub",
+  "town": "Fort Myers Beach",
+  "lat": 26.4544708,
+  "lon": -81.9557545
+ },
+ {
+  "site": "thefishhouserestaurants.com",
+  "url": "https://www.thefishhouserestaurants.com/index.php/locations/fort-myers-beach",
+  "name": "Fish House Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers Beach",
+  "lat": 26.4550063,
+  "lon": -81.9550906
+ },
+ {
+  "site": "smokinoyster.com",
+  "url": "https://www.smokinoyster.com/",
+  "name": "Smokin Oyster Brewery",
+  "kind": "amenity=pub",
+  "town": "Fort Myers Beach",
+  "lat": 26.4551384,
+  "lon": -81.9550275
+ },
+ {
+  "site": "ilcielosanibel.com",
+  "url": "http://ilcielosanibel.com",
+  "name": "Il Cielo",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4448178,
+  "lon": -82.0468973
+ },
+ {
+  "site": "madhatterrestaurant.com",
+  "url": "http://madhatterrestaurant.com",
+  "name": "The Mad Hatter",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.48106,
+  "lon": -82.1808045
+ },
+ {
+  "site": "bennettsfreshroast.com",
+  "url": "https://www.bennettsfreshroast.com/",
+  "name": "Bennett's Fresh Roast",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6400123,
+  "lon": -81.8757333
+ },
+ {
+  "site": "pinchersusa.com",
+  "url": "https://www.pinchersusa.com/",
+  "name": "Pinchers",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6360575,
+  "lon": -81.8810102
+ },
+ {
+  "site": "hartandsoulcafe.business.site",
+  "url": "https://hartandsoulcafe.business.site/",
+  "name": "Hart & Soul Cafe",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.6193269,
+  "lon": -81.9412614
+ },
+ {
+  "site": "komoonthai.com",
+  "url": "https://komoonthai.com/",
+  "name": "Komoon Thai Sushi Ceviche",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.3310766,
+  "lon": -81.8104886
+ },
+ {
+  "site": "bjsrestaurants.com",
+  "url": "https://www.bjsrestaurants.com/locations/fl/fort-myers",
+  "name": "BJ's",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4921321,
+  "lon": -81.7896308
+ },
+ {
+  "site": "tresamigos106.com",
+  "url": "https://tresamigos106.com/",
+  "name": "Tres Amigos Taqueria",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5217677,
+  "lon": -81.8976393
+ },
+ {
+  "site": "elgauchoinca.com",
+  "url": "http://elgauchoinca.com",
+  "name": "El Gaucho Inca Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.6084483,
+  "lon": -81.8250713
+ },
+ {
+  "site": "reubenssmokehouse.com",
+  "url": "http://reubenssmokehouse.com",
+  "name": "Reuben's Smokehouse",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5723883,
+  "lon": -81.8725124
+ },
+ {
+  "site": "colleonis.com",
+  "url": "https://colleonis.com/",
+  "name": "Colleoni's Eatery & Bakery",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5576194,
+  "lon": -81.9096169
+ },
+ {
+  "site": "saltypapasshrimphouse.com",
+  "url": "https://saltypapasshrimphouse.com/",
+  "name": "Salty Papa's Shrimp",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5204064,
+  "lon": -81.9393218
+ },
+ {
+  "site": "peiwei.com",
+  "url": "https://www.peiwei.com/locations/florida/275-gulf-coast/",
+  "name": "Pei Wei",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.4935407,
+  "lon": -81.7854539
+ },
+ {
+  "site": "haneyscafefl.com",
+  "url": "https://www.haneyscafefl.com/",
+  "name": "Haney's Cafe",
+  "kind": "amenity=cafe",
+  "town": "Fort Myers",
+  "lat": 26.4792252,
+  "lon": -81.8363896
+ },
+ {
+  "site": "koreanafortmyers.com",
+  "url": "https://koreanafortmyers.com",
+  "name": "Koreana",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5456899,
+  "lon": -81.8823472
+ },
+ {
+  "site": "worldfamouscigarbar.com",
+  "url": "http://worldFamouscigarbar.com",
+  "name": "World Famous Cigar Bar",
+  "kind": "amenity=biergarten",
+  "town": "",
+  "lat": 26.5630582,
+  "lon": -81.9483705
+ },
+ {
+  "site": "grill.ionaeats.com",
+  "url": "https://grill.ionaeats.com",
+  "name": "McGregor Grill",
+  "kind": "amenity=pub",
+  "town": "Fort Myers",
+  "lat": 26.5126517,
+  "lon": -81.9491097
+ },
+ {
+  "site": "lamottasitalian.com",
+  "url": "https://www.lamottasitalian.com/",
+  "name": "Lamotta's Italian Restaurant and Pizzeria",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5139027,
+  "lon": -81.9448529
+ },
+ {
+  "site": "chinaexpress3fortmyers.com",
+  "url": "http://www.chinaexpress3fortmyers.com",
+  "name": "China Express III",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.4948747,
+  "lon": -81.9446893
+ },
+ {
+  "site": "sushithaiofnaples.com",
+  "url": "https://sushithaiofnaples.com/",
+  "name": "Sushi-Thai of Naples",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2653595,
+  "lon": -81.8022734
+ },
+ {
+  "site": "bubbasroadhouse.net",
+  "url": "https://bubbasroadhouse.net/",
+  "name": "Bubba’s Roadhouse Saloon",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.638019,
+  "lon": -82.0183375
+ },
+ {
+  "site": "lapoblanitadeli.com",
+  "url": "http://lapoblanitadeli.com",
+  "name": "La Poblanita Deli",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5657909,
+  "lon": -81.8713396
+ },
+ {
+  "site": "fredastaire.com",
+  "url": "https://www.fredastaire.com/ft-myers/",
+  "name": "Fred Astaire Dance Studio",
+  "kind": "leisure=dance",
+  "town": "Fort Myers",
+  "lat": 26.5351987,
+  "lon": -81.8702201
+ },
+ {
+  "site": "ninosbakery.us",
+  "url": "https://ninosbakery.us/",
+  "name": "Nino's Bakery",
+  "kind": "amenity=restaurant",
+  "town": "Punta Gorda",
+  "lat": 26.9104588,
+  "lon": -82.0390211
+ },
+ {
+  "site": "rivierabarandgrillpuntagorda.com",
+  "url": "https://rivierabarandgrillpuntagorda.com/",
+  "name": "Riviera Bar and Grill",
+  "kind": "amenity=restaurant",
+  "town": "Punta Gorda",
+  "lat": 26.8883089,
+  "lon": -82.0532548
+ },
+ {
+  "site": "coastaldayzbrewery.com",
+  "url": "https://coastaldayzbrewery.com/",
+  "name": "Coastal Dayz Brewery",
+  "kind": "amenity=pub",
+  "town": "Fort Myers",
+  "lat": 26.6372217,
+  "lon": -81.8765775
+ },
+ {
+  "site": "woodys.com",
+  "url": "https://woodys.com/locations/lehigh-acres/",
+  "name": "Woody's Bar-B-Q",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6190555,
+  "lon": -81.7653482
+ },
+ {
+  "site": "thehouseofridenature.com",
+  "url": "https://www.thehouseofridenature.com/",
+  "name": "The House of Ride Nature",
+  "kind": "amenity=cafe",
+  "town": "Fort Myers",
+  "lat": 26.644364,
+  "lon": -81.8650908
+ },
+ {
+  "site": "millennialbrewing.com",
+  "url": "https://www.millennialbrewing.com/",
+  "name": "Millennial Brewing Company",
+  "kind": "amenity=pub",
+  "town": "Fort Myers",
+  "lat": 26.642813,
+  "lon": -81.8645195
+ },
+ {
+  "site": "resturantenrico.com",
+  "url": "http://resturantenrico.com",
+  "name": "Ristorante Enrico",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.3476373,
+  "lon": -81.8051341
+ },
+ {
+  "site": "eatatbangkok.com",
+  "url": "https://www.eatatbangkok.com/",
+  "name": "Bangkok Thai Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5712318,
+  "lon": -81.8707616
+ },
+ {
+  "site": "surveycafedowntown.com",
+  "url": "https://www.surveycafedowntown.com/",
+  "name": "Survey Cafe",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 26.3413929,
+  "lon": -81.7782589
+ },
+ {
+  "site": "metrodiner.com",
+  "url": "https://metrodiner.com/locations/florida/cape-coral/",
+  "name": "Metro Diner",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5630313,
+  "lon": -81.9427165
+ },
+ {
+  "site": "turtleclubnaples.com",
+  "url": "https://www.turtleclubnaples.com",
+  "name": "The Turtle Club Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2550142,
+  "lon": -81.8234364
+ },
+ {
+  "site": "atableapart.com",
+  "url": "https://atableapart.com",
+  "name": "A Table Apart Global Cuisine",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.3301608,
+  "lon": -81.8235968
+ },
+ {
+  "site": "boathousegrill.net",
+  "url": "https://www.boathousegrill.net/",
+  "name": "Charley's Boat House Grill",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers Beach",
+  "lat": 26.4229871,
+  "lon": -81.9042724
+ },
+ {
+  "site": "floridacommunity.com",
+  "url": "https://floridacommunity.com/",
+  "name": "Southwest Florida Community Foundation",
+  "kind": "amenity=community_centre",
+  "town": "Fort Myers",
+  "lat": 26.640044,
+  "lon": -81.8661146
+ },
+ {
+  "site": "old41.com",
+  "url": "https://old41.com/",
+  "name": "Old 41 Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Bonita Springs",
+  "lat": 26.3719112,
+  "lon": -81.8014329
+ },
+ {
+  "site": "thaiudoncafe.com",
+  "url": "https://thaiudoncafe.com",
+  "name": "Thai Udon Café",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2714159,
+  "lon": -81.7188032
+ },
+ {
+  "site": "felipestaqueria.com",
+  "url": "https://www.felipestaqueria.com/locations/florida/north-naples/",
+  "name": "Felipe's Mexican Taqueria",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2704989,
+  "lon": -81.7200438
+ },
+ {
+  "site": "brooksburgers.com",
+  "url": "https://brooksburgers.com",
+  "name": "Brooks Grill & Tavern",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2707521,
+  "lon": -81.7194345
+ },
+ {
+  "site": "10twentyfive.net",
+  "url": "https://www.10twentyfive.net/",
+  "name": "10 Twenty Five",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6436879,
+  "lon": -81.8701379
+ },
+ {
+  "site": "southcapediner.com",
+  "url": "https://www.southcapediner.com/",
+  "name": "South Cape Diner & Breakfast Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5630223,
+  "lon": -81.9492444
+ },
+ {
+  "site": "no3beerbar.com",
+  "url": "https://www.no3beerbar.com/",
+  "name": "No. 3 Craft Beer Bar",
+  "kind": "amenity=pub",
+  "town": "Cape Coral",
+  "lat": 26.5629414,
+  "lon": -81.9480341
+ },
+ {
+  "site": "ralphsplaceofcapecoral.com",
+  "url": "https://ralphsplaceofcapecoral.com",
+  "name": "Ralph's Place",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5630877,
+  "lon": -81.9485011
+ },
+ {
+  "site": "moms-restaurant-fortmyersbeach.com",
+  "url": "https://www.moms-restaurant-fortmyersbeach.com/",
+  "name": "Mom's Home Cooking",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5630757,
+  "lon": -81.9488092
+ },
+ {
+  "site": "bostonbeergardennaples.net",
+  "url": "https://www.bostonbeergardennaples.net/",
+  "name": "Boston Beer Garden",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2707108,
+  "lon": -81.7718644
+ },
+ {
+  "site": "johnnymalloysflorida.com",
+  "url": "https://www.johnnymalloysflorida.com",
+  "name": "Johnny Malloy's Sports Pub",
+  "kind": "amenity=restaurant",
+  "town": "Bonita Springs",
+  "lat": 26.3305829,
+  "lon": -81.7801224
+ },
+ {
+  "site": "diamondbilliardsfl.com",
+  "url": "https://diamondbilliardsfl.com/",
+  "name": "Diamond Billards Sports Bar and Grill",
+  "kind": "amenity=bar",
+  "town": "Cape Coral",
+  "lat": 26.6393694,
+  "lon": -82.0021206
+ },
+ {
+  "site": "dantescoalfiredpizza.com",
+  "url": "https://www.dantescoalfiredpizza.com/",
+  "name": "Dante's Coal Fired Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.6416285,
+  "lon": -81.996711
+ },
+ {
+  "site": "fmbrew.com",
+  "url": "https://www.fmbrew.com/",
+  "name": "Fort Myers Brewing Co.",
+  "kind": "craft=brewery",
+  "town": "Fort Myers",
+  "lat": 26.5616793,
+  "lon": -81.7429849
+ },
+ {
+  "site": "orderalvacountrydiner.com",
+  "url": "https://www.orderalvacountrydiner.com",
+  "name": "Alva Country Diner",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.7084411,
+  "lon": -81.6112966
+ },
+ {
+  "site": "corksoakers.net",
+  "url": "https://www.corksoakers.net/",
+  "name": "Cork Soakers Deck & Wine Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5638991,
+  "lon": -81.9561985
+ },
+ {
+  "site": "pennyscoffeebar.com",
+  "url": "https://www.pennyscoffeebar.com/",
+  "name": "Penny's Coffee Bar",
+  "kind": "amenity=cafe",
+  "town": "Cape Coral",
+  "lat": 26.5633924,
+  "lon": -81.9505537
+ },
+ {
+  "site": "narrativecoffeeroasters.com",
+  "url": "https://narrativecoffeeroasters.com/",
+  "name": "Narrative Coffee Roasters",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 26.2536169,
+  "lon": -81.7990505
+ },
+ {
+  "site": "loosecaboose.biz",
+  "url": "https://www.loosecaboose.biz/home",
+  "name": "Loose Caboose Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Boca Grande",
+  "lat": 26.7508388,
+  "lon": -82.2617466
+ },
+ {
+  "site": "temptationbocagrande.com",
+  "url": "http://www.temptationbocagrande.com/",
+  "name": "Temptation Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "33921",
+  "lat": 26.749867,
+  "lon": -82.2615921
+ },
+ {
+  "site": "cafeyou2.wordpress.com",
+  "url": "https://cafeyou2.wordpress.com",
+  "name": "Cafe YOU",
+  "kind": "amenity=cafe",
+  "town": "Cape Coral",
+  "lat": 26.6342268,
+  "lon": -81.9431627
+ },
+ {
+  "site": "leecountyarchers.com",
+  "url": "https://leecountyarchers.com/",
+  "name": "Lee County Archers",
+  "kind": "club=sport",
+  "town": "North Fort Myers",
+  "lat": 26.7493873,
+  "lon": -81.8198558
+ },
+ {
+  "site": "crazydingobrewing.com",
+  "url": "https://www.crazydingobrewing.com/",
+  "name": "Crazy Dingo Brewing Co.",
+  "kind": "craft=brewery",
+  "town": "Fort Myers",
+  "lat": 26.568004,
+  "lon": -81.8139551
+ },
+ {
+  "site": "mxuma.net",
+  "url": "https://mxuma.net/",
+  "name": "M'Xuma Mexican Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.7739729,
+  "lon": -81.7572177
+ },
+ {
+  "site": "restaurantlabamba.com",
+  "url": "https://restaurantlabamba.com",
+  "name": "Tortilleria Y Taqueria La Bamba",
+  "kind": "amenity=restaurant",
+  "town": "North Fort Myers",
+  "lat": 26.6683093,
+  "lon": -81.8802392
+ },
+ {
+  "site": "locations.michaels.com",
+  "url": "https://locations.michaels.com/fl/fort-myers/5110",
+  "name": "Michaels",
+  "kind": "shop=craft",
+  "town": "Fort Myers",
+  "lat": 26.5416417,
+  "lon": -81.8699424
+ },
+ {
+  "site": "schnitzelhouse.net",
+  "url": "https://www.schnitzelhouse.net",
+  "name": "Schnitzel House",
+  "kind": "amenity=restaurant",
+  "town": "Ft. Myers Beach",
+  "lat": 26.4896526,
+  "lon": -81.9446521
+ },
+ {
+  "site": "bellaterraestero.com",
+  "url": "https://bellaterraestero.com/",
+  "name": "Bella Terra",
+  "kind": "amenity=community_centre",
+  "town": "Estero",
+  "lat": 26.4491482,
+  "lon": -81.7303157
+ },
+ {
+  "site": "fishtalemarina.com",
+  "url": "https://www.fishtalemarina.com/",
+  "name": "Estero Bay Express II",
+  "kind": "tourism=attraction",
+  "town": "",
+  "lat": 26.4133944,
+  "lon": -81.898057
+ },
+ {
+  "site": "tribbyartscenter.com",
+  "url": "https://www.tribbyartscenter.com/dining/",
+  "name": "Tribby Café;Overlook Gallery",
+  "kind": "amenity=cafe",
+  "town": "Fort Myers",
+  "lat": 26.5050254,
+  "lon": -81.9835813
+ },
+ {
+  "site": "shellpoint.org",
+  "url": "https://www.shellpoint.org/dining/",
+  "name": "Blend",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5056742,
+  "lon": -81.9874032
+ },
+ {
+  "site": "presoteaus.com",
+  "url": "https://www.presoteaus.com/",
+  "name": "Presotea",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 26.6159774,
+  "lon": -81.7995868
+ },
+ {
+  "site": "theaxelodge.com",
+  "url": "https://www.theaxelodge.com",
+  "name": "The Axe Lodge",
+  "kind": "leisure=sports_centre",
+  "town": "Naples",
+  "lat": 26.2454649,
+  "lon": -81.7698555
+ },
+ {
+  "site": "bluemoonpizza.com",
+  "url": "https://www.bluemoonpizza.com",
+  "name": "Blue Moon Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5557679,
+  "lon": -81.8785648
+ },
+ {
+  "site": "oxbowfortmyers.com",
+  "url": "https://www.oxbowfortmyers.com",
+  "name": "Oxbow",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.6468225,
+  "lon": -81.8713098
+ },
+ {
+  "site": "captainhookssushi.com",
+  "url": "https://captainhookssushi.com/",
+  "name": "Captain Hook Sushi",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.6031541,
+  "lon": -81.9750568
+ },
+ {
+  "site": "caloosasoundamp.com",
+  "url": "https://caloosasoundamp.com/",
+  "name": "Caloosa Sound Amphitheater",
+  "kind": "amenity=theatre",
+  "town": "Fort Myers",
+  "lat": 26.6453792,
+  "lon": -81.8728662
+ },
+ {
+  "site": "4freedompractice.com",
+  "url": "https://4freedompractice.com",
+  "name": "Freedom Practice Learning Center",
+  "kind": "amenity=conference_centre",
+  "town": "Fort Myers",
+  "lat": 26.5832705,
+  "lon": -81.8806508
+ },
+ {
+  "site": "sunflowercafefl.com",
+  "url": "https://www.sunflowercafefl.com/",
+  "name": "Sunflower Cafe",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers Beach",
+  "lat": 26.4935085,
+  "lon": -81.9428709
+ },
+ {
+  "site": "leonispizza.com",
+  "url": "https://leonispizza.com/",
+  "name": "Leonis Pizzeria Bonita",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.3302459,
+  "lon": -81.8206045
+ },
+ {
+  "site": "bigenergycafe.com",
+  "url": "https://bigenergycafe.com/",
+  "name": "bigenergycafe.com",
+  "kind": "amenity=cafe",
+  "town": "Fort Myers",
+  "lat": 26.5217031,
+  "lon": -81.8964159
+ },
+ {
+  "site": "3pepperburrito.com",
+  "url": "https://www.3pepperburrito.com/",
+  "name": "3 Pepper Burrito Co.",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5454521,
+  "lon": -81.841959
+ },
+ {
+  "site": "nypizzafortmyers.com",
+  "url": "https://www.nypizzafortmyers.com/",
+  "name": "Tony's N.Y. Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5454515,
+  "lon": -81.8426441
+ },
+ {
+  "site": "gomeztennisacademy.com",
+  "url": "https://www.gomeztennisacademy.com/",
+  "name": "Gomez Tennis Academy",
+  "kind": "club=sport",
+  "town": "Naples",
+  "lat": 26.2905916,
+  "lon": -81.7929242
+ },
+ {
+  "site": "eaglesnesteats.com",
+  "url": "https://www.eaglesnesteats.com",
+  "name": "The Eagle's Nest",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.6195797,
+  "lon": -82.1195622
+ },
+ {
+  "site": "bonehookbrewing.com",
+  "url": "https://bonehookbrewing.com",
+  "name": "Bone Hook Brewing Company",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2717211,
+  "lon": -81.7892015
+ },
+ {
+  "site": "skilletsrestaurants.com",
+  "url": "https://skilletsrestaurants.com/",
+  "name": "Skillets",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.3317113,
+  "lon": -81.7989546
+ },
+ {
+  "site": "keiseruniversity.edu",
+  "url": "https://www.keiseruniversity.edu/",
+  "name": "Keiser University",
+  "kind": "amenity=university",
+  "town": "",
+  "lat": 26.6290233,
+  "lon": -81.8036556
+ },
+ {
+  "site": "researchguides.fsw.edu",
+  "url": "https://researchguides.fsw.edu/Home",
+  "name": "Rush Library (Bldg J)",
+  "kind": "amenity=library",
+  "town": "",
+  "lat": 26.5523462,
+  "lon": -81.8871187
+ },
+ {
+  "site": "leegov.com",
+  "url": "https://www.leegov.com/library/branches/cv",
+  "name": "Captiva Memorial Library",
+  "kind": "amenity=library",
+  "town": "Captiva",
+  "lat": 26.5200356,
+  "lon": -82.1917718
+ },
+ {
+  "site": "jayssmokinbbqfl.com",
+  "url": "https://jayssmokinbbqfl.com",
+  "name": "Jay's Smokin' BBQ",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.8835248,
+  "lon": -82.0178449
+ },
+ {
+  "site": "buzzslighthouse.com",
+  "url": "https://www.buzzslighthouse.com/",
+  "name": "Buzz's Lighthouse Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.2550973,
+  "lon": -81.8223075
+ },
+ {
+  "site": "ceremonybrewing.com",
+  "url": "https://www.ceremonybrewing.com/",
+  "name": "Ceremony Brewing",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 26.3334582,
+  "lon": -81.7794033
+ },
+ {
+  "site": "bartulia.com",
+  "url": "https://www.bartulia.com/",
+  "name": "Bar Tulia",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.2527934,
+  "lon": -81.7977076
+ },
+ {
+  "site": "tap42.com",
+  "url": "https://tap42.com/locations/naples/",
+  "name": "Tap 42",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 26.252635,
+  "lon": -81.7976575
+ },
+ {
+  "site": "experiencethepub.com",
+  "url": "https://experiencethepub.com/naples/",
+  "name": "The Pub",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 26.2525156,
+  "lon": -81.7974659
+ },
+ {
+  "site": "puravidamiami.com",
+  "url": "https://www.puravidamiami.com/",
+  "name": "Pure Vida",
+  "kind": "amenity=cafe",
+  "town": "Naples",
+  "lat": 26.2524486,
+  "lon": -81.7971823
+ },
+ {
+  "site": "roccostacos.com",
+  "url": "https://www.roccostacos.com/",
+  "name": "Rocco's Tacos & Tequila Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.2529949,
+  "lon": -81.797438
+ },
+ {
+  "site": "thehamptonsocial.com",
+  "url": "https://www.thehamptonsocial.com/naples",
+  "name": "The Hampton Social",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2529112,
+  "lon": -81.7995944
+ },
+ {
+  "site": "the239naples.com",
+  "url": "https://the239naples.com/",
+  "name": "The 239 Naples",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.2534556,
+  "lon": -81.7993061
+ },
+ {
+  "site": "cavolounge.com",
+  "url": "https://cavolounge.com/",
+  "name": "Cavo Lounge",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.2532465,
+  "lon": -81.7993821
+ },
+ {
+  "site": "waxins.com",
+  "url": "https://www.waxins.com/",
+  "name": "Waxin's Restaurant & Bar",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2532027,
+  "lon": -81.7990524
+ },
+ {
+  "site": "mytaberna.com",
+  "url": "https://www.mytaberna.com/",
+  "name": "Taberna Burntwood",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2532646,
+  "lon": -81.798798
+ },
+ {
+  "site": "violinaples.com",
+  "url": "https://www.violinaples.com/",
+  "name": "Violí Naples",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2531844,
+  "lon": -81.7986575
+ },
+ {
+  "site": "oldvines.net",
+  "url": "https://oldvines.net/mercato",
+  "name": "Old Vines Naples",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.2542353,
+  "lon": -81.7995068
+ },
+ {
+  "site": "bluemartini.com",
+  "url": "https://www.bluemartini.com/",
+  "name": "Blue Martini Lounge",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 26.2530184,
+  "lon": -81.7994497
+ },
+ {
+  "site": "noodlesaigon.com",
+  "url": "https://noodlesaigon.com/",
+  "name": "Noodle Saigon Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2928924,
+  "lon": -81.8011577
+ },
+ {
+  "site": "uyeesushi.com",
+  "url": "https://www.uyeesushi.com/",
+  "name": "U-Yee Sushi & Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.7748806,
+  "lon": -81.7586142
+ },
+ {
+  "site": "seasons52.com",
+  "url": "https://www.seasons52.com/locations/fl/naples/naples/4519",
+  "name": "Seasons 52",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2517275,
+  "lon": -81.8004709
+ },
+ {
+  "site": "thebeelinebar.com",
+  "url": "https://www.thebeelinebar.com/",
+  "name": "Beeline",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 26.2535031,
+  "lon": -81.7982426
+ },
+ {
+  "site": "fasttraxent.com",
+  "url": "https://fasttraxent.com",
+  "name": "FastTrax",
+  "kind": "leisure=sports_centre",
+  "town": "Fort Myers",
+  "lat": 26.5357507,
+  "lon": -81.7867214
+ },
+ {
+  "site": "paragontheaters.com",
+  "url": "https://www.paragontheaters.com/",
+  "name": "Paragon Theaters",
+  "kind": "amenity=cinema",
+  "town": "Naples",
+  "lat": 26.2522648,
+  "lon": -81.8050119
+ },
+ {
+  "site": "mykababspot.com",
+  "url": "https://mykababspot.com/",
+  "name": "Kabab Spot",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5908669,
+  "lon": -81.8713635
+ },
+ {
+  "site": "lakehousedining.com",
+  "url": "https://www.lakehousedining.com/",
+  "name": "The Lakehouse Kitchen & Bar",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.7841175,
+  "lon": -81.7473429
+ },
+ {
+  "site": "yummy33982.com",
+  "url": "https://www.yummy33982.com/",
+  "name": "Yummy Express",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.775717,
+  "lon": -81.7569859
+ },
+ {
+  "site": "gopita.com",
+  "url": "https://www.gopita.com",
+  "name": "Go Pita",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5559268,
+  "lon": -81.8969127
+ },
+ {
+  "site": "nncountryclub.com",
+  "url": "https://nncountryclub.com/",
+  "name": "North Naples Country Club",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2632181,
+  "lon": -81.8017809
+ },
+ {
+  "site": "oarandiron.com",
+  "url": "https://www.oarandiron.com/",
+  "name": "Oar & Iron",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.7775812,
+  "lon": -81.7572488
+ },
+ {
+  "site": "parmesanpetes.com",
+  "url": "https://www.parmesanpetes.com/",
+  "name": "Parmesan Pete's Italian Kitchen",
+  "kind": "amenity=restaurant",
+  "town": "Naples",
+  "lat": 26.2416865,
+  "lon": -81.7706883
+ },
+ {
+  "site": "pizzadlux.com",
+  "url": "https://www.pizzadlux.com",
+  "name": "Pizza D-LUX",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5452703,
+  "lon": -81.8450309
+ },
+ {
+  "site": "shiftcoffeebar.com",
+  "url": "https://www.shiftcoffeebar.com/",
+  "name": "Shift Coffee Bar",
+  "kind": "amenity=cafe",
+  "town": "Fort Myers",
+  "lat": 26.6366788,
+  "lon": -81.8782953
+ },
+ {
+  "site": "patiocafenaples.com",
+  "url": "https://patiocafenaples.com/",
+  "name": "Patio Cafe",
+  "kind": "amenity=cafe",
+  "town": "Naples",
+  "lat": 26.2689841,
+  "lon": -81.8019416
+ },
+ {
+  "site": "sugarshackdowntown.com",
+  "url": "https://www.sugarshackdowntown.com/",
+  "name": "Sugarshack Downtown",
+  "kind": "amenity=pub",
+  "town": "Bonita Springs",
+  "lat": 26.3392696,
+  "lon": -81.7787518
+ },
+ {
+  "site": "laplayaresort.com",
+  "url": "https://www.laplayaresort.com/naples-baleen-restaurant/",
+  "name": "Baleen",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.2608585,
+  "lon": -81.8241962
+ },
+ {
+  "site": "www",
+  "url": "https://www/naplesparkareaassociation.org/",
+  "name": "Naples Park Area Association",
+  "kind": "club=yes",
+  "town": "",
+  "lat": 26.2654066,
+  "lon": -81.8112872
+ },
+ {
+  "site": "fiddlestickscafe.com",
+  "url": "http://fiddlestickscafe.com/",
+  "name": "Fiddlesticks Cafe",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5438663,
+  "lon": -81.8046495
+ },
+ {
+  "site": "ritzcarlton.com",
+  "url": "https://www.ritzcarlton.com/en/hotels/rswrz-the-ritz-carlton-naples/dining/",
+  "name": "Gumbo Limbo",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.2516341,
+  "lon": -81.8225837
+ },
+ {
+  "site": "library.fgcu.edu",
+  "url": "https://library.fgcu.edu/",
+  "name": "library.fgcu.edu",
+  "kind": "amenity=library",
+  "town": "",
+  "lat": 26.4633241,
+  "lon": -81.7720513
+ },
+ {
+  "site": "floridastateparks.org",
+  "url": "https://www.floridastateparks.org/parks-and-trails/delnor-wiggins-pass-state-park",
+  "name": "Delnor-Wiggins Pass State Park",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 26.2806866,
+  "lon": -81.8279012
+ },
+ {
+  "site": "collierparks.com",
+  "url": "https://www.collierparks.com/collier_park/veterans-community-park/",
+  "name": "Veterans Community Park",
+  "kind": "leisure=park",
+  "town": "Naples",
+  "lat": 26.2670004,
+  "lon": -81.7839172
+ },
+ {
+  "site": "fgcu.edu",
+  "url": "https://www.fgcu.edu/",
+  "name": "Florida Gulf Coast University",
+  "kind": "amenity=university",
+  "town": "Fort Myers",
+  "lat": 26.4640639,
+  "lon": -81.7736158
+ },
+ {
+  "site": "leeparks.org",
+  "url": "http://www.leeparks.org/facility-info/facility-details.cfm?Project_Num=0111",
+  "name": "Bowditch Point Park",
+  "kind": "leisure=park",
+  "town": "Fort Myers Beach",
+  "lat": 26.4637166,
+  "lon": -81.9667521
+ },
+ {
+  "site": "thebutterflyestates.com",
+  "url": "https://www.thebutterflyestates.com/",
+  "name": "The Florida Native Butterfly Society",
+  "kind": "tourism=attraction",
+  "town": "Fort Myers",
+  "lat": 26.642532,
+  "lon": -81.8628668
+ },
+ {
+  "site": "gardnersparkteahouse.com",
+  "url": "http://www.gardnersparkteahouse.com",
+  "name": "Gardner's Park Tea House",
+  "kind": "amenity=cafe",
+  "town": "Fort Myers",
+  "lat": 26.6426011,
+  "lon": -81.8630606
+ },
+ {
+  "site": "melsdiners.com",
+  "url": "https://www.melsdiners.com/",
+  "name": "Mels Diner",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5904928,
+  "lon": -81.8725124
+ },
+ {
+  "site": "restaurants.applebees.com",
+  "url": "https://restaurants.applebees.com/en-us/fl/ft-myers/8043-dani-drive-99036",
+  "name": "Applebee's",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6110397,
+  "lon": -81.8104579
+ },
+ {
+  "site": "muckyduck.com",
+  "url": "https://www.muckyduck.com/",
+  "name": "The Mucky Duck",
+  "kind": "amenity=pub",
+  "town": "Captiva",
+  "lat": 26.5224131,
+  "lon": -82.193014
+ },
+ {
+  "site": "bbmannpah.com",
+  "url": "https://www.bbmannpah.com/",
+  "name": "Barbara B Mann Performing Arts Hall",
+  "kind": "amenity=theatre",
+  "town": "Fort Myers",
+  "lat": 26.5512041,
+  "lon": -81.8873535
+ },
+ {
+  "site": "southbeachbarandgrille.com",
+  "url": "https://www.southbeachbarandgrille.com/",
+  "name": "South Beach Bar and Grill",
+  "kind": "amenity=restaurant",
+  "town": "Boca Grande",
+  "lat": 26.7214775,
+  "lon": -82.2632241
+ },
+ {
+  "site": "whiskeypark-naples.com",
+  "url": "https://www.whiskeypark-naples.com/",
+  "name": "Buckingham Blues Bar",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 26.662767,
+  "lon": -81.7312772
+ },
+ {
+  "site": "luminaryhotel.com",
+  "url": "https://www.luminaryhotel.com/gather/caloosa-sound-convention-center/",
+  "name": "Calossa Sound Convention Center",
+  "kind": "amenity=community_centre",
+  "town": "",
+  "lat": 26.6447035,
+  "lon": -81.8718478
+ },
+ {
+  "site": "pradostadium12.com",
+  "url": "https://www.pradostadium12.com/",
+  "name": "Prado Theatres",
+  "kind": "amenity=cinema",
+  "town": "",
+  "lat": 26.3714751,
+  "lon": -81.8052998
+ },
+ {
+  "site": "smugglersgolf.com",
+  "url": "https://www.smugglersgolf.com/ft-myers.aspx",
+  "name": "Smugglers Cove",
+  "kind": "leisure=miniature_golf",
+  "town": "",
+  "lat": 26.4875002,
+  "lon": -81.9436909
+ },
+ {
+  "site": "mysanibel.com",
+  "url": "https://www.mysanibel.com/Departments/Community-Services-Department/Public-Works-Including-Utility-and-Parks-Maintenance/Parks-Public-Beaches/Public-Beach-Information",
+  "name": "Lighthouse Beach Park",
+  "kind": "leisure=park",
+  "town": "Sanibel",
+  "lat": 26.4522948,
+  "lon": -82.0157473
+ },
+ {
+  "site": "wondergardens.org",
+  "url": "https://wondergardens.org/",
+  "name": "Everglades Wonder Gardens",
+  "kind": "tourism=attraction",
+  "town": "",
+  "lat": 26.3432915,
+  "lon": -81.779599
+ },
+ {
+  "site": "burroughshome.com",
+  "url": "https://burroughshome.com/",
+  "name": "Burroughs Home and Gardens",
+  "kind": "amenity=historic_site",
+  "town": "",
+  "lat": 26.6472308,
+  "lon": -81.866044
+ },
+ {
+  "site": "leeciviccenter.com",
+  "url": "http://www.leeciviccenter.com/",
+  "name": "Lee County Civic Center Campus",
+  "kind": "tourism=attraction",
+  "town": "Fort Myers",
+  "lat": 26.7222925,
+  "lon": -81.7651145
+ },
+ {
+  "site": "capecoral.net",
+  "url": "http://www.capecoral.net/ParksRecreation/ParksFacilities/ParkMap/SeahawkPark/tabid/850/Default.aspx",
+  "name": "Seahawk Park",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 26.7051635,
+  "lon": -81.9961971
+ },
+ {
+  "site": "cityftmyers.com",
+  "url": "https://www.cityftmyers.com/Recreation/Info/ArtMID/961/ArticleID/238/About-Parks--Beautification.aspx",
+  "name": "Vivas Palm Park",
+  "kind": "leisure=park",
+  "town": "Fort Myers",
+  "lat": 26.6467061,
+  "lon": -81.8685851
+ },
+ {
+  "site": "shellmuseum.org",
+  "url": "https://www.shellmuseum.org/",
+  "name": "The Bailey-Matthews Shell Museum",
+  "kind": "tourism=museum",
+  "town": "",
+  "lat": 26.4381465,
+  "lon": -82.092708
+ },
+ {
+  "site": "lazyflamingo.com",
+  "url": "https://www.lazyflamingo.com/",
+  "name": "Lazy Flamingo",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.446656,
+  "lon": -82.0412964
+ },
+ {
+  "site": "locations.dennys.com",
+  "url": "https://locations.dennys.com/fl/fort-myers/246424",
+  "name": "Denny's",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5477469,
+  "lon": -81.8004722
+ },
+ {
+  "site": "fdc.myflorida.com",
+  "url": "https://www.fdc.myflorida.com/ci/510.html",
+  "name": "Charlotte Correctional Institution Library",
+  "kind": "amenity=library",
+  "town": "",
+  "lat": 26.8035122,
+  "lon": -81.9039954
+ },
+ {
+  "site": "olivegarden.com",
+  "url": "http://www.olivegarden.com/",
+  "name": "Olive Garden",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.4922609,
+  "lon": -81.7858897
+ },
+ {
+  "site": "threefishermenseafood.com",
+  "url": "https://www.threefishermenseafood.com/",
+  "name": "Three Fishermen",
+  "kind": "amenity=restaurant",
+  "town": "North Fort Myers",
+  "lat": 26.6580546,
+  "lon": -81.884306
+ },
+ {
+  "site": "space39artbar.com",
+  "url": "http://space39artbar.com/",
+  "name": "Space39 Art Bar & Lounge",
+  "kind": "amenity=bar",
+  "town": "Fort Myers",
+  "lat": 26.643853,
+  "lon": -81.8701922
+ },
+ {
+  "site": "417southernspeedway.com",
+  "url": "http://www.417southernspeedway.com/",
+  "name": "4-17 Southern Speedway and Events",
+  "kind": "leisure=sports_centre",
+  "town": "Punta Gorda",
+  "lat": 26.9085026,
+  "lon": -82.0000749
+ },
+ {
+  "site": "lazysprings.com",
+  "url": "http://www.lazysprings.com/",
+  "name": "Lazy Springs Recreation Park",
+  "kind": "leisure=park",
+  "town": "Felda",
+  "lat": 26.5217009,
+  "lon": -81.5573799
+ },
+ {
+  "site": "texasroadhouse.com",
+  "url": "https://www.texasroadhouse.com/",
+  "name": "Texas Roadhouse",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6065397,
+  "lon": -81.8103893
+ },
+ {
+  "site": "firestonefl.com",
+  "url": "https://www.firestonefl.com/",
+  "name": "The Firestone",
+  "kind": "amenity=bar",
+  "town": "Fort Myers",
+  "lat": 26.6447232,
+  "lon": -81.8703476
+ },
+ {
+  "site": "sbdac.com",
+  "url": "https://www.sbdac.com/",
+  "name": "Sydney & Berne Davis Art Center",
+  "kind": "amenity=arts_centre",
+  "town": "Fort Myers",
+  "lat": 26.6453885,
+  "lon": -81.8685434
+ },
+ {
+  "site": "locations.pizzahut.com",
+  "url": "https://locations.pizzahut.com/fl/cape-coral/2311-santa-barbara-blvd",
+  "name": "Pizza Hut",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.6088312,
+  "lon": -81.9735927
+ },
+ {
+  "site": "joescrabshack.com",
+  "url": "https://www.joescrabshack.com/",
+  "name": "Joe's Crab Shack",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6418868,
+  "lon": -81.8751941
+ },
+ {
+  "site": "swflmuseumofhistory.com",
+  "url": "https://swflmuseumofhistory.com/",
+  "name": "City of Fort Myers Southwest Florida Museum of History",
+  "kind": "tourism=museum",
+  "town": "Fort Myers",
+  "lat": 26.6399971,
+  "lon": -81.8660677
+ },
+ {
+  "site": "carrabbas.com",
+  "url": "https://www.carrabbas.com/locations/fl/cape-coral",
+  "name": "Carrabba's Italian Grill",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.6430321,
+  "lon": -81.9939168
+ },
+ {
+  "site": "corkscrew.audubon.org",
+  "url": "https://corkscrew.audubon.org/",
+  "name": "Audubon Corkscrew Swamp Sanctuary",
+  "kind": "tourism=attraction",
+  "town": "Naples",
+  "lat": 26.3755601,
+  "lon": -81.604219
+ },
+ {
+  "site": "brunosofbrooklyn.com",
+  "url": "https://www.brunosofbrooklyn.com/",
+  "name": "Bruno's of Brooklyn",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6417059,
+  "lon": -81.8697618
+ },
+ {
+  "site": "verandarestaurant.com",
+  "url": "https://www.verandarestaurant.com",
+  "name": "The Veranda",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.6417068,
+  "lon": -81.8694873
+ },
+ {
+  "site": "calusanature.org",
+  "url": "https://www.calusanature.org/",
+  "name": "Calusa Nature Center and Planetarium",
+  "kind": "leisure=nature_reserve",
+  "town": "",
+  "lat": 26.6174627,
+  "lon": -81.8158096
+ },
+ {
+  "site": "revolutioncable.com",
+  "url": "https://www.revolutioncable.com/",
+  "name": "Revolution Cable Park",
+  "kind": "leisure=sports_centre",
+  "town": "Fort Myers",
+  "lat": 26.7192512,
+  "lon": -81.8241324
+ },
+ {
+  "site": "yucatanbeachstand.com",
+  "url": "https://yucatanbeachstand.com/",
+  "name": "Yucatan Beach Stand Bar and Grill",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers Beach",
+  "lat": 26.4546446,
+  "lon": -81.9551967
+ },
+ {
+  "site": "casablancamex.com",
+  "url": "https://casablancamex.com/fort-myers/",
+  "name": "Casa Blanca Modern Mexican Tequila Bar",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5482941,
+  "lon": -81.7972218
+ },
+ {
+  "site": "cmon.org",
+  "url": "https://cmon.org/",
+  "name": "Golisano Children's Museum of Naples",
+  "kind": "tourism=museum",
+  "town": "Naples",
+  "lat": 26.2660222,
+  "lon": -81.7520816
+ },
+ {
+  "site": "colliergov.net",
+  "url": "http://www.colliergov.net/your-government/divisions-f-r/parks-and-recreation/parks/north-collier-regional-park",
+  "name": "North Collier Regional Park",
+  "kind": "leisure=park",
+  "town": "Naples",
+  "lat": 26.2624061,
+  "lon": -81.7479261
+ },
+ {
+  "site": "roostersbarns.com",
+  "url": "https://roostersbarns.com/",
+  "name": "Roosters Barn & Grill",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.5210704,
+  "lon": -81.8993832
+ },
+ {
+  "site": "dep.state.fl.us",
+  "url": "http://www.dep.state.fl.us/lands",
+  "name": "Kurgis Conservation Easement",
+  "kind": "leisure=nature_reserve",
+  "town": "",
+  "lat": 26.6619734,
+  "lon": -82.1459015
+ },
+ {
+  "site": "duffysmvp.com",
+  "url": "https://duffysmvp.com/",
+  "name": "Duffy's Sports Grill",
+  "kind": "amenity=restaurant",
+  "town": "Cape Coral",
+  "lat": 26.5634045,
+  "lon": -81.9885
+ },
+ {
+  "site": "opentable.com",
+  "url": "https://www.opentable.com/thistle-lodge-restaurant",
+  "name": "Thistle Lodge",
+  "kind": "amenity=restaurant",
+  "town": "Sanibel",
+  "lat": 26.4240369,
+  "lon": -82.0701347
+ },
+ {
+  "site": "sanlib.org",
+  "url": "https://sanlib.org/",
+  "name": "Sanibel Public Library",
+  "kind": "amenity=library",
+  "town": "",
+  "lat": 26.4409913,
+  "lon": -82.0727568
+ },
+ {
+  "site": "sunsplashwaterpark.com",
+  "url": "https://sunsplashwaterpark.com/",
+  "name": "Sun Splash Family Waterpark",
+  "kind": "leisure=water_park",
+  "town": "Cape Coral",
+  "lat": 26.6404349,
+  "lon": -81.9776994
+ },
+ {
+  "site": "leecountyblackhistorysociety.org",
+  "url": "https://leecountyblackhistorysociety.org/website/",
+  "name": "Williams Academy Black History Museum",
+  "kind": "tourism=museum",
+  "town": "Fort Myers",
+  "lat": 26.6421834,
+  "lon": -81.8472417
+ },
+ {
+  "site": "fmb.lib.fl.us",
+  "url": "http://www.fmb.lib.fl.us/",
+  "name": "Fort Myers Beach Public Library",
+  "kind": "amenity=library",
+  "town": "Fort Myers Beach",
+  "lat": 26.4478332,
+  "lon": -81.9392503
+ },
+ {
+  "site": "fmbtheater.com",
+  "url": "https://fmbtheater.com/",
+  "name": "Beach Theater",
+  "kind": "amenity=cinema",
+  "town": "Fort Myers Beach",
+  "lat": 26.4221916,
+  "lon": -81.9037471
+ },
+ {
+  "site": "charlottecountyfl.gov",
+  "url": "https://www.charlottecountyfl.gov/services/parksrecs/Pages/Park-Recreation-Facilities.aspx",
+  "name": "Bissett Park",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 26.8455593,
+  "lon": -81.9978857
+ },
+ {
+  "site": "stores.perkinsrestaurants.com",
+  "url": "https://stores.perkinsrestaurants.com/us/fl/cape-coral/1502-cape-coral-pkwy.html",
+  "name": "Perkins",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5622722,
+  "lon": -81.9453625
+ },
+ {
+  "site": "cruiserslounge.com",
+  "url": "https://www.cruiserslounge.com/",
+  "name": "Cruisers Lounge",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 26.5639308,
+  "lon": -81.9447
+ },
+ {
+  "site": "seafoodmarketinmatlachafl.com",
+  "url": "https://www.seafoodmarketinmatlachafl.com/",
+  "name": "Island Seafood Market",
+  "kind": "amenity=restaurant",
+  "town": "Matlacha",
+  "lat": 26.6340381,
+  "lon": -82.0668191
+ },
+ {
+  "site": "luxe8flix.com",
+  "url": "https://luxe8flix.com/",
+  "name": "Luxe 8 Flix",
+  "kind": "amenity=cinema",
+  "town": "Fort Myers",
+  "lat": 26.6057008,
+  "lon": -81.8671928
+ },
+ {
+  "site": "amctheatres.com",
+  "url": "https://www.amctheatres.com/movie-theatres/fort-myers/amc-merchants-crossing-16",
+  "name": "AMC Merchants Crossing 16",
+  "kind": "amenity=cinema",
+  "town": "",
+  "lat": 26.685667,
+  "lon": -81.9042816
+ },
+ {
+  "site": "bluagaverestaurant.com",
+  "url": "https://bluagaverestaurant.com",
+  "name": "Blu Agave",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5622856,
+  "lon": -81.9469644
+ },
+ {
+  "site": "pedalpub.com",
+  "url": "https://www.pedalpub.com/",
+  "name": "Pedal Pub",
+  "kind": "amenity=pub",
+  "town": "",
+  "lat": 26.561394,
+  "lon": -81.9476902
+ },
+ {
+  "site": "thirstysrestaurant.com",
+  "url": "https://thirstysrestaurant.com",
+  "name": "Thirsty's Restaurant",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5611996,
+  "lon": -81.9497928
+ },
+ {
+  "site": "lehneburger.com",
+  "url": "https://www.lehneburger.com/",
+  "name": "Lehne Burger",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5623011,
+  "lon": -81.9487619
+ },
+ {
+  "site": "niceguyspizza.com",
+  "url": "https://niceguyspizza.com/",
+  "name": "Nice Guys Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5623133,
+  "lon": -81.9474226
+ },
+ {
+  "site": "terracehall.com",
+  "url": "https://terracehall.com/",
+  "name": "Terrace Hall",
+  "kind": "amenity=events_venue",
+  "town": "",
+  "lat": 26.5639893,
+  "lon": -81.9482185
+ },
+ {
+  "site": "thechicagopizza.com",
+  "url": "https://www.thechicagopizza.com/",
+  "name": "Chicago Pizza Bar & Grill",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5640017,
+  "lon": -81.9472231
+ },
+ {
+  "site": "thechocolatecafeteria.com",
+  "url": "https://www.thechocolatecafeteria.com/",
+  "name": "Cafeteria El Chocolate",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.564053,
+  "lon": -81.9463053
+ },
+ {
+  "site": "capecabaret.com",
+  "url": "https://capecabaret.com/",
+  "name": "Cape Cabaret",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5634345,
+  "lon": -81.9498104
+ },
+ {
+  "site": "duvalstreetcc.com",
+  "url": "https://duvalstreetcc.com/",
+  "name": "Duval Street",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.5639111,
+  "lon": -81.9497913
+ },
+ {
+  "site": "miromarlakes.com",
+  "url": "https://www.miromarlakes.com/bbg/",
+  "name": "Blue Water Beach Grill",
+  "kind": "amenity=restaurant",
+  "town": "Fort Myers",
+  "lat": 26.4757192,
+  "lon": -81.7826553
+ },
+ {
+  "site": "bocagrandehistoricalsociety.com",
+  "url": "https://www.bocagrandehistoricalsociety.com/",
+  "name": "Boca Grande Historical Society",
+  "kind": "tourism=museum",
+  "town": "Boca Grande",
+  "lat": 26.7475161,
+  "lon": -82.2616743
+ },
+ {
+  "site": "thirdstcafe.com",
+  "url": "https://www.thirdstcafe.com/services",
+  "name": "3rd Street Bistro",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.7492989,
+  "lon": -82.2608703
+ },
+ {
+  "site": "rosy-tomorrows.com",
+  "url": "https://rosy-tomorrows.com/",
+  "name": "Rosy Tomorrows Heritage Farm",
+  "kind": "amenity=restaurant",
+  "town": "North Fort Myers",
+  "lat": 26.7506684,
+  "lon": -81.8222084
+ },
+ {
+  "site": "moundhouse.org",
+  "url": "https://www.moundhouse.org/",
+  "name": "Mound House",
+  "kind": "tourism=museum",
+  "town": "Fort Myers Beach",
+  "lat": 26.4461415,
+  "lon": -81.927853
+ },
+ {
+  "site": "matzaluna.net",
+  "url": "http://www.matzaluna.net",
+  "name": "Matzaluna Pizza and Pasta",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 26.4457135,
+  "lon": -82.0464157
+ },
+ {
+  "site": "regmovies.com",
+  "url": "https://www.regmovies.com/theaters/regal-belltower-stadium-20/2535",
+  "name": "Regal Cinemas Belltower 20",
+  "kind": "amenity=cinema",
+  "town": "Fort Myers",
+  "lat": 26.5494967,
+  "lon": -81.867876
+ },
+ {
+  "site": "hodges.edu",
+  "url": "https://www.hodges.edu/",
+  "name": "Hodges University",
+  "kind": "amenity=university",
+  "town": "Fort Myers",
+  "lat": 26.6113124,
+  "lon": -81.8217528
+ },
+ {
+  "site": "capecoraltech.edu",
+  "url": "https://capecoraltech.edu",
+  "name": "Cape Coral Technical College",
+  "kind": "amenity=college",
+  "town": "",
+  "lat": 26.657567,
+  "lon": -81.9762089
+ },
+ {
+  "site": "myfwc.com",
+  "url": "https://myfwc.com/viewing/recreation/wmas/lead/fred-babcockwebb",
+  "name": "Fred C. Babcock / Cecil M. Webb Wildlife Management Area",
+  "kind": "leisure=nature_reserve",
+  "town": "",
+  "lat": 26.8728688,
+  "lon": -81.8667849
+ },
+ {
+  "site": "fws.gov",
+  "url": "https://www.fws.gov/refuge/jn_ding_darling/",
+  "name": "J.N. \"Ding\" Darling National Wildlife Refuge",
+  "kind": "leisure=nature_reserve",
+  "town": "Sanibel",
+  "lat": 26.4718316,
+  "lon": -82.1212472
+ },
+ {
+  "site": "edisonfordwinterestates.org",
+  "url": "https://www.edisonfordwinterestates.org/",
+  "name": "Edison and Ford Winter Estates",
+  "kind": "leisure=garden",
+  "town": "",
+  "lat": 26.6341993,
+  "lon": -81.8797231
+ },
+ {
+  "site": "conservation2020.org",
+  "url": "http://www.conservation2020.org/Pages/preservedetails.aspx?projid=27",
+  "name": "Hickey's Creek Mitigation Park",
+  "kind": "leisure=nature_reserve",
+  "town": "",
+  "lat": 26.711558,
+  "lon": -81.6577781
+ },
+ {
+  "site": "floridamuseum.ufl.edu",
+  "url": "https://www.floridamuseum.ufl.edu/rrc/",
+  "name": "Randell Research Center",
+  "kind": "leisure=nature_reserve",
+  "town": "Bokeelia",
+  "lat": 26.5962585,
+  "lon": -82.1321843
+ },
+ {
+  "site": "napleswaterpark.com",
+  "url": "https://www.napleswaterpark.com",
+  "name": "Sun-N-Fun Lagoon",
+  "kind": "leisure=water_park",
+  "town": "Naples",
+  "lat": 26.2639525,
+  "lon": -81.7510206
+ }
+]

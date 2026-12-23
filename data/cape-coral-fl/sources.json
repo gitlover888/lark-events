@@ -1,0 +1,79 @@
+{
+ "city": "Cape Coral, FL",
+ "note": "Found by scout.py. Rebuilt every week. To add a source by hand, put it in cities/<city>.json under \"extra\".",
+ "scoutedAt": "2026-12-23T14:41:19+00:00",
+ "sitesOnMap": 271,
+ "sitesVisited": 271,
+ "sources": [
+  {
+   "key": "coastaldayzbrewery-com-ical",
+   "name": "Coastal Dayz Brewery",
+   "type": "ical",
+   "url": "https://coastaldayzbrewery.com/events.ics",
+   "site": "coastaldayzbrewery.com",
+   "kind": "amenity=pub",
+   "area": "Fort Myers",
+   "found": 24
+  },
+  {
+   "key": "floridarep-org-ical",
+   "name": "Florida Repertory Theatre",
+   "type": "ical",
+   "url": "https://www.floridarep.org/calendar/?ical=1",
+   "site": "floridarep.org",
+   "kind": "amenity=theatre",
+   "area": "Fort Myers",
+   "found": 8
+  },
+  {
+   "key": "bbmannpah-com-jsonld",
+   "name": "Barbara B Mann Performing Arts Hall",
+   "type": "jsonld",
+   "url": "https://www.bbmannpah.com/events",
+   "site": "bbmannpah.com",
+   "kind": "amenity=theatre",
+   "area": "Fort Myers",
+   "found": 7
+  },
+  {
+   "key": "melsdiners-com-jsonld",
+   "name": "Mels Diner",
+   "type": "jsonld",
+   "url": "https://melsdiners.com/events",
+   "site": "melsdiners.com",
+   "kind": "amenity=restaurant",
+   "area": "Fort Myers",
+   "found": 6
+  },
+  {
+   "key": "holocaustmuseumswfl-org-tribe",
+   "name": "Holocaust Museum & Cohen Educational Center",
+   "type": "tribe",
+   "url": "https://hmcec.org",
+   "site": "holocaustmuseumswfl.org",
+   "kind": "tourism=museum",
+   "area": "Bonita Springs",
+   "found": 3
+  },
+  {
+   "key": "calusanature-org-jsonld",
+   "name": "Calusa Nature Center and Planetarium",
+   "type": "jsonld",
+   "url": "https://www.calusanature.org/event-details/holiday-lights-2026-12-26-18-00",
+   "site": "calusanature.org",
+   "kind": "leisure=nature_reserve",
+   "area": "The Forum",
+   "found": 1
+  },
+  {
+   "key": "violinaples-com-jsonld",
+   "name": "Violí Naples",
+   "type": "jsonld",
+   "url": "https://www.violinaples.com/event/christmas-eve-1/",
+   "site": "violinaples.com",
+   "kind": "amenity=restaurant",
+   "area": "Bonita Springs",
+   "found": 1
+  }
+ ]
+}

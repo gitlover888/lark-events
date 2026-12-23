@@ -1,0 +1,31 @@
+{
+ "note": "Bookable experiences with no set date (free first classes, trials). Kept apart from dated events.",
+ "date": "2026-12-23",
+ "experiences": [
+  {
+   "startsOn": "",
+   "freshness": "",
+   "unsupported": "",
+   "title": "Free trial judo and jiu-jitsu class",
+   "date": "",
+   "endDate": "",
+   "weekday": "",
+   "start": "",
+   "end": "",
+   "place": "Kodokan Judo & Jiu-Jitsu of Cape Coral",
+   "town": "Cape Coral",
+   "cost": "",
+   "url": "https://capejudo.com/",
+   "why": "Walk in during any scheduled class for a free lesson on the mat, with a gi ready if you call ahead.",
+   "tag": "learn",
+   "kind": "judo jiu-jitsu class",
+   "doing": "join",
+   "beginner": true,
+   "solo": true,
+   "trial": true,
+   "ages": "",
+   "checked": "2026-12-23",
+   "job": "martial arts: jiu jitsu and other open m"
+  }
+ ]
+}

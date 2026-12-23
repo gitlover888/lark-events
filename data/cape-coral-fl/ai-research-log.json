@@ -1,0 +1,2156 @@
+{
+ "model": "claude-haiku-5-5",
+ "verifier": "2026-12-21-records",
+ "date": "2026-12-23",
+ "usage": {
+  "calls": 19,
+  "searches": 114,
+  "input_tokens": 1614575,
+  "output_tokens": 100537,
+  "cost": 1.4016
+ },
+ "stoppedBy": "",
+ "budgets": {
+  "searches": 140,
+  "inputTokens": 2000000,
+  "outputTokens": 150000
+ },
+ "keptKinds": [
+  "ai meetup",
+  "art class session",
+  "art market",
+  "artisan market",
+  "bjj open mat",
+  "card game night",
+  "comedy open mic",
+  "concert",
+  "dj night",
+  "dnd drop-in game",
+  "evening stroll",
+  "farmers market",
+  "gingerbread decorating class",
+  "group run",
+  "history talk",
+  "karaoke night",
+  "live band",
+  "live concert",
+  "mahjong brunch game",
+  "new year party",
+  "open mic",
+  "paella cooking class",
+  "paint and sip",
+  "read to dog",
+  "street festival",
+  "team trivia night",
+  "trivia night",
+  "yoga class"
+ ],
+ "keptPlaces": [
+  "Bar 17",
+  "Bay Street Yard",
+  "Bonita Springs Run Club, W. Terry path and downtown Bonita Springs",
+  "Brass Tap Bonita",
+  "Cape Coral Art Center",
+  "Chuck Lager Legendary Kitchen",
+  "Club Square, SE 47th Terrace and SE 10th Place",
+  "Cool Comics and Games",
+  "Danny's Saloon",
+  "Edison and Ford Winter Estates",
+  "First Street and Broadway, downtown",
+  "Fishermen's Village",
+  "Fort Myers Brewery",
+  "Gilchrist Park",
+  "Gilchrist Park pavilion",
+  "Gracie Jiu Jitsu Fort Myers",
+  "Gracie Jiu-Jitsu Southwest Florida, Fort Myers",
+  "Hinman Auditorium at Center for the Arts of Bonita Springs",
+  "Hinman Auditorium, Center for the Arts of Bonita Springs",
+  "Oobies Comedy Club",
+  "Painting with a Twist, Fort Myers",
+  "Paradise Deli & Grill",
+  "Point Ybel Brewing Company",
+  "Punta Gorda Charlotte Library",
+  "Punta Gorda History Park, 501 Shreve St",
+  "Punta Gorda Isles Civic Association office",
+  "Punta Gorda Martial Arts",
+  "Snappers Comedy Club Fort Myers",
+  "South Cape, SE 47th Terrace and SE 10th Place",
+  "South Florida Water Management Lecture Hall, Edison & Ford Winter Estates",
+  "Swamp Cat Brewing Company",
+  "Sweet Revenge Cooking School"
+ ],
+ "jobs": [
+  {
+   "job": "improv, acting classes, theatre, comedy shows and open mics",
+   "queries": [
+    "improv comedy show Cape Coral",
+    "open mic comedy Fort Myers",
+    "theatre acting class Cape Coral",
+    "Punta Gorda theatre January 2027",
+    "Bonita Springs improv class",
+    "Cape Coral open mic night comedy weekly"
+   ],
+   "resultUrls": [
+    "https://www.fox4now.com/news/local-news/got-plans-fashion-shows-craft-beer-festivals-and-comedy-for-a-great-cause",
+    "https://www.fox4now.com/cape-coral/pure-joy-takes-the-stage-cape-corals-first-inclusive-improv-performance",
+    "https://allevents.in/cape-coral/comedy",
+    "https://www.yellowpages.com/cape-coral-fl/improv-comedy",
+    "https://0sculturalparktheatreorg.thundertix.com/",
+    "https://www.capecafetheatre.com/event-details/evolving-comedy-show-3",
+    "https://anthonysontheblvd.net/comedy/",
+    "https://en.wikipedia.org/wiki/Improv_Asylum",
+    "https://theyimprov.com/fort-myers-improv-comedy.htm",
+    "https://yelp.ca/search?amp=&find_desc=Open+Mic+Comedy&find_loc=Fort+Myers%2C+FL&find_loc=Vancouver%2C+BC",
+    "https://www.facebook.com/SWFLOpenMicNite/",
+    "https://www.yelp.com/search?find_desc=Open+Mic+Comedy&find_loc=Fort+Myers,+FL",
+    "https://yelp.com/search?amp=&find_desc=Open+Mic+Comedy&find_loc=Tucson%2C+AZ",
+    "https://openmikes.org/open-mics-in-Fort+Myers-FL",
+    "https://openmikes.org/listings/oobiescomedyclub",
+    "https://comedy.openmikes.org/open-mics-in-Fort+Myers-FL",
+    "https://www.snapperscomedyclub.com/",
+    "https://www.snapperscomedyclub.com/events/144282",
+    "https://www.care.com/explore/d/theater/cape-coral-fl",
+    "https://cch.leeschools.net/academics/fine_arts_program/performing_arts",
+    "https://www.capecoral.gov/departments/parks_recreation/parks_facilities/cultural_park.php",
+    "https://www.yelp.com/search?find_desc=Acting+Classes&find_loc=Cape+Coral%2C+FL",
+    "https://enrichment.kids/fl/cape-coral/beetlejuice-jr",
+    "https://www.yelp.com/search?find_desc=Acting+Classes&find_loc=Fort+Myers%2C+FL",
+    "https://www.come-to-cape-coral.com/cultural-park-theatre.html",
+    "https://fun4fortmyerskids.com/Programs-Classes/Drama-and-Theater/",
+    "https://culturalparktheatre.org/",
+    "https://www.thebelletheatre.com/index.php/theatre-education",
+    "https://www.stubhub.com/gulf-theater-at-the-military-heritage-museum-tickets/venue/150070828",
+    "https://allevents.in/punta-gorda-fl/theatre",
+    "https://www.vividseats.com/gulf-theater-tickets/venue/39626",
+    "https://allevents.in/punta-gorda-fl/performing-arts",
+    "https://nightout.com/venues/gulf-theater",
+    "https://nightout.com/events/v/the-rock-show-60-s-and-70-s-gulf-theater-punta-gorda-2027-01-08/tickets",
+    "https://nightout.com/events/v/sharon-owens-gulf-theater-punta-gorda-2027-01-26/tickets",
+    "https://nightout.com/venues/charlotte-performing-arts-center-33585",
+    "https://nightout.com/events/t/seasonpass-punta-gorda-2027/tickets",
+    "https://secure.artcenterbonita.org/np/clients/artcenterbonita/eventRegistration.jsp?forwardedFromSecureDomain=1&event=27992",
+    "https://www.yelp.com/search?find_desc=Improv+Classes&find_loc=Bonita+Springs%2C+FL",
+    "https://www.tripadvisor.com/Attraction_Review-g34091-d8286729-Reviews-Arts_Bonita_Performing_Arts_Center-Bonita_Springs_Florida.html",
+    "https://artsbonita.org/education-youth/",
+    "https://artsbonita.org/calendar-of-events/category/youth-education/day/2025-03-03/",
+    "https://www.eventsnaples.com/events/improv-comedy-art-show-improv-10e2125b",
+    "https://takelessons.com/fl/bonita-springs/improv-acting-lessons",
+    "https://www.visitnaplesfl.com/event/improv-comedy-art-show-improv-aa967651",
+    "https://www.timeout.com/singapore/classes/improv-class",
+    "https://www.eventbrite.com/d/fl--fort-myers/open-mic/",
+    "https://www.eventbrite.com/d/fl--cape-coral/open-mic/",
+    "https://www.eventbrite.com/d/fl--naples/open-mic/",
+    "https://www.eventbrite.com/e/open-mic-night-every-thursday-tickets-1991787860107",
+    "https://allevents.in/cape%20coral/open-mic",
+    "https://comedy.openmikes.org/open-mics-in-Cape+Coral-FL",
+    "https://www.capecorallivingmagazine.com/events/227204/open-mic-night-with-red-tractor",
+    "https://en.wikipedia.org/wiki/Open_mic",
+    "https://www.timeout.com/kuala-lumpur/comedy/open-crack",
+    "https://www.timeout.com/london/comedy/jester-jesters-open-mic-comedy-night-4"
+   ],
+   "requests": [
+    {
+     "inputTokens": 92867,
+     "outputTokens": 3643,
+     "searches": 6,
+     "cost": 0.0711,
+     "uncachedInput": 92867,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    }
+   ],
+   "candidates": 3,
+   "kept": 2
+  },
+  {
+   "job": "martial arts: jiu jitsu and other open mats, free trial classes at gyms",
+   "queries": [
+    "jiu jitsu open mat Cape Coral",
+    "jiu jitsu open mat Fort Myers",
+    "martial arts free trial class Cape Coral",
+    "jiu jitsu open mat Punta Gorda",
+    "jiu jitsu open mat Bonita Springs",
+    "Gracie Barra Fort Myers schedule open mat"
+   ],
+   "resultUrls": [
+    "https://www.yelp.com/search?find_desc=Brazilian+Jiu-jitsu&find_loc=Cape+Coral,+FL",
+    "https://www.facebook.com/p/Sunset-Martial-Arts-61560710825749/",
+    "https://www.yelp.com/biz/lcct-brazilian-jiu-jitsu-cape-coral",
+    "https://matadorapp.io/gyms/black-tie-brazilian-jiu-jitsu_black-tie-brazilian-jiu-mdx",
+    "https://jitsopenmats.com/schools/sunset-martial-arts-cape-coral-fl",
+    "https://jiujitsuauthority.com/jiu-jitsu-open-mat/florida/",
+    "https://capejudo.com/adult-judo-jiujitsu-in-cape-coral/",
+    "https://capejudo.com/",
+    "https://en.wikipedia.org/wiki/Jiu-Jitsu_Federation_of_Rio_de_Janeiro",
+    "https://www.yelp.com/search?find_desc=Jiu+Jitsu&find_loc=North+Fort+Myers%2C+FL",
+    "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
+    "https://marcelopereirajiujitsu.com/",
+    "https://www.openmatlocator.com/events/jom-om-1748-5-1100",
+    "https://elev8grappling.com/schedule/",
+    "https://www.openmatlocator.com/gyms/state/florida/fort-myers",
+    "https://jiujitsuauthority.com/jiu-jitsu-open-mat/florida/",
+    "https://jiujitsunearme.org/gyms/florida/fort-myers/fight-me-combat-sports",
+    "https://jiujitsu-gyms.com/sample-site/black-tie-brazilian-jiu-jitsu-fort-myers-fort-myers-fl",
+    "https://www.instagram.com/sunset_martialarts/",
+    "https://www.facebook.com/p/LCCT-BJJ-Cape-Coral-61564426933246/",
+    "https://www.capecorallivingmagazine.com/businesses/fl-cape-coral-cape-coral-aikido",
+    "https://www.taekwondoacademycapecoral.com/get-started",
+    "http://www.capecoralaikido.com/",
+    "https://themartialartsatlas.com/self-defense-classes/florida/",
+    "https://themartialartsatlas.com/boxing-gyms/florida/cape-coral/",
+    "https://themartialartsatlas.com/florida/cape-coral/",
+    "https://karatecapecoral.com/juniors",
+    "https://www.teamthirdlaw.com/",
+    "https://www.facebook.com/puntagordabjj/",
+    "https://www.facebook.com/PythagorasJiuJitsu",
+    "https://www.alignable.com/punta-gorda-fl/punta-gorda-martial-arts/brazilian-jiu-jitsu",
+    "https://dojos.info/PuntaGordaBJJ/",
+    "https://gym-sites-pi.vercel.app/revive-jiu-jitsu/",
+    "https://en.wikipedia.org/wiki/Rio_International_Open_Jiu-Jitsu_Championship",
+    "https://www.openmatlocator.com/gyms/state/florida/port-charlotte",
+    "https://pythagorasjiujitsu.com/",
+    "https://en.wikipedia.org/wiki/2010_World_Professional_Jiu-Jitsu_Cup",
+    "https://theempiremma.com/",
+    "https://www.yelp.com/search?cflt=brazilianjiujitsu&find_loc=Bonita+Springs%2C+FL",
+    "https://www.facebook.com/tgroundsmma/",
+    "https://traininggroundsma.com/",
+    "https://global1bjj.com/bonita-springs-bjj/",
+    "https://jiujitsuauthority.com/jiu-jitsu-gyms/california/bonita/studio-33-brazilian-jiu-jitsu-2623/",
+    "https://www.matdrop.com/open-mats/us",
+    "https://bjjgym.com/gym/Theorem-Fitness-Jiu-Jitsu-Club-Bonita-Springs-e725e0dd",
+    "https://blacktiebrazilianjiu-jitsu.com/bonita-team",
+    "https://en.wikipedia.org/wiki/Rio_International_Open_Jiu-Jitsu_Championship",
+    "https://openmatacademy.com/",
+    "https://fujibjj.smoothcomp.com/en/event/17930/schedule/matchlist",
+    "https://www.gbfortmyers.com/",
+    "https://www.wellnessliving.com/explore/locations/martial-arts/us-fl-fort_myers/graciebarrafortmyers/",
+    "https://www.openmatlocator.com/events/jom-om-1748-5-1100",
+    "https://www.openmatlocator.com/gyms/state/florida/fort-myers",
+    "https://www.gbfortmyers.com/our-school",
+    "https://www.bjjsouthwestflorida.com/schedule",
+    "https://jiujitsuauthority.com/jiu-jitsu-open-mat/florida/",
+    "https://www.chamberofcommerce.com/business-directory/florida/fort-myers/martial-arts-school/2023685781-gracie-barra-fort-myers",
+    "https://en.wikipedia.org/wiki/Bruno_F._Fernandes"
+   ],
+   "requests": [
+    {
+     "inputTokens": 95481,
+     "outputTokens": 6068,
+     "searches": 6,
+     "cost": 0.0726,
+     "uncachedInput": 95481,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    }
+   ],
+   "candidates": 5,
+   "kept": 2
+  },
+  {
+   "job": "group fitness: run clubs, parkrun, group workouts, races and competitions",
+   "queries": [
+    "Cape Coral run club weekly",
+    "parkrun Fort Myers Southwest Florida",
+    "Cape Coral group fitness class January 2027",
+    "Fort Myers jiu jitsu open mat",
+    "Punta Gorda run club or group workout",
+    "New Year's Day 5K 2027 Fort Myers Cape Coral"
+   ],
+   "resultUrls": [
+    "https://allevents.in/cape-coral/running",
+    "https://www.capecoralbmx.org/exploring-the-thriving-sports-scene-in-cape-coral-fl",
+    "https://dfwrunningtalk.com/clubs/fort-myers",
+    "https://rungroop.com/group/cities/us/florida/cape-coral",
+    "https://www.thedustland.com/blog/2024/09/01/top-social-running-clubs-in-cape-coral-stay-active-and-connect-with-the-local-fitness-community/",
+    "https://therunshoppe.com/local-swfl-running-groups/",
+    "https://ccrg.club/",
+    "https://trainerday.com/events/united-states/cape-coral-fort-myers-fl",
+    "https://in.hotels.com/de10556482/book-near-hunters-run-executive-golf-course-cape-coral-united-states-of-america-hotel-rooms",
+    "https://greatruns.com/location/naples-fort-myers-florida/",
+    "https://greatruns.com/ft-myers-lovers-key-state-park/",
+    "https://www.fleetfeet.com/s/fortmyers/about/where-to-run-in-fort-myers",
+    "https://en.wikipedia.org/wiki/Southwest_Florida_Museum_of_History",
+    "https://en.wikipedia.org/wiki/Fort_Myers,_Florida",
+    "https://en.wikipedia.org/wiki/John_Yarbrough_Linear_Park",
+    "https://www.alltrails.com/us/florida/fort-myers/trail-running",
+    "https://greatruns.com/fort-myers-beach/",
+    "https://www.yelp.com/search?find_desc=Running+Trails&find_loc=Fort+Myers%2C+FL",
+    "https://www.redfin.com/zipcode/33917/1-bedroom-apartments-for-rent",
+    "https://www.orangetheory.com/en-us/locations/cape-coral-florida-0284",
+    "https://www.lafitness.com/Pages/clubhome.aspx?clubid=409",
+    "https://www.yelp.com/search?find_desc=Fitness+Classes&find_loc=Cape+Coral%2C+FL",
+    "https://www.yelp.com/search?find_desc=Workout+Classes&find_loc=Cape+Coral%2C+FL",
+    "https://yelp.com/search?amp=&find_desc=exercise+classes&find_loc=Cape+Coral%2C+FL",
+    "https://www.lafitness.com/Pages/clubhome.aspx?clubid=409&Cape+Coral-Florida+GYM%3Futm_source=gymscompared",
+    "https://wellway.com/wellness-club-locations/cape-coral-florida/",
+    "http://fitandfun.us/",
+    "https://scl.cornell.edu/recreation/fitness-centers/group-fitness-classes?page=46",
+    "https://www.facebook.com/GracieJiuJitsuSWFL/",
+    "https://www.yelp.com/search?find_desc=Jiu+Jitsu&find_loc=North+Fort+Myers%2C+FL",
+    "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
+    "https://marcelopereirajiujitsu.com/",
+    "https://www.openmatlocator.com/events/jom-om-1748-5-1100",
+    "https://elev8grappling.com/schedule/",
+    "https://www.openmatlocator.com/gyms/state/florida/fort-myers",
+    "https://www.gbfortmyers.com/",
+    "https://jiujitsunearme.org/gyms/florida/fort-myers/fight-me-combat-sports",
+    "https://local.yahoo.com/info-163304397-crossfit-punta-gorda-punta-gorda/",
+    "https://www.facebook.com/PuntaGordaPubRun/",
+    "https://www.yelp.com/search?find_desc=Group+Fitness+Classes&find_loc=Punta+Gorda%2C+FL",
+    "https://www.yelp.com/search?find_desc=group+fitness+classes&find_loc=Punta+Gorda,+FL+33950",
+    "https://runclubnearme.com/club/running-chix",
+    "https://rungroop.com/group/cities/us/florida/punta-gorda-isles",
+    "https://therunshoppe.com/local-swfl-running-groups/",
+    "https://wellway.com/wellness-club-locations/babcock-ranch-florida/",
+    "https://ccrg.club/",
+    "https://www.fleetfeet.com/races/fl/fort-myers/5k",
+    "https://runsignup.com/Race/Info/FL/CapeCoral/NewYearSDayVirtual5KCapeCoral",
+    "https://www.runningintheusa.com/race/list/map/within-50-miles-of-cape%20coral-fl/upcoming",
+    "https://www.legoland.com/florida/blog/things-to-do-in-cape-coral-in-january/",
+    "https://running.life/5k-races/united-states/florida/fort-myers",
+    "https://www.runfloridarun.com/shoe-stores/the-run-shoppe-fort-myers",
+    "https://dfwrunningtalk.com/races/fleet-feet-the-big-run-presented-by-worthington-realty",
+    "https://runtothearts.com/",
+    "https://racesnearme.org/races/fl/fort-myers"
+   ],
+   "requests": [
+    {
+     "inputTokens": 100004,
+     "outputTokens": 4864,
+     "searches": 6,
+     "cost": 0.1222,
+     "uncachedInput": 100004,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 7,
+   "kept": 3
+  },
+  {
+   "job": "games: poker nights and bar leagues, chess, mahjong, board game and role-playing nights, trivia",
+   "queries": [
+    "poker night Cape Coral weekly",
+    "trivia night Fort Myers weekly",
+    "chess club Fort Myers",
+    "board game night Cape Coral",
+    "mahjong group Fort Myers Cape Coral",
+    "Dungeons and Dragons role-playing night Fort Myers"
+   ],
+   "resultUrls": [
+    "https://www.capecoralbreeze.com/news/local-news/2015/07/31/poker-nights-proving-to-be-popular-in-cape-coral/",
+    "https://www.alignable.com/cape-coral-fl/lucky-deuces-llc/poker-tournaments",
+    "https://themidtownlounge.wixsite.com/midtownlounge/midtownlounge",
+    "https://barpokeropen.com/leagues/no-limit-pub-poker-tour/south-west-florida",
+    "https://npptpoker.com/new_calendar.php",
+    "https://npptpoker.com/swfl",
+    "https://npptpoker.com/index.php?regionId=16",
+    "https://npptpoker.com/venues_list.php?regionId=16",
+    "https://www.highstaxpoker.net/venues/swfl",
+    "https://en.wikipedia.org/wiki/Poker_Night_in_America",
+    "https://www.fmbrew.com/event/trivia-night/",
+    "https://www.fortmyersbeach.org/events/trivia-night-at-popstroke/",
+    "https://www.teamtrivia.com/trivia-in-fort-myers/",
+    "https://trivianearme.net/fort-myers",
+    "https://www.eventsfortmyers.com/events/trivia-night-d7fc9ff5",
+    "https://oazis.app/en/event/trivia-night-at-downtown-social-house",
+    "https://oazis.app/en/event/trivio-bar-trivia-fort-myers-2027-01-05",
+    "https://www.chucklager.com/happenings-fort-myers/event-one-rg2bh-mx2wm-3ea3j-k9lm2-w6c95-7hmr2-pjt67-93lep",
+    "https://oazis.app/en/event/trivia-night-at-mellow-mushroom-fort-myers",
+    "https://www.chess.com/club/fort-myers-high-school-chess-club",
+    "https://www.chess.com/club/chess-mafia-of-swfl",
+    "https://www.chess.com/clubs/about/chess-mafia-of-swfl",
+    "https://chessgaja.com/2024/04/top-chess-academy-in-cape-coral-fort-myers-fl-metro-area/",
+    "http://www.cape-coral-daily-breeze.com/page/content.detail/id/543980/Chess-Club-seeking-additional-members.html?nav=5006",
+    "https://fun4fortmyerskids.com/Programs-Classes/Clubs/",
+    "https://floridachess.org/Florida-Collegiate-Chess",
+    "https://www.swspotlight.com/articles/community/sw-florida-chess-club-now-open-to-youngsters/",
+    "https://chess-grandmaster.com/chess-clubs-in-fort-myers-florida-the-list-of-addresses/",
+    "https://www.meetup.com/find/us--fl--cape-coral/games/",
+    "https://www.meetup.com/find/us--fl--fort-myers/board-games/",
+    "https://www.walmart.com/store/819-cape-coral-fl/game-store",
+    "https://www.meetup.com/swflboardgames/events/312688528/",
+    "https://www.meetup.com/swflboardgames/",
+    "https://www.mapquest.com/us/florida/game-craze-710151301",
+    "https://www.yelp.com/search?find_desc=Bars+With+Board+Games&find_loc=Cape+Coral,+FL",
+    "https://www.mapquest.com/us/florida/cool-comics-and-games-4697145",
+    "https://coolcomicsandgames.com/",
+    "https://local.yahoo.com/government-and-community/social-clubs/fl/cape-coral/5/",
+    "https://gulfshorelife.com/things-to-do/mahjong-clubs-and-classes-in-southwest-florida/",
+    "https://www.floridaweekly.com/fort-myers/arts-entertainment/mahjong-businesses-partner-with-boutiques-spas-and-eateries/article_afefd304-b716-45a2-ab6f-4a85e8ee2be3.html",
+    "https://www.meetup.com/find/us--fl--fort-myers/meet-new-friends/",
+    "https://www.meetup.com/find/us--fl--north-fort-myers/meet-new-friends/",
+    "https://www.yelp.com/search?find_desc=Mahjong&find_loc=Fort+Myers,+FL",
+    "https://mahjongcompare.com/clubs/state/fl",
+    "https://www.meetup.com/cape-coral-mahjong/?_cookie-check=1tpb_9Rwp-XXJwMz",
+    "https://bamgoodtime.com/mahjong-clubs/fort-myers-fl",
+    "https://bamgoodtime.com/clubs/listing/af740702-7cf7-4217-8b03-9ef34537614b",
+    "https://leelibrary.librarymarket.com/event/dd-teens",
+    "https://www.mymanatee.org/connect/meetings-and-events/event-detail/2025/07/10/libraries/role-playing-game-night-(dungeons-and-dragons)-2025-Jul-10",
+    "https://www.enworld.org/threads/looking-for-players-fort-myers-fl.279112/",
+    "https://www.mymanatee.org/connect/meetings-and-events/event-detail/2025/07/31/libraries/role-playing-game-night-(dungeons-and-dragons)-2025-Jul-31",
+    "https://www.yelp.com/search?find_desc=Dungeons+and+Dragons&find_loc=Fort+Myers%2C+FL",
+    "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_(disambiguation)",
+    "https://en.wikipedia.org/wiki/Worldwide_Dungeons_%26_Dragons_Game_Day",
+    "https://en.wikipedia.org/wiki/Night_Below",
+    "https://www.dndbeyond.com/forums/d-d-beyond-general/looking-for-players-groups/19738-looking-for-dnd-group-fl"
+   ],
+   "requests": [
+    {
+     "inputTokens": 51805,
+     "outputTokens": 7797,
+     "searches": 6,
+     "cost": 0.0691,
+     "uncachedInput": 51805,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 9,
+   "kept": 4
+  },
+  {
+   "job": "music: DJ nights, beat battles, producer meetups, jam sessions, small live shows",
+   "queries": [
+    "open mic night Fort Myers",
+    "jam session Cape Coral",
+    "DJ night Fort Myers December 2026",
+    "live music Punta Gorda January 2027",
+    "beat battle producer meetup Southwest Florida",
+    "Cape Coral Brewing Company jam session Sunday schedule"
+   ],
+   "resultUrls": [
+    "https://www.facebook.com/SWFLOpenMicNite/",
+    "https://www.yelp.com/search?find_desc=Open+Mic+Night&find_loc=Fort+Myers,+FL",
+    "https://yelp.com/search?amp=&find_desc=open+mic+night&find_loc=Fort+Myers,+FL",
+    "https://openmikes.org/open-mics-in-Fort+Myers-FL",
+    "https://comedy.openmikes.org/open-mics-in-Fort+Myers-FL",
+    "https://www.snapperscomedyclub.com/",
+    "https://poetry.openmikes.org/open-mics-in-Fort+Myers-FL",
+    "https://www.snapperscomedyclub.com/events/144282",
+    "https://nightout.com/events/v/first-friday-open-mic-night-snappers-laugh-in-comedy-club-fort-myers-2026-12-04/tickets",
+    "https://www.eventbrite.com/d/fl--cape-coral/live-music/",
+    "https://www.youtube.com/watch?v=mBBDxEOlrkE",
+    "https://www.capecoralrealestatenow.com/blog/things-do-cape-coral-cape-coral-brewing-company/",
+    "https://en.wikipedia.org/wiki/Jam_Session_(1942_film)",
+    "https://en.wikipedia.org/wiki/A_Jam_Session_at_Victor",
+    "https://en.wikipedia.org/wiki/Jam_Session_(album)",
+    "https://www.bandsintown.com/c/cape-coral-fl",
+    "https://bandsintown.com/c/cape-coral-fl/all-dates/genre/rock",
+    "https://bandsintown.com/c/cape-coral-fl/this-week/genre/all-genres",
+    "https://allevents.in/fort-myers/parties--this-weekend",
+    "https://www.eventsfortmyers.com/events/dj-bemix-59152692",
+    "https://www.eventsnaples.com/events/dj-bemix-59152692",
+    "https://www.eventsbonita.com/events/dj-anthony-styles-d1b1701b",
+    "https://www.eventsbonita.com/events/dj-julz-hoolz-1d0e8a84",
+    "https://hapjam.com/event/dj-mike-peteys-upper-deck-bar-2026-12-17",
+    "https://hapjam.com/event/dj-drae-the-urbin-legend-bay-street-yard-2026-12-11",
+    "https://www.eventsbonita.com/events/dj-bemix-59152692",
+    "https://www.eventsbonita.com/events/dj-bemix-683aef92",
+    "https://www.eventsbonita.com/events/dj-drae-the-urbin-legend-f97233cb",
+    "https://allevents.in/punta-gorda-fl/live-music",
+    "https://sfbwmag.com/events/bee-gees-now-punta-gorda-january-2027/",
+    "https://allevents.in/punta-gorda-fl/performing-arts",
+    "https://sfbwmag.com/events/bee-gees-now-punta-gorda-january-2027-2/",
+    "https://allevents.in/punta-gorda/bee-gees-now-punta-gorda/200030738042825",
+    "https://sfbwmag.com/events/bee-gees-now-punta-gorda-january-2027-3/",
+    "https://everythingpuntagorda.com/organizer/bar-17/",
+    "https://everythingpuntagorda.com/organizer/sun-events",
+    "https://everythingpuntagorda.com/venue/the-charlotte-performing-arts-center/",
+    "https://www.meetup.com/music-makers-of-southwest-florida/",
+    "https://developingdreamsfoundation.org/battle-of-the-beats/",
+    "https://en.wikipedia.org/wiki/Soundtrack_Beat_Battle",
+    "https://www.eventbrite.com/e/beat-battle-tickets-1990961193525",
+    "https://www.eventbrite.com/d/fl--orlando/producer-battle/",
+    "https://www.modestoartistsmovement.org/calendar/beat-battle",
+    "https://producethebeatbattles.com/",
+    "https://www.modestoartistsmovement.org/events/beat-battle",
+    "https://en.wikipedia.org/wiki/Sound_M.O.B.",
+    "https://www.tripadvisor.com/Attraction_Review-g34118-d8649122-Reviews-Cape_Coral_Brewing_Company-Cape_Coral_Florida.html",
+    "https://www.capecoralrealestatenow.com/blog/things-do-cape-coral-cape-coral-brewing-company/",
+    "https://www.lehighacrescitizen.com/2015/09/18/cape-coral-brewery-company-opens/",
+    "https://capecoralbrewing.com/",
+    "https://www.yelp.com/biz/cape-coral-brewing-company-cape-coral-2",
+    "https://wanderlog.com/place/details/570838",
+    "https://floridabrewstravelers.substack.com/p/florida-weekend-craft-beer-compass-8a8",
+    "https://patch.com/florida/cape-coral-fl/calendar",
+    "https://memento.epfl.ch/event/monday-beer-festival-jam-session/"
+   ],
+   "requests": [
+    {
+     "inputTokens": 87472,
+     "outputTokens": 4412,
+     "searches": 6,
+     "cost": 0.071,
+     "uncachedInput": 87472,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 5,
+   "kept": 3
+  },
+  {
+   "job": "making things: pottery, woodworking, welding, sewing, painting and art classes, makerspace workshops",
+   "queries": [
+    "pottery class Cape Coral",
+    "makerspace workshop Fort Myers",
+    "painting class Bonita Springs December 2026",
+    "woodworking class Punta Gorda",
+    "sewing class Fort Myers",
+    "welding class Cape Coral"
+   ],
+   "resultUrls": [
+    "https://nextdoor.com/pages/the-bent-brush-cape-coral-fl/",
+    "https://nextdoor.com/pages/the-bent-brush-cape-coral-fl/photos/",
+    "https://www.yelp.com/search?find_desc=Pottery+Class&find_loc=Cape+Coral%2C+FL",
+    "https://www.yelp.com/search?find_desc=Pottery+Classes&find_loc=Cape+Coral%2C+FL",
+    "https://www.yelp.com/biz/the-bent-brush-cape-coral",
+    "https://www.mapquest.com/us/florida/pottery-as-art-2-inc-422669299",
+    "https://www.come-to-cape-coral.com/cape-coral-arts-studio.html",
+    "https://en.wikipedia.org/wiki/Ida_S._Baker_High_School",
+    "https://thebentbrush.com/",
+    "https://yelp.com/search?amp=&find_desc=Makerspaces&find_loc=East+Bay%2C+CA",
+    "https://www.yelp.com/search?find_desc=Makerspaces&find_loc=Fort+Myers%2C+FL",
+    "https://allevents.in/fort%20myers/webinar-getting-started-with-makerspaces/200018095197703",
+    "https://www.bonitaesteromagazine.com/businesses/fl-fort-myers-iwonder-makerspace-and-steam-lab",
+    "https://swfln.org/makerpalooza/",
+    "https://swflhackerspace.com/",
+    "https://makerspacedir.com/location/fort-myers/",
+    "https://fortmyersliving.com/events/just-make/",
+    "https://thecraftclub.as.me/schedule/14b31fd9",
+    "https://www.yelp.com/search?cflt=artclasses&find_loc=Bonita+Springs%2C+FL",
+    "https://www.yelp.com/search?find_desc=Painting+Classes&find_loc=Bonita+Springs%2C+FL",
+    "https://calusablueway.com/listing/centers-for-the-arts-bonita-springs/38737",
+    "https://www.gulfsider.com/events/fl/bonita-springs/december-2026/",
+    "https://www.tripadvisor.com/Attraction_Review-g34091-d27499854-Reviews-Arts_Bonita_Visual_Arts_Center-Bonita_Springs_Florida.html",
+    "https://artsbonita.org/art-walk/",
+    "https://en.wikipedia.org/wiki/Bonita_Springs_High_School",
+    "https://artsbonita.org/atelier-core/",
+    "https://www.shelbywandrey.art/",
+    "https://www.yelp.com/search?find_desc=Woodworking+Classes&find_loc=Punta+Gorda,+FL+33950",
+    "https://www.yelp.com/search?find_desc=Woodworking+Classes&find_loc=Punta+Gorda%2C+FL",
+    "https://www.angi.com/companylist/us/fl/punta-gorda/woodworking.htm",
+    "https://www.yelp.com/search?find_desc=Woodworking&find_loc=Punta+Gorda%2C+FL",
+    "https://www.yelp.com/search?find_desc=Wood+Carving&find_loc=Punta+Gorda%2C+FL+33950",
+    "https://www.yelp.com/search?find_desc=Woodworking+Store&find_loc=Punta+Gorda%2C+FL+33950",
+    "https://www.yellowpages.com/punta-gorda-fl/woodworking",
+    "https://www.mapquest.com/us/florida/master-crafts-carpentry-662305618",
+    "https://en.wikipedia.org/wiki/Charlotte_High_School_(Punta_Gorda,_Florida)",
+    "https://www.yelp.com/search?find_desc=Sewing+Classes&find_loc=Fort+Myers%2C+FL",
+    "https://www.yelp.com/biz/sewing-boutique-north-fort-myers-2",
+    "https://fashionfirstworkshops.com/sw-florida/",
+    "https://fashionfirstworkshops.com/sw-florida/adult-sewing-workshops/",
+    "https://fashionfirstworkshops.com/sw-florida/sip-sew/",
+    "https://www.saltybirdsflsewingworkshops.com/post/mastering-sewing-skills-essential-classes-and-workshops",
+    "https://www.saltybirdsflsewingworkshops.com/",
+    "https://gulfcoastscholars.com/product/beginner-sewing-gcs/",
+    "https://fashionfirstworkshops.com/sw-florida-adults/",
+    "https://www.angi.com/companylist/us/fl/cape-coral/welding.htm",
+    "https://weldingcareernow.com/welding-schools/cape-coral-fl",
+    "https://www.yelp.com/search?find_desc=Welding+Shops&find_loc=Cape+Coral,+FL",
+    "https://careerschoolnow.org/colleges/programs/welding/cities/cape-coral-fl",
+    "https://tiptopwelding.com/",
+    "https://welderprep.co/welder-schools-in-cape-coral-fl/",
+    "https://www.weldingschooledu.com/cape-coral-fl-welding-school/",
+    "https://boatplanet.com/pro/action-welding",
+    "https://profindr.com/top/welding-cape-coral-fl",
+    "https://en.wikipedia.org/wiki/Cape-class_maintenance_ship"
+   ],
+   "requests": [
+    {
+     "inputTokens": 54203,
+     "outputTokens": 2715,
+     "searches": 6,
+     "cost": 0.0668,
+     "uncachedInput": 54203,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    }
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "job": "cooking and baking classes, food festivals and tastings",
+   "queries": [
+    "cooking class Cape Coral",
+    "baking class Fort Myers January 2027",
+    "food festival Southwest Florida New Year 2027",
+    "wine tasting Punta Gorda December 2026",
+    "cooking class Bonita Springs",
+    "Candy Cane Lane cooking class Chef's In Progress December"
+   ],
+   "resultUrls": [
+    "https://www.cozymeal.com/cape-coral/cooking-classes/menus",
+    "https://www.yelp.com/search?cflt=cookingclasses&find_loc=Cape+Coral%2C+FL",
+    "https://allevents.in/cape-coral/cooking",
+    "https://www.yelp.com/biz/chefs-in-progress-cooking-school-cape-coral",
+    "https://chefsinprogress.com/adult-classes",
+    "https://chefsinprogress.com/",
+    "https://chefsinprogress.com/coastal/programs",
+    "https://chefsinprogress.com/about",
+    "https://en.wikipedia.org/wiki/Cape_Coral_High_School",
+    "https://www.fabbaker.com/baking-classes",
+    "https://www.fabbaker.com/classes-calendar",
+    "https://www.fabbaker.com/",
+    "https://fortmyerstech.edu/programs/hospitality/professional-culinary-arts-hospitality/",
+    "https://www.alignable.com/fort-myers-fl/little-chefs-in-training/cooking-classes",
+    "https://www.alignable.com/fort-myers-fl/little-chefs-in-training",
+    "https://www.souranddoughbakery.com/book-online",
+    "https://chefsinprogress.com/about",
+    "https://kitchensocial.com/",
+    "https://www.floridaweekly.com/fort-myers/arts-entertainment/swfl-wine-food-fest-kickoff-party/article_8d8611f7-64c6-45f3-9112-bea266c282cb.html",
+    "https://app.betterunite.com/swflwinefoodfest-2027southwestfloridawinefoodfest",
+    "https://www.businesswire.com/news/home/20261102884940/en/SOBEWFF-Turns-Up-the-Heat-for-2027-With-a-Star-Studded-Lineup-of-Food-Entertainment-and-New-Experiences",
+    "https://authenticflorida.com/florida-food-festivals/",
+    "https://www.miamiandbeaches.com/event/south-beach-wine-and-food-festival/265",
+    "https://swflwinefest.org/tickets/",
+    "https://swflwinefest.org/swfl-wine-food-fest/",
+    "https://en.wikipedia.org/wiki/Food_Network_South_Beach_Wine_and_Food_Festival",
+    "https://www.floridaweeklynewcomers.com/event/227,the-southwest-florida-wine-and-food-fest",
+    "https://www.pureflorida.com/blog/post/things-to-do-in-december-in-punta-gorda-englewood-beach/",
+    "https://www.eventbrite.com/d/fl--punta-gorda/wine-tasting/",
+    "https://cm.puntagordachamber.com/events",
+    "https://www.zeffy.com/en-US/ticketing/taste-of-punta-gorda--2026",
+    "https://www.yelp.com/search?cflt=wineries&find_loc=Punta+Gorda%2C+FL",
+    "https://cm.puntagordachamber.com/events/calendar",
+    "https://www.pureflorida.com/listings/unwined-wine-&-beer-bar/3696/",
+    "https://everythingpuntagorda.com/event/punta-gorda-chocolate-wine-wine-craft-beer-tastings-129/",
+    "https://unwinedpg.com/book-event/",
+    "https://www.meetup.com/bonita-springs-italian-food-meetup-group/",
+    "https://bonitasprings.floridaweekly.com/events/fw-events/cooking-class-at-roys-restaurant-2/",
+    "https://www.yelp.com/search?cflt=cookingclasses&find_loc=Bonita+Springs,+FL",
+    "https://www.yelp.com/search?find_desc=Cooking+Schools&find_loc=Bonita+Springs,+FL",
+    "https://www.visitnaplesfl.com/listing/sweet-revenge-master-class",
+    "https://www.eventsbonita.com/food-and-drink",
+    "https://www.eventsnaples.com/sweet-revenge-cooking-school",
+    "https://www.eventsbonita.com/events/vibrant-small-plates-with-bold-flavors-spanish-tapas-237b80cc",
+    "https://en.wikipedia.org/wiki/Bonita_Springs_High_School",
+    "https://creativeartsguild.org/calendar/event/1381",
+    "https://www.gotolouisville.com/events-calendar/candy-cane-lane-at-the-house-of-marigold/",
+    "https://www.ozaukeepress.com/content/candy-cane-lane-set-dec-5-grafton",
+    "https://www.saltandlight-collective.com/schedule/candy-cane-lane-cookie-class-adults-and-kids-december16",
+    "https://www.childrensfoodlab.com/december-classes",
+    "https://thepepperbox.com/arts-entertainment/dance-into-the-holidays-with-candy-cane-lane/",
+    "https://resources.finalsite.net/images/v1731551427/stjohnsepiscopal/xzcbymjzlp1g1gnrjwbh/CCLMondayFolderFlyerFINAL.pdf",
+    "https://antsy-nancy.com/antsy-nancy-classes/",
+    "https://njmom.com/event/candy-cane-lane/2026-12-23/",
+    "https://en.wikipedia.org/wiki/Candy_Cane_Lane_(film)"
+   ],
+   "requests": [
+    {
+     "inputTokens": 93825,
+     "outputTokens": 4038,
+     "searches": 6,
+     "cost": 0.0714,
+     "uncachedInput": 93825,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    }
+   ],
+   "candidates": 3,
+   "kept": 2
+  },
+  {
+   "job": "tech: AI and coding meetups, hackathons, startup events",
+   "queries": [
+    "AI meetup Fort Myers",
+    "coding meetup Cape Coral",
+    "hackathon Southwest Florida 2027",
+    "startup events Fort Myers January 2027",
+    "makerspace Cape Coral classes",
+    "Collaboratory Fort Myers SWFL Coders events"
+   ],
+   "resultUrls": [
+    "https://www.meetup.com/lee-ai/",
+    "https://www.meetup.com/techallianceswfl/events/315038987/",
+    "https://www.meetup.com/find/us--fl--bonita-springs/networking/",
+    "https://www.aboveboardchamber.com/events/fort-myers-the-future-of-ai-in-your-business-or-nonprofit/",
+    "https://www.aboveboardchamber.com/events/fort-myers-workshop-ai-beyond-the-hype-how-ai-is-becoming-the-new-business-dna-for-local-companies/",
+    "https://la-ai.io/calendar/la-ai-lee-county-meetup-2026-12-29",
+    "https://allai.events/event/la-ai-lee-county-meetup",
+    "https://allai.events/event/la-ai-lee-county-meetup-2",
+    "https://allai.events/event/ai--social-media-for-realtors-from-basics-to-wow",
+    "https://winningwithaievent.com/florida/fort-myers/",
+    "https://meetup.com/cities/us/fl/cape_coral",
+    "https://www.meetup.com/find/us--fl--cape-coral/networking/",
+    "https://anyonecanlearntocode.com/coding-bootcamps/cape-coral-florida/community-info",
+    "https://www.developerfusion.com/training/north-america/us/4455/view/past/",
+    "https://www.meetup.com/cape-coral-mahjong/events/",
+    "https://www.capecoralbreeze.com/news/business/2026/12/11/cape-computer-club-announces-meeting/",
+    "https://www.capecoralbreeze.com/lifestyles/clubs-organizations/2025/05/07/cape-coral-computer-club-to-meet-today/",
+    "https://www.capecoralcomputer.club/",
+    "https://en.wikipedia.org/wiki/Cape_Coral,_Florida",
+    "https://events.miami.edu/event/horizon-ai-hackathon-2027",
+    "https://www.eng.ufl.edu/undergraduate/news-events/events/winghacks-hackathon-2027/",
+    "https://www.eng.ufl.edu/undergraduate/news-events/events-calendar/categories/hackathon/",
+    "https://www.hackthecoastconf.org/",
+    "https://www.ufsasehacks.com/",
+    "https://bsides.org/event/bsides-swfl-southwest-florida/",
+    "https://antihackathon.com/",
+    "https://devitjobs.com/events",
+    "https://hackmiami.com/",
+    "https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-fort-myers-tickets-2003305215828",
+    "https://wegottickets.com/f/28606",
+    "https://opportunities.wearecreativewest.org/opportunity/14721/ZAPP",
+    "https://www.eventbrite.com/b/fl--lehigh-acres/business/",
+    "https://allevents.in/fort-myers/business--tomorrow",
+    "https://www.visitfortmyers.com/events",
+    "https://unityoffortmyers.org/event/aa/2027-01-21/",
+    "https://swflbusinessalliance.com/events/",
+    "https://www.whatsupfmb.com/events-on-fmb",
+    "https://ph.trip.com/events/185199-2024-fort-myers-collection",
+    "https://www.capecoral.gov/departments/parks_recreation/recreation_facilities/cape_coral_art_center/featured_events.php",
+    "https://www.capecoral.gov/departments/parks_recreation/recreation_facilities/cape_coral_art_center/index.php",
+    "https://www.yelp.com/biz/ar-workshop-cape-coral-cape-coral",
+    "https://www.winknews.com/news/wink_stop/cape-coral-art-center-gives-southwest-florida-a-place-to-get-creative/article_36fed068-28e8-48bb-b83e-eeb75ef939f7.html",
+    "https://www.cultural-center.org/makerspace",
+    "https://www.capecoralbreeze.com/news/local-news/2021/03/11/state-of-the-schools/",
+    "https://www.come-to-cape-coral.com/cape-coral-arts-studio.html",
+    "https://www.yelp.com/search?find_desc=Pottery+Classes&find_loc=Cape+Coral%2C+FL",
+    "http://www.oasismiddleschool.net/makermondays",
+    "https://www.capecoralremade.com/teach-a-class.html",
+    "https://events.mlh.io/events/3949-hacktoberfest-swfl-coders",
+    "https://www.meetup.com/swfl-coders/",
+    "https://www.meetup.com/techallianceswfl/",
+    "https://x.com/swflcoders?lang=en",
+    "https://www.meetup.com/techallianceswfl/events/315038987/",
+    "https://www.meetup.com/lee-ai/",
+    "https://www.futuremakerscoalition.com/event-old/swfl-coders-code-collab/",
+    "https://www.techallianceswfl.org/",
+    "https://happeningnext.com/event/choosing-the-right-database-for-your-project-eid3a0cqgr15n"
+   ],
+   "requests": [
+    {
+     "inputTokens": 89982,
+     "outputTokens": 1764,
+     "searches": 6,
+     "cost": 0.0699,
+     "uncachedInput": 89982,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 1,
+   "kept": 1
+  },
+  {
+   "job": "talks: science, brain, psychology and tech lectures at colleges, museums and libraries",
+   "queries": [
+    "Cape Coral library lecture science talk January 2027",
+    "Florida Gulf Coast University public lecture science January 2027",
+    "Edison and Ford Winter Estates lecture December 2026",
+    "Florida SouthWestern State College lecture series 2027",
+    "Lee County library talk brain psychology December 2026",
+    "Fort Myers museum science lecture January 2027"
+   ],
+   "resultUrls": [
+    "https://www.fau.edu/hometown/harbor-branch/lecture-series/",
+    "https://discovermartin.com/venue/blake-library/",
+    "https://naturalhistory.si.edu/events?eventid=144954338&trumbaEmbed=view%3Devent",
+    "https://science.arizona.edu/events/college-science-2027-lecture-series-lecture-1",
+    "https://science.arizona.edu/community-engagement/public/arizona-science-lecture-series",
+    "https://libraryc.org/",
+    "https://www.star.nesdis.noaa.gov/star/NOAAScienceSeminars.php",
+    "https://whatsupcapecoral.com/events",
+    "https://www.fau.edu/newsdesk/articles/hboi-osls-2025.php",
+    "http://www.aeespfoundation.org/distinguished-lecture-series/2026-27",
+    "https://catalog.fgcu.edu/courses/bsc/",
+    "https://www.flbog.edu/news/events/",
+    "https://events.wlrn.org/event/2027-john-barbara-ferrera-ocean-science-lecture-series/",
+    "https://fgcu360.com/2026/01/22/your-university-takes-the-stage-as-provosts-seminar-series-returns/",
+    "https://www.coursesync.biz/academic-calendars/florida-gulf-coast-university",
+    "https://chamberswfl.com/swfl-water-resources-conference/",
+    "https://www.newsbreak.com/wgcu-news-348122803/5085564811767-science-meets-the-sublime-in-one-of-34-museum-exhibits-this-month",
+    "https://www.fau.edu/science/frontiers/2023",
+    "https://www.wgcu.org/arts-and-culture/2026-12-10/smithsonian-exhibition-on-indigenous-people-to-open-at-edison-ford-winter-estates",
+    "https://ecommerce.edisonfordwinterestates.org/mainstore?vid=0&cid=0",
+    "https://www.mustdo.com/fl/sarasota-gulf-islands-venice-bradenton/day-trips/edison-ford-winter-estates/",
+    "https://ecommerce.edisonfordwinterestates.org/mainstore?cid=1264&vid=0",
+    "https://deeparrival.com/news/edison-ford-winter-estates-smithsonian-americans-exhibit-december-12-2026/",
+    "https://attractionshare.showare.com/eventperformances.asp?evt=74",
+    "https://en.wikipedia.org/wiki/Edison_and_Ford_Winter_Estates",
+    "https://deeparrival.com/news/edison-ford-winter-estates-evenings-23-dollars-2026/",
+    "https://fortmyersliving.com/events/holiday-nights-at-edison-and-ford-winter-estates/",
+    "https://www.gulfsider.com/fl/host/edison-and-ford-winter-estates/",
+    "https://www.coursicle.com/fsw/courses/",
+    "https://digitalcommons.fsw.edu/coursecatalogs/70/",
+    "https://www.fsw.edu/ctls",
+    "https://www.floridaconferenceofhistorians.org/news-and-resources.html",
+    "https://www.fsw.edu/ce/nurseremedial",
+    "https://fda.fsu.edu/carothers-lectures",
+    "https://www.studocu.com/en-us/institution/florida-southwestern-state-college/14162",
+    "https://www.fau.edu/science/frontiers/2023",
+    "https://calendar.fau.edu/event/ocean-science-lecture-series-9977",
+    "https://hoover.libnet.info/event/17452491",
+    "https://leelibrary.librarymarket.com/event/online-reunite-and-brain-health-104538",
+    "https://www.leeitawambalibrary.org/",
+    "https://leelibrary.librarymarket.com/events/upcoming",
+    "https://en.wikipedia.org/wiki/Lee_County_Library_System_(Florida)",
+    "https://libraryc.org/leecountylibrarysc",
+    "https://www.gulfsider.com/fl/host/lee-county-library-system/",
+    "https://calendar.lib.olemiss.edu/event/17290972",
+    "https://lcls.overdrive.com/media/9311192",
+    "https://www.eventbrite.com/d/fl--fort-myers/lectures/",
+    "https://www.christianscience.org.uk/crtns/LE01.php?C=USA&HC=Y&HR=N&R=florida",
+    "https://carnegiemnh.org/museum-events/",
+    "https://oazis.app/en/event/saving-lee-county-s-history",
+    "https://beachtalkradionews.com/museum-lecture-to-focus-on-everglades/",
+    "https://en.wikipedia.org/wiki/IMAG_History_&_Science_Center",
+    "https://ecotarium.org/event/science-discoveries-fall-2025-2026-02-16-3/2027-02-27/",
+    "https://www.naturalsciences.org/calendar/events/category/event-types/lectures/",
+    "https://feverup.com/m/253320"
+   ],
+   "requests": [
+    {
+     "inputTokens": 79246,
+     "outputTokens": 3042,
+     "searches": 6,
+     "cost": 0.0694,
+     "uncachedInput": 79246,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 2,
+   "kept": 1
+  },
+  {
+   "job": "outdoors: group hikes, guided walks, paddling, stargazing, cleanups",
+   "queries": [
+    "Cape Coral guided kayak paddle tour December 2026",
+    "Cape Coral stargazing event January 2027",
+    "Punta Gorda guided nature walk winter 2026",
+    "Fort Myers beach cleanup volunteer December 2026",
+    "Bonita Springs group hike or guided walk 2026",
+    "Gulf Coast Kayak full moon tour Tarpon Point 2027"
+   ],
+   "resultUrls": [
+    "https://www.greetwell.com/us/direct/kayak-rentals-tarpon-point-marina",
+    "https://www.visitflorida.com/listing/gulf-coast-kayak/30924/",
+    "https://vacationflorida.tv/listings/cape-coral-mangrove-maze-kayak-tour/",
+    "https://www.gulfcoastkayak.com/guided-kayak-tours/",
+    "https://www.gulfcoastkayak.com/",
+    "https://www.greetwell.com/us/direct/sunset-kayak-tour-cape-coral",
+    "https://mce.tours/cape-coral.html",
+    "https://advguides.com/destinations/cape-coral-florida/kayak-tour",
+    "https://eatplayswfl.com/cape-coral/best-kayaking-cape-coral-florida",
+    "https://www.legoland.com/florida/blog/things-to-do-in-cape-coral-in-january/",
+    "https://www.eventbrite.com/e/capricorn-zodiac-takeover-tickets-2005687264600",
+    "https://www.castlehotsprings.com/stargazing-events/",
+    "https://www.galahadmarine.com/event/2027-cape-coral-art-festival/",
+    "https://theeyepiece.org/star-parties/",
+    "https://ccgazers.com/crystal-coast-star-party/",
+    "https://www.nps.gov/bicy/planyourvisit/astronomy-programs.htm",
+    "https://nightsky.jpl.nasa.gov/events/123807",
+    "https://astropalmbeach.org/",
+    "https://www.tripadvisor.com/Attraction_Review-g34583-d8762250-Reviews-Punta_Gorda_Nature_Park-Punta_Gorda_Florida.html",
+    "https://www.tripadvisor.com/Attractions-g34583-Activities-c57-t68-Punta_Gorda_Florida.html",
+    "https://www.tripadvisor.com/Attractions-g34583-Activities-c57-Punta_Gorda_Florida.html",
+    "https://www.alltrails.com/trail/us/florida/punta-gorda-nature-trail",
+    "https://www.getyourguide.com/punta-gorda-honduras-l230210/walking-tours-tc3/",
+    "https://www.alltrails.com/us/florida/punta-gorda",
+    "https://www.floridarambler.com/southwest-florida-getaways/punta-gorda/",
+    "https://www.alltrails.com/parks/us/florida/punta-gorda-nature-park",
+    "https://www.mypacer.com/parks/257134/punta-gorda-nature-park-punta-gorda",
+    "https://www.fortmyersbeachtalk.com/news/community-news/2026/02/beach-cleanup-collects-1450-pounds-of-debris-trash/",
+    "https://www.fortmyersbeachtalk.com/news/community-news/2025/03/keep-lee-county-beautiful-seeks-volunteers-for-great-american-cleanup-on-fort-myers-beach-saturday/",
+    "https://www.visitfortmyers.com/visit/editorial/volunteer-opportunities-visitors-fort-myers",
+    "https://www.fortmyersbeachfl.gov/CivicAlerts.aspx?AID=949&ARC=2753",
+    "https://beachtalkradionews.com/lets-help-tunaskin-make-2027-the-biggest-year-ever/",
+    "https://beachtalkradionews.com/womans-club-needs-volunteers-2/",
+    "https://oceanblueproject.org/fort-myers-beach-cleanup/",
+    "https://www.visitfortmyers.com/visit/editorial/how-you-can-help-fort-myers",
+    "https://www.newsbreak.com/news/5083776476751-lets-help-tunaskin-make-2027-the-biggest-year-ever",
+    "https://www.idealist.org/en/volunteer-opportunity/35c5c30567424958831ffdb2f3ec277b-pick-it-up-beach-cleanup-crab-meadow-new-york-marine-rescue-center-fort-salonga",
+    "https://www.eventbrite.com/d/fl--bonita-springs/travel-and-outdoor--tours/",
+    "https://www.tripadvisor.com/Attractions-g34091-Activities-c57-Bonita_Springs_Florida.html",
+    "https://allevents.in/bonita-springs/hiking",
+    "https://www.meetup.com/find/us--fl--bonita-springs/outdoor-activities/",
+    "https://www.bonitaspringshistory.org/event-details-registration/wednesday-walking-tour-downtown-history-and-natural-history-2026-04-01-14-00",
+    "https://www.bonitaspringshistory.org/event-details-registration/downtown-bonita-springs-walking-tour-2026-08-06-10-00",
+    "https://www.visitnaplesfl.com/event/the-downtown-bonita-springs-walking-history-tour-2/2026/02/26",
+    "https://www.paradisefoodtours.com/bonita-downtown",
+    "https://oazis.app/en/whats-on/bonita-springs/venues",
+    "https://www.tripadvisor.co.uk/ShowUserReviews-g34118-d600553-r980914533-Gulf_Coast_Kayak-Cape_Coral_Florida.html",
+    "https://www.gulfcoastkayak.com/",
+    "https://coastalanglermag.com/gulf-coast-kayak-2/",
+    "https://www.gulfcoastkayak.com/guided-kayak-tours/",
+    "https://www.greetwell.com/us/book/gulfcoastkayak",
+    "https://pixidia.com/en/tarpon-springs-epiphany-2027-cross-dive-florida/",
+    "https://www.gulfcoastkayak.com/our-team/",
+    "https://www.greetwell.com/us/direct/kayak-rentals-tarpon-point-marina",
+    "https://www.gulfcoastkayak.com/kayak-fishing/"
+   ],
+   "requests": [
+    {
+     "inputTokens": 97109,
+     "outputTokens": 3916,
+     "searches": 6,
+     "cost": 0.0717,
+     "uncachedInput": 97109,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "job": "style and self-expression: thrift and vintage pop-ups, art markets, flash tattoo days",
+   "queries": [
+    "vintage market pop-up Fort Myers December 2026",
+    "flash tattoo day Cape Coral",
+    "art market Punta Gorda January 2027",
+    "thrift pop-up Bonita Springs holiday",
+    "Cape Coral art walk December 2026",
+    "Paradise Vintage Market outdoor market Saturday North Fort Myers"
+   ],
+   "resultUrls": [
+    "https://www.tripadvisor.com/Attraction_Review-g34230-d15767985-Reviews-Vintage_Market_of_Fort_Myers-Fort_Myers_Florida.html",
+    "https://www.tripadvisor.com/Attraction_Review-g34230-d20928854-Reviews-Paradise_Vintage_Market-Fort_Myers_Florida.html",
+    "https://www.instagram.com/vintagemarketdayssogulfcoastfl/",
+    "https://allevents.in/fort-myers/pop-ups",
+    "https://www.gulfshorebusiness.com/retail/old-town-new-market-opens-new-vintage-market-at-edison-mall/article_9e1b9444-09cd-4a48-a774-c0bb0bb2206a.html",
+    "https://en.wikipedia.org/wiki/Randolph_Street_Market",
+    "https://www.thecraftmap.com/fairs/florida/fort-myers",
+    "https://yardsaletreasuremap.com/US/Florida/Venice.html",
+    "https://www.eventbrite.com/d/fl--fort-myers/pop-up-shop/",
+    "https://www.yelp.com/biz/cape-life-tattoo-cape-coral",
+    "https://www.yelp.com/biz/cape-coral-tattoos-cape-coral",
+    "https://www.superpages.com/cape-coral-fl/tattoo-shops",
+    "https://www.pineisland-eagle.com/news/community-news/2026/10/forever-friends-event-to-benefit-friends-of-wildlife-forever-tattoo-parlours-charity-vendor-market-to-feature-food-drink-and-tattoos/",
+    "https://www.yellowpages.com/cape-coral-fl/tattoos",
+    "https://www.yelp.com/search?find_desc=Tattoo+Parlors&find_loc=Cape+Coral%2C+FL",
+    "https://www.erinodea.com/travel/forever-friends-charity-flash-day",
+    "https://www.erinodea.com/travel/forever-tattoo-parlor-guest-spot",
+    "https://www.tattooed.co/shops/cape-coral-fl/",
+    "https://festivalnet.com/99273/Punta-Gorda-Florida/Craft-Shows/Punta-Gorda-Art-Craft-Market-January",
+    "https://www.artfestival.com/calendar/festival",
+    "https://www.fairsandfestivals.net/states/FL",
+    "https://direct.festivalnet.com/fairs-festivals/Florida/Punta-Gorda-FL",
+    "https://www.fairsandfestivals.net/events/details/2027-punta-gorda-winter-arts-and-crafts-show_1",
+    "https://floridafairsandfestivals.org/Punta-Gorda-FL",
+    "https://www.fairsandfestivals.net/events/details/2027-punta-gorda-winter-arts-and-crafts-show",
+    "https://www.artfestival.com/cities/punta-gorda",
+    "https://oazis.app/en/profile/urban-sketchers-sarasota",
+    "https://www.floridaweekly.com/naples/arts-entertainment/holiday-cocktail-pop-up-lands-at-naples-coastal-kitchen/article_73640083-4fd1-414a-bb8d-762e563482ed.html",
+    "https://www.yelp.com/biz/penny-wise-thrift-shop-bonita-springs-2",
+    "https://www.bonitaspringshistory.org/event-details-registration/downtown-bonita-christmas-pop-up-markets",
+    "https://www.yelp.com/search?cflt=thrift_stores&find_loc=Bonita+Springs%2C+FL",
+    "https://www.yelp.com/search?cflt=thrift_stores&find_loc=Bonita+Springs%2C+FL+34134",
+    "https://www.yelp.com/search?find_desc=Thrift+Stores&find_loc=Bonita+Springs%2C+FL",
+    "https://www.integritychurchswfl.com/thrift",
+    "https://baselocal.com/fl/naples/best/antiques-thrift-and-vintage/",
+    "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida",
+    "https://www.capecoral.gov/departments/parks_recreation/recreation_facilities/cape_coral_art_center/featured_events.php",
+    "https://www.wgcu.org/arts-and-culture/2026-12-02/whispers-in-the-wild-at-the-hinman-gallery-in-the-round-headlines-25-exhibitions-at-local-art-centers-in-december",
+    "https://allevents.in/cape-coral/december",
+    "https://beachykeencapecoral.com/cape-coral-area-guide/",
+    "https://beachykeencapecoral.com/cape-coral-holiday-events-2026/",
+    "https://www.northfortmyersneighbor.com/opinion/local-columns/2026/10/the-arts-there-is-much-to-learn-about-here/",
+    "https://www.newsbreak.com/cape-coral-fl-daily-brief-373179313/5070506317112-final-call-for-cape-coral-art-festival-booths",
+    "https://www.capecoralartleague.org/gallery-shows-1",
+    "https://www.newsbreak.com/cape-coral-fl-daily-brief-373179313/5061008513082-merry-bright-art-market-open-through-dec-17",
+    "https://eatplayswfl.com/events/cape-coral/free",
+    "https://www.tripadvisor.com/Attraction_Review-g34230-d20928854-Reviews-Paradise_Vintage_Market-Fort_Myers_Florida.html",
+    "https://www.facebook.com/Paradisevintagemarket/",
+    "https://www.waze.com/live-map/directions/us/fl/north-fort-myers/paradise-vintage-market?to=place.ChIJA6u4XJBB24gR6zTzbemgCUw",
+    "https://www.tripadvisor.com.au/Attraction_Review-g34230-d20928854-Reviews-Paradise_Vintage_Market-Fort_Myers_Florida.html",
+    "https://www.northfortmyersneighbor.com/news/community-news/2025/07/cover-story-beat-the-heat-staying-cool-in-north-fort-myers/",
+    "https://www.loc8nearme.com/florida/fort-myers/paradise-vintage-market/6360125/",
+    "https://www.globuya.com/US/North-Fort-Myers/104993237623666/Paradise-Vintage-Market",
+    "https://www.antiqueace.com/explore/Paradise-Vintage-Market/",
+    "https://www.chamberofcommerce.com/business-directory/florida/north-fort-myers/thrift-store/2023649663-paradise-vintage-market"
+   ],
+   "requests": [
+    {
+     "inputTokens": 92534,
+     "outputTokens": 3497,
+     "searches": 6,
+     "cost": 0.071,
+     "uncachedInput": 92534,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 2,
+   "kept": 1
+  },
+  {
+   "job": "content creation: creator meetups, studio days, photography walks",
+   "queries": [
+    "photography walk Fort Myers",
+    "makerspace Cape Coral classes",
+    "content creators meetup Fort Myers",
+    "pottery class Punta Gorda",
+    "Lee County library makers workshop January 2027",
+    "Cape Coral Art Center winter 2 class schedule January 2027"
+   ],
+   "resultUrls": [
+    "https://www.visitfortmyers.com/visit/editorial/11-picture-perfect-places-your-fort-myers-photo-op",
+    "https://www.nationalgeographic.com/travel/article/sponsor-content-top-ten-places-to-photograph-fort-myers-sanibel-",
+    "https://www.yelp.com/search?find_desc=Places+To+Take+Pictures&find_loc=Fort+Myers%2C+FL",
+    "https://www.naplesfloridatravelguide.com/blog/instagrammable-fort-myers-florida",
+    "https://christina-photography.com/fort-myers-photo-spots/",
+    "https://ryangarrison.com/blog/2022/7/12/top-10-photo-locations-in-fort-myers-florida",
+    "https://natashacuevas.com/the-best-places-to-take-photos-in-fort-myers-local-locations-for-stunning-portraits",
+    "https://thefavoritesun.com/top-10-best-spots-for-photography-in-fort-myers/",
+    "https://www.expedia.com/es/things-to-do/null.a44926942.detalles-actividades",
+    "https://www.airbnb.com/gateway-fl/services/photographers",
+    "https://www.capecoral.gov/departments/parks_recreation/recreation_facilities/cape_coral_art_center/featured_events.php",
+    "https://www.capecoral.gov/departments/parks_recreation/recreation_facilities/cape_coral_art_center/index.php",
+    "https://www.yelp.com/biz/ar-workshop-cape-coral-cape-coral",
+    "https://www.winknews.com/news/wink_stop/cape-coral-art-center-gives-southwest-florida-a-place-to-get-creative/article_36fed068-28e8-48bb-b83e-eeb75ef939f7.html",
+    "https://www.cultural-center.org/makerspace",
+    "https://www.capecoralbreeze.com/news/local-news/2021/03/11/state-of-the-schools/",
+    "https://www.come-to-cape-coral.com/cape-coral-arts-studio.html",
+    "https://www.yelp.com/search?find_desc=Pottery+Classes&find_loc=Cape+Coral%2C+FL",
+    "http://www.oasismiddleschool.net/makermondays",
+    "https://www.capecoralremade.com/teach-a-class.html",
+    "https://www.meetup.com/find/us--fl--fort-myers-beach/networking/",
+    "https://www.eventbrite.com/e/fort-myers-podcasters-meetup-tickets-1854390976329",
+    "https://thecreatorsboardroom.com/",
+    "https://www.meetup.com/swfl-coders/",
+    "https://www.meetup.com/swfl-art-activities/",
+    "https://www.meetup.com/vrarswfl/",
+    "https://www.aboveboardchamber.com/events/fort-myers-how-to-get-discovered-by-the-media-2026/",
+    "https://www.meetup.com/thefungroup20s-30s/",
+    "http://fortmyers.therisingtidesociety.com/",
+    "https://www.tripadvisor.com/Attractions-g34583-Activities-c56-t272-Punta_Gorda_Florida.html",
+    "https://yelp.com/search?amp=&find_desc=Pottery+Classes&find_loc=Punta+Gorda%2C+FL+33950",
+    "https://www.yelp.com/search?find_desc=Pottery+Classes&find_loc=Punta+Gorda%2C+FL",
+    "https://www.mapquest.com/us/florida/the-potters-studio-283340515",
+    "https://findapotteryclass.com/united-states/florida/punta-gorda/clay-dreamsz-school-of-pottery/",
+    "https://findapotteryclass.com/united-states/florida/punta-gorda/",
+    "https://findapotteryclass.com/united-states/florida/punta-gorda/stoneware-pottery-by-jack-vartanian-friends/",
+    "https://www.fortmyersdirections.com/business/location/charlotte/punta%20gorda/category/pottery%20classes",
+    "https://everythingpuntagorda.com/event/summer-pottery-class-openings/",
+    "https://en.wikipedia.org/wiki/Punta_Gorda,_Florida",
+    "https://en.wikipedia.org/wiki/Lee_County_Library_System_(Florida)",
+    "https://www.wnythrive.com/updates/lee-whedon-embossed-foil-art",
+    "https://libraryc.org/leelibrary/upcoming",
+    "https://kscj.com/2026/12/22/le-mars-library-planning-workshop/",
+    "https://venunite.com/fl/venues/foundation-for-lee-county-public-schools-inc-fort-myers-fl",
+    "https://venunite.com/events/makers-monday-25",
+    "https://leelibrary.librarymarket.com/event/clay-creations-workshop-102248",
+    "https://leelibrary.librarymarket.com/event/little-makers-stem-stations-1",
+    "https://leelibrary.librarymarket.com/event/my-space-workshop",
+    "https://www.capecoral.gov/departments/parks_recreation/recreation_facilities/cape_coral_art_center/featured_events.php",
+    "https://www.meetup.com/cape-coral-art-center/",
+    "https://www.happeningsmagazine.net/cape-coral-arts-studio-is-now-cape-coral-art-center/",
+    "https://fortmyersbeachart.com/winter-show-somewhere/",
+    "https://capartscenter.org/classes/",
+    "https://www.floridaweeklynewcomers.com/article/161,discover-the-creative-side-of-southwest-florida",
+    "https://capartscenter.org/all-classes/",
+    "https://www.cvart.org/wp-content/uploads/2026/10/FORM-Full-Class-Schedule-1.pdf",
+    "https://calarts.edu/academic-calendar"
+   ],
+   "requests": [
+    {
+     "inputTokens": 95313,
+     "outputTokens": 3904,
+     "searches": 6,
+     "cost": 0.0715,
+     "uncachedInput": 95313,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 1,
+   "kept": 1
+  },
+  {
+   "job": "meeting people: social clubs, language exchanges, volunteer events, things easy to go to alone",
+   "queries": [
+    "Cape Coral social club meetup January 2027",
+    "Fort Myers language exchange conversation group",
+    "Cape Coral volunteer event December 2026",
+    "Punta Gorda pottery class winter 2026",
+    "Fort Myers jiu jitsu open mat schedule",
+    "Bonita Springs run club weekly"
+   ],
+   "resultUrls": [
+    "https://www.meetup.com/find/us--fl--cape-coral/",
+    "https://allevents.in/cape-coral/meetups",
+    "https://www.eventbrite.com/d/fl--cape-coral/meetup-for-singlrs/",
+    "https://www.eventbrite.com/d/fl--cape-coral/meetup-singles/",
+    "https://www.capecoralsocialclub.org/",
+    "https://www.meetup.com/four-freedoms-park-cape-coral/",
+    "https://www.gardenclubofcapecoral.com/",
+    "https://capecoralnewresident.com/events/list/",
+    "https://www.capecoralsocialclub.org/event-details-registration/2027-membership-new-renewals",
+    "https://www.mylanguageexchange.com/city/Fort_Myers__United_States.asp",
+    "https://www.meetup.com/en-AU/Fort-Myers-Spanish-Language-Meetup/?_locale=en-AU",
+    "https://www.meetup.com/Fort-Myers-Spanish-Language-Meetup/?_cookie-check=PbqFzljRMW_xb3Sb",
+    "https://www.meetup.com/floridagermans/",
+    "https://www.meetup.com/fort-myers-spanish-language-meetup/",
+    "https://www.mylanguageexchange.com/Pen-pals/city/Fort_Myers__United_States.asp",
+    "https://www.meetup.com/find/us--fl--fort-myers-beach/meet-new-friends/",
+    "https://www.meetup.com/find/us--fl--fort-myers/meet-new-friends/",
+    "https://www.meetup.com/swfl-french-language-meetup/",
+    "https://ccfriendsofwildlife.org/",
+    "https://leanesuarezgroup.com/cape-coral-holiday-festival-of-lights-boat-parades-2026/",
+    "https://www.northfortmyersneighbor.com/news/community-news/2026/12/cape-coral-friends-of-wildlife-to-host-vertical-oyster-garden-workshop-to-help-restore-local-waters/",
+    "https://www.holidayfestivalcc.com/",
+    "https://www.holidayfestivalcc.com/get-involved",
+    "https://www.rallytakesthetrain.com/christmas-events/holiday-festival-of-lights-cape-coral-fl",
+    "https://www.holidayfestivalcc.com/contact",
+    "https://www.gulfsider.com/events/27831/",
+    "https://www.holidayfestivalcc.com/donate",
+    "https://en.wikipedia.org/wiki/Cape_Coral_Bridge",
+    "https://www.tripadvisor.com/Attractions-g34583-Activities-c41-Punta_Gorda_Florida.html",
+    "https://www.yelp.com/search?find_desc=Pottery+Classes&find_loc=Punta+Gorda%2C+FL",
+    "https://www.yelp.com/search?find_desc=Pottery&find_loc=Punta+Gorda,+FL",
+    "https://swflpottersguild.com/page-18087",
+    "https://www.facebook.com/stonewarepotterybyjack/",
+    "https://www.mugipottery.com/adults",
+    "https://www.schoolandcollegelistings.com/US/Punta-Gorda/122276051144058/Visual-Arts-Center-of-Punta-Gorda",
+    "https://www.fortmyersdirections.com/business/location/charlotte/punta%20gorda/category/pottery%20classes",
+    "https://union.ufl.edu/thingstodo/creative-classes-22/",
+    "https://www.beltchecker.com/a/vickery-jiu-jitsu-and-mma",
+    "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
+    "https://elev8grappling.com/schedule/",
+    "https://www.openmatlocator.com/events/jom-om-1748-5-1100",
+    "https://mattrackapp.com/gym/city-of-palms-jiu-jitsu-fort-myers/",
+    "https://www.gbfortmyers.com/",
+    "https://www.openmatlocator.com/gyms/state/florida/fort-myers",
+    "https://jiujitsu-gyms.com/sample-site/black-tie-brazilian-jiu-jitsu-fort-myers-fort-myers-fl",
+    "https://jiujitsuauthority.com/jiu-jitsu-open-mat/florida/",
+    "https://www.heylo.com/g/05b8aecf-9162-4b00-a409-7808a760d7f8",
+    "https://www.floridaweekly.com/bonita-springs/bonita-springs/what-to-do-where-to-go/article_bd6adff1-b189-4f2e-94ad-daed877a6daf.html",
+    "https://bonitaspringsrotary.org/membership/",
+    "https://rungroop.com/g/orangetree-florida-us",
+    "https://rungroop.com/g/gateway-ar-us",
+    "https://mcgreevyandcomisar.com/blog/downtown-bonita-springs-has-a-weekly-rhythm-the-festival-calendar-doesnt-show-you",
+    "https://swfl.life/2025/03/25/living-la-vida-bonita/",
+    "https://www.komoot.com/guide/1977346/running-trails-around-bonita-springs",
+    "https://www.expedia.com/cn/Naples-Hotels-Golfers-Retreat-Spring-Run-In-The-Brooks.h37880782.Hotel-Information"
+   ],
+   "requests": [
+    {
+     "inputTokens": 52444,
+     "outputTokens": 5700,
+     "searches": 6,
+     "cost": 0.0681,
+     "uncachedInput": 52444,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 4,
+   "kept": 2
+  },
+  {
+   "job": "festivals, markets, seasonal and one-night-only events",
+   "queries": [
+    "Cape Coral New Year's Eve event 2026",
+    "Fort Myers festival December 2026 January 2027",
+    "Punta Gorda market holiday event December 2026",
+    "Bonita Springs event January 2027",
+    "Cape Coral farmers market winter 2026",
+    "Cape Coral run club weekly"
+   ],
+   "resultUrls": [
+    "https://www.capecoral.gov/news_detail_T4_R858.php",
+    "https://x.com/CapeCoral/status/2006376580323422465",
+    "https://www.gulfshorebusiness.com/gb-daily/cape-coral-plans-family-friendly-new-year-s-eve-bash/article_d7e7faea-7c61-4d11-a596-9003ad4c41fd.html",
+    "https://www.visitfortmyers.com/event/new-years-eve-ball-drop/5173",
+    "https://b1039.com/2025/12/29/cape-coral-will-host-new-years-eve-street-festival-with-dual-ball-drops/",
+    "https://www.happeningsmagazine.net/smashmouth-to-headline-cape-corals-new-years-eve/",
+    "https://beachykeencapecoral.com/cape-coral-holiday-events-2026/",
+    "https://eatplayswfl.com/swfl/new-years-eve-southwest-florida-2026",
+    "https://www.gulfcoastnewsnow.com/article/smash-mouth-new-years-eve-celebration-cape-coral/74670746",
+    "https://www.mustdo.com/events/downtown-fort-myers-new-years-eve-celebration/",
+    "https://www.legoland.com/florida/blog/christmas-things-to-do-in-fort-myers-fl/?clickref=1110lZ2SSH",
+    "https://alwaysontheshore.com/fort-myers-beach-today-things-to-do-winter/",
+    "https://www.northfortmyersneighbor.com/news/community-news/2026/12/southwest-florida-holiday-events-on-tap-through-december-and-january/",
+    "https://www.paragonfestivals.com/festival/fort-myers-seafood-music-festival-2027/",
+    "https://www.artsume.com/programs/3ce8e2ad-9228-41af-826b-77ee000ecbd9",
+    "https://www.gulfsider.com/events/fl/fort-myers/december-2026/",
+    "https://eatplayswfl.com/fort-myers/christmas-events-fort-myers-2026",
+    "https://nightsky.jpl.nasa.gov/events/123806",
+    "https://www.fairsandfestivals.net/events/details/2026-punta-gorda-holiday-artisans-market-in-the-history-park",
+    "https://www.fairsandfestivals.net/events/details/2026-punta-gorda-history-park-holiday-artisans-market",
+    "https://www.fairsandfestivals.net/events/details/2026-punta-gorda-christmas-artisans-market",
+    "https://allevents.in/punta-gorda-fl/christmas-markets-and-fairs",
+    "https://allevents.in/cape-coral/christmas-markets-and-fairs",
+    "https://www.fairsandfestivals.net/events/details/2026-punta-gorda-winter-artisans-market_1",
+    "https://www.thecraftmap.com/fairs/florida/holiday-craft-fairs",
+    "https://oazis.app/en/event/2026-punta-gorda-holiday-artisans-market-in-the-history-park",
+    "https://oazis.app/en/event/2026-punta-gorda-history-park-holiday-artisans-market",
+    "https://oazis.app/en/event/2026-punta-gorda-paradise-christmas-fair",
+    "https://allevents.in/bonita-springs/concerts",
+    "https://artsbonita.org/artfest-about-visitors/",
+    "https://bonitaspringsconcertband.org/",
+    "https://americanarenas.com/city/bonita-springs-events/january/",
+    "https://www.outhere.guide/place/bonita-springs-51af/events",
+    "https://veneziarenaissancefaire.com/",
+    "https://www.islandtroy.com/island-troy-events/island-troy-at-the-center-bar-bonita-springs-2027-01-05/",
+    "https://americanarenas.com/city/bonita-springs-events/shows/",
+    "https://allai.events/event/reimagining-wellness---january-2027",
+    "https://nightout.com/events/v/the-brit-pack-center-for-the-arts-of-bonita-springs-bonita-springs-2027-01-23/tickets",
+    "https://capecoralchamber.com/event/cape-coral-farmers-market-club-square-36/",
+    "https://capecoralchamber.com/event/north-cape-farmers-market-5/",
+    "https://capecoralchamber.com/event/cape-coral-farmers-market-club-square-14/",
+    "https://capecoralchamber.com/event/cape-coral-farmers-market-club-square-16/",
+    "https://capecoralchamber.com/event/cape-coral-farmers-market-club-square-35/",
+    "https://capecoralchamber.com/event/north-cape-farmers-market-2/",
+    "https://fortmyersliving.com/events/cape-coral-farmers-market-3/",
+    "https://beachykeencapecoral.com/cape-coral-holiday-events-2026/",
+    "https://vendorsmap.com/cities/cape-coral",
+    "https://www.capecorallivingmagazine.com/2026/10/01/586195/buy-local-and-buy-fresh-",
+    "https://allevents.in/cape-coral/running",
+    "https://www.capecoralbmx.org/exploring-the-thriving-sports-scene-in-cape-coral-fl",
+    "https://dfwrunningtalk.com/clubs/fort-myers",
+    "https://rungroop.com/group/cities/us/florida/cape-coral",
+    "https://www.thedustland.com/blog/2024/09/01/top-social-running-clubs-in-cape-coral-stay-active-and-connect-with-the-local-fitness-community/",
+    "https://therunshoppe.com/local-swfl-running-groups/",
+    "https://ccrg.club/",
+    "https://trainerday.com/events/united-states/cape-coral-fort-myers-fl",
+    "https://in.hotels.com/de10556482/book-near-hunters-run-executive-golf-course-cape-coral-united-states-of-america-hotel-rooms"
+   ],
+   "requests": [
+    {
+     "inputTokens": 93512,
+     "outputTokens": 8511,
+     "searches": 6,
+     "cost": 0.0736,
+     "uncachedInput": 93512,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 10,
+   "kept": 6,
+   "duplicates": 1
+  },
+  {
+   "job": "anything fun happening in Cape Coral: its event calendars, downtown, library, parks, colleges, breweries and venues",
+   "queries": [
+    "Cape Coral events calendar January 2027",
+    "Cape Coral Lee County library events December 2026",
+    "Fort Myers brewery live events December 2026",
+    "Cape Coral run club weekly group run",
+    "Cape Coral Art Center classes January 2027",
+    "Punta Gorda Bonita Springs events late December 2026"
+   ],
+   "resultUrls": [
+    "https://www.legoland.com/florida/blog/things-to-do-in-cape-coral-in-january/",
+    "https://www.capecoral.gov/departments/parks_recreation/recreation_facilities/cape_coral_art_center/featured_events.php",
+    "https://www.eventeny.com/events/42nd-cape-coral-art-festival-31066/",
+    "https://allevents.in/cape-coral/festivals",
+    "https://capecoralmuseum.org/events/",
+    "https://aquafifth.com/events-aqua-cape-coral",
+    "https://americanarenas.com/city/cape-coral-events/",
+    "https://en.wikipedia.org/wiki/2027_in_sports",
+    "https://riversiderocks4u.com/",
+    "https://leelibrary.librarymarket.com/events/upcoming",
+    "https://neafamily.com/santa-events-collier-lee-counties/",
+    "https://www.allsuperstarspreschool.com/post/superstar-outings-calm-low-key-holiday-fun-for-little-ones-in-cape-coral-fort-myers",
+    "https://www.nfmaa.org/events/nfmaa-artists-exhibit-at-the-cape-coral-library",
+    "https://capefriends.org/events/",
+    "https://en.wikipedia.org/wiki/Lee_County_Library_System_(Florida)",
+    "https://www.gulfsider.com/events/fl/cape-coral/december-2026/",
+    "https://www.gulfsider.com/fl/host/lee-county-library-system/",
+    "https://www.jujugurgel.com/post/lee-county-holiday-guide",
+    "https://theretirementatlas.com/events/cape-coral-fl",
+    "https://allevents.in/fort-myers/performances--december",
+    "https://oazis.app/en/event/santa-is-coming-to-fort-myers-brewing",
+    "https://oazis.app/en/event/dueling-pianos-fmbrew",
+    "https://oazis.app/en/event/brewga",
+    "https://oazis.app/en/event/christmas-eve-fmbrew",
+    "https://venunite.com/events/coastal-comedy-night-3",
+    "https://venunite.com/events/meat-cottage-9",
+    "https://venunite.com/events/free-beer-mondays-from-a-to-z-29",
+    "https://venunite.com/events/food-truck-turn-n-burn-53",
+    "https://venunite.com/events/food-truck-turn-n-burn-54",
+    "https://allevents.in/cape-coral/running",
+    "https://www.capecoralbmx.org/exploring-the-thriving-sports-scene-in-cape-coral-fl",
+    "https://dfwrunningtalk.com/clubs/fort-myers",
+    "https://rungroop.com/group/cities/us/florida/cape-coral",
+    "https://pqbnews.com/2026/12/21/oceanside-running-club-celebrates-record-fundraising-year-and-growing-membership",
+    "https://therunshoppe.com/local-swfl-running-groups/",
+    "https://www.thedustland.com/blog/2024/09/01/top-social-running-clubs-in-cape-coral-stay-active-and-connect-with-the-local-fitness-community/",
+    "https://ccrg.club/",
+    "https://trainerday.com/events/united-states/cape-coral-fort-myers-fl",
+    "https://www.meetup.com/cape-coral-art-center/",
+    "https://www.capecoral.gov/departments/parks_recreation/recreation_facilities/cape_coral_art_center/featured_events.php",
+    "https://www.legoland.com/florida/blog/things-to-do-in-cape-coral-in-january/",
+    "https://www.floridaweeklynewcomers.com/article/161,discover-the-creative-side-of-southwest-florida",
+    "https://flcapecoralweb.myvscloud.com/webtrac/web/search.html?location=90ccac&module=ar&_csrf_token=fc0X155Q0N183B270X4L2T4K5N6B5B5W665P4C5Q6H1E6N3X46680A5T4D706G104Q6152490D5M434I5D195R4R545K1F6L3Q5B676A5X5W675M0E5K4L5J6A1W705K4D",
+    "https://www.winknews.com/news/wink_stop/cape-coral-art-center-gives-southwest-florida-a-place-to-get-creative/article_36fed068-28e8-48bb-b83e-eeb75ef939f7.html",
+    "https://www.capecoralartleague.org/workshops",
+    "https://capartscenter.org/all-classes/",
+    "https://fortmyersbeachart.com/winter-show-somewhere/",
+    "https://gulfshorelife.com/things-to-do/holiday-events-in-swfl/",
+    "https://leanesuarezgroup.com/southwest-florida-december-2026-events-guide/",
+    "https://cm.puntagordachamber.com/events/calendar",
+    "https://www.pureflorida.com/events/",
+    "https://cm.puntagordachamber.com/events",
+    "https://calendagroup.com/blog/christmas-in-punta-gorda-2026-boat-parades-tree-lightings-and-holiday-events",
+    "https://kidseventsthisweek.com/fl/bonita-springs/christmas",
+    "https://kidseventsthisweek.com/fl/estero/christmas",
+    "https://eatplayswfl.com/events/punta-gorda",
+    "https://nz.trip.com/events/177291-2023-12-bonita-springs-collection"
+   ],
+   "requests": [
+    {
+     "inputTokens": 85319,
+     "outputTokens": 8761,
+     "searches": 6,
+     "cost": 0.0729,
+     "uncachedInput": 85319,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "max_tokens"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    }
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "job": "anything fun happening in Fort Myers: its event calendars, downtown, library, parks, colleges, breweries and venues",
+   "queries": [
+    "Fort Myers events January 2027",
+    "Lee County library events Fort Myers December 2026",
+    "downtown Fort Myers events this week",
+    "Fort Myers brewery trivia or live music schedule",
+    "Fort Myers jiu jitsu open mat or run club",
+    "Moi Space Wednesday night painting Fort Myers"
+   ],
+   "resultUrls": [
+    "https://www.eventworld.com/fort-myers-fl/concerts",
+    "https://unityoffortmyers.org/event/the-gathering/2027-01-03/",
+    "https://www.eventsfortmyers.com/events/january-music-walk-1cc27678",
+    "https://americanarenas.com/city/fort-myers-events/january/",
+    "https://picksbyevent.com/metros/fort-myers-fl/",
+    "https://www.whatsupfmb.com/events-on-fmb",
+    "https://www.artsume.com/programs/3ce8e2ad-9228-41af-826b-77ee000ecbd9",
+    "https://fortmyersflconcerts.com/",
+    "https://www.ticketcover.com/fort-myers/",
+    "https://fortmyers.gov/m/calendar/event/detail/7547",
+    "https://www.leefl.gov/m/newsflash/home/detail/195",
+    "https://www.leefl.gov/m/newsflash?cat=1",
+    "https://leelibrary.librarymarket.com/events/upcoming",
+    "https://www.pineisland-eagle.com/news/2026/12/library-system-to-welcome-all-ages-to-fandom-fest/",
+    "https://en.wikipedia.org/wiki/Lee_County_Library_System_(Florida)",
+    "https://www.gulfsider.com/events/fl/fort-myers/december-2026/",
+    "https://www.gulfsider.com/fl/host/lee-county-library-system/",
+    "https://www.gulfcoastnewsnow.com/article/lee-county-public-libraries-fort-myers-events/73522018",
+    "https://www.floridaweekly.com/fort-myers/fort-myers/arts-entertainment/what-to-do-where-to-go/what-to-do-and-where-to-go-in-fort-myers-this-week/article_4e4af2fd-b653-40ab-9904-7f1ff745fcd5.html",
+    "https://www.eventbrite.com/d/fl--estero/downtown-fort-myers-this-weekend/",
+    "https://www.eventbrite.com/d/fl--fort-myers/events--today/",
+    "https://www.eventbrite.com/d/fl--fort-myers/events--this-weekend/",
+    "https://www.floridaweekly.com/naples/arts-entertainment/artfest-fort-myers-unveils-an-immersive-2027-vip-experience/article_fe951fd4-ebfe-4257-940c-44717fdb466f.html",
+    "https://www.floridaweekly.com/fort-myers/fort-myers/what-to-do-where-to-go/article_ab422d58-a669-4227-be2c-882ddc86203b.html",
+    "https://www.floridaweekly.com/fort-myers/fort-myers/what-to-do-where-to-go/article_c3b749b4-3ea7-4962-8940-2704e92997f6.html",
+    "https://dailyfortmyers.com/events",
+    "https://eatplayswfl.com/events/fort-myers",
+    "http://www.fmbrew.com/",
+    "https://www.fmbrew.com/events/list/",
+    "https://www.fmbrew.com/events/month/?pagename=taproom-events&shortcode=71b9395d",
+    "https://www.fmbrew.com/event/trivia-night/",
+    "https://www.pineisland-eagle.com/news/community-news/2026/05/fort-myers-brewing-company-returns-with-grouperfest-2026-three-weekends-of-original-beers-live-music-and-southwest-florida-flavor/",
+    "https://www.lehighacrescitizen.com/2026/05/26/fort-myers-brewing-company-returns-with-grouperfest-2026-three-weekends-of-original-beers-live-music-and-southwest-florida-flavor/",
+    "https://www.roelensvacations.com/fort-myers-brewing-company-returns-with-grouperfest-2026-courtesy-cape-coral-breeze/",
+    "https://catalinaquintero.com/blog/live-music-southwest-florida-october-22-2026/",
+    "https://venunite.com/events/music-trivia-143",
+    "https://www.yelp.com/search?find_desc=Jiu+Jitsu&find_loc=North+Fort+Myers%2C+FL",
+    "https://www.openmatlocator.com/events/jom-om-1748-5-1100",
+    "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
+    "https://www.openmatlocator.com/gyms/state/florida/fort-myers",
+    "https://marcelopereirajiujitsu.com/",
+    "https://elev8grappling.com/schedule/",
+    "https://jiujitsuauthority.com/jiu-jitsu-open-mat/florida/",
+    "https://jiujitsunearme.org/gyms/florida/fort-myers/fight-me-combat-sports",
+    "https://jiujitsunearme.org/gyms/florida/fort-myers/fight-zone",
+    "https://jiujitsu-gyms.com/sample-site/black-tie-brazilian-jiu-jitsu-fort-myers-fort-myers-fl",
+    "https://www.floridaweekly.com/fort-myers/fort-myers/arts-entertainment/what-to-do-where-to-go/top-picks-this-week-in-fort-myers-and-sanibel-island-events/article_cf8f6bc1-9489-42ed-960a-b89c99f882cd.html",
+    "https://www.artinlee.org/event/paradise/",
+    "https://www.tripadvisor.com/Attraction_Review-g34230-d2646135-Reviews-Space_39_Art_Bar_Martini_Lounge-Fort_Myers_Florida.html",
+    "https://www.paintingwithatwist.com/studio/fort-myers/",
+    "https://oazis.app/en/whats-on/fort-myers/venues",
+    "https://oazis.app/en/venue/moi-space",
+    "https://fortmyersbeachart.com/events-calendar/",
+    "https://www.paintingwithatwist.com/studio/fort-myers/calendar/",
+    "https://en.wikipedia.org/wiki/McCollum_Hall_(Fort_Myers,_Florida)"
+   ],
+   "requests": [
+    {
+     "inputTokens": 99793,
+     "outputTokens": 7584,
+     "searches": 6,
+     "cost": 0.0738,
+     "uncachedInput": 99793,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 9,
+   "kept": 2,
+   "duplicates": 2
+  },
+  {
+   "job": "anything fun happening in North Fort Myers: its event calendars, downtown, library, parks, colleges, breweries and venues",
+   "queries": [
+    "North Fort Myers library events December 2026",
+    "North Fort Myers events January 2027",
+    "North Fort Myers brewery trivia live music",
+    "North Fort Myers park classes January 2027",
+    "Lee County library January 2027 adult program North Fort Myers",
+    "Coastal Dayz Brewery trivia schedule Fort Myers"
+   ],
+   "resultUrls": [
+    "https://www.leefl.gov/CivicAlerts.aspx?AID=195",
+    "https://en.wikipedia.org/wiki/Lee_County_Library_System_(Florida)",
+    "https://www.allsuperstarspreschool.com/post/superstar-outings-calm-low-key-holiday-fun-for-little-ones-in-cape-coral-fort-myers",
+    "https://leelibrary.librarymarket.com/events/upcoming",
+    "https://www.northfortmyersneighbor.com/news/community-news/2026/12/what-to-do-week-of-dec-7-13/",
+    "https://www.gulfsider.com/events/fl/fort-myers/december-2026/",
+    "https://www.rallytakesthetrain.com/christmas-events/jingle-bell-rockers-fort-myers-fl",
+    "https://kidseventsthisweek.com/fl/naples/christmas",
+    "https://239liveproductions.com/local/north-fort-myers/",
+    "https://www.bandsintown.com/c/north-fort-myers-fl",
+    "https://nfmchamber.org/community-insight/",
+    "https://www.northfortmyersneighbor.com/news/community-news/2026/12/southwest-florida-holiday-events-on-tap-through-december-and-january/",
+    "https://gofan.co/app/school/FL16976",
+    "https://www.corvettesofnaplesfl.com/event/drive-in-at-jax-fridays/2027-01-01/",
+    "https://www.corvettesofnaplesfl.com/event/drive-in-at-jax-fridays/2027-01-08/",
+    "https://www.sarasotawrestlingclub.com/events/north-fort-myers-iof-2027-01-10",
+    "https://americanarenas.com/city/fort-myers-events/january/",
+    "https://www.ticketcover.com/fort-myers/",
+    "https://www.visitfortmyers.com/listing/fort-myers-brewing-company/59240",
+    "https://www.tripadvisor.com/Attraction_Review-g34230-d6802754-Reviews-Fort_Myers_Brewing_Company-Fort_Myers_Florida.html",
+    "http://www.fmbrew.com/",
+    "https://www.visitfortmyers.com/visit/editorial/local-breweries-offer-beer-lovers-variety-fun-and-friendship",
+    "https://www.fmbrew.com/event/trivia-night/",
+    "https://www.ftmyersmagazine.com/guide-breweriesbrewpubs",
+    "https://swampcatbrewco.com/",
+    "https://pointybelbrew.com/",
+    "https://venunite.com/events/music-trivia-143",
+    "https://www.leefl.gov/1235/North-Fort-Myers-Recreation-Center",
+    "https://www.i9sports.com/programs/north-fort-myers-park-and-recreation-center-north-fort-myers-park-and-recreation-cen-baseball-instructional-program-january-2027/201743",
+    "https://www.i9sports.com/venues/north-fort-myers-park-and-recreation-center-north-fort-myers-park-and-recreation-cen-youth-sports-programs/12447",
+    "https://www.varsitytutors.com/k12/school/north-fort-myers-high-school-fl",
+    "https://www.i9sports.com/franchises/n-ft-myers-n-cape-coral-lehigh-acres-fl/560",
+    "https://gofan.co/app/school/FL16976",
+    "https://en.wikipedia.org/wiki/John_Yarbrough_Linear_Park",
+    "https://www.sportsengine.com/org/north-fort-myers-babe-ruth-league-inc/program/spring-recreational-baseball",
+    "https://www.i9sports.com/venues/north-fort-myers-park-and-recreation-center-north-fort-myers-park-and-recreation-cen-youth-sports-programs/baseball/12447",
+    "https://en.wikipedia.org/wiki/Lakes_Regional_Park",
+    "https://www.leegov.com/library/programs",
+    "https://en.wikipedia.org/wiki/Lee_County_Library_System_(Florida)",
+    "https://www.gulfmainmagazine.com/2026/04/16/569639/check-out-the-local-library-",
+    "https://leelibrary.librarymarket.com/events/list",
+    "https://leelibrary.librarymarket.com/event/books-banter-101825",
+    "https://floridaliteracy.org/search/search.php?type=services&county=Lee",
+    "https://leelibrary.librarymarket.com/events/upcoming",
+    "https://leelibrary.librarymarket.com/event/adult-stem-7",
+    "https://leelibrary.librarymarket.com/event/adult-stem-1",
+    "https://www.leegov.com/library/literacy",
+    "https://coastaldayzbrewery.com/",
+    "https://coastaldayzbrewery.com/events/harry-potter-trivia/",
+    "https://coastaldayzbrewery.com/events/2024-year-in-review-trivia-night/",
+    "https://coastaldayzbrewery.com/events/holiday-hourz-12-10pm-2/",
+    "https://coastaldayzbrewery.com/events/wine-trivia/",
+    "https://coastaldayzbrewery.com/events/general-knowledge-trivia-21/",
+    "https://coastaldayzbrewery.com/events/friends-trivia/",
+    "https://coastaldayzbrewery.com/events/closed-for-renovations/",
+    "https://venunite.com/events/music-trivia-143",
+    "https://venunite.com/events/general-knowledge-trivia-94"
+   ],
+   "requests": [
+    {
+     "inputTokens": 81136,
+     "outputTokens": 5614,
+     "searches": 6,
+     "cost": 0.0709,
+     "uncachedInput": 81136,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    }
+   ],
+   "candidates": 6,
+   "kept": 0,
+   "duplicates": 2
+  },
+  {
+   "job": "anything fun happening in Punta Gorda: its event calendars, downtown, library, parks, colleges, breweries and venues",
+   "queries": [
+    "Punta Gorda events January 2027",
+    "Punta Gorda Charlotte County library events December 2026",
+    "Punta Gorda brewery trivia music December 2026",
+    "Punta Gorda downtown weekly event",
+    "Punta Gorda FL weekly run club yoga class schedule",
+    "Punta Gorda New Year's Eve 2026 Fishermen's Village"
+   ],
+   "resultUrls": [
+    "https://cm.puntagordachamber.com/events",
+    "https://festivalnet.com/99273/Punta-Gorda-Florida/Craft-Shows/ShopFest-January",
+    "https://www.artfestival.com/festivals/Punta-gorda-sullivan-street-craft-festival",
+    "https://www.escape-to-sarasota.com/january-sarasota-events.html",
+    "https://www.paragonfestivals.com/festival/punta-gorda-seafood-music-festival-2027/",
+    "https://en.wikipedia.org/wiki/2027_in_sports",
+    "https://en.wikipedia.org/wiki/2027_in_Grenada",
+    "https://oazis.app/en/venue/charlotte-harbor-event-and-conference-center-punta-gorda",
+    "https://oazis.app/en/event/free-fun-pg-boat-club-social-evening-for-boaters-and",
+    "https://charlottecountyfl.libcal.com/event/16860609",
+    "https://charlottecountyfl.libcal.com/event/16024239",
+    "https://charlottecountyfl.libcal.com/calendar/lib?cid=17654&t=d&d=0000-00-00&cal=17654&audience=6063&inc=0",
+    "https://charlottecountyfl.libcal.com/?rm=CALENDAR+OF+EV0%7C%7C%7C1%7C%7C%7C0%7C%7C%7Ctrue",
+    "https://allevents.in/punta-gorda-fl/this-weekend",
+    "https://allevents.in/org/charlotte-county-library-system/13289654",
+    "https://239liveproductions.com/events/event-rp1av/",
+    "https://fun4swflkids.com/calendar/eventdetail/45152/18/dog-tales-at-punta-gorda-charlotte-library?tmpl=component",
+    "https://eatplayswfl.com/events/punta-gorda",
+    "https://www.tripadvisor.com/Attraction_Review-g34583-d7705973-Reviews-or10-Fat_Point_Brewing-Punta_Gorda_Florida.html",
+    "https://www.tripadvisor.com/ShowUserReviews-g34583-d7705973-r649573821-Fat_Point_Brewing-Punta_Gorda_Florida.html",
+    "https://oazis.app/en/event/trivia-night-at-pi-local",
+    "https://oazis.app/en/event/trivia-night-at-celtic-ray-public-house",
+    "https://eatplayswfl.com/events/punta-gorda",
+    "https://pointremovebrewingcompany.com/calendar/events/",
+    "https://rivierabarandgrillpuntagorda.com/live-entertainment/",
+    "https://celticray.net/our-events/",
+    "https://porticobrewing.com/upcoming-events",
+    "https://en.wikipedia.org/wiki/Punta_Gorda_station",
+    "https://www.pureflorida.com/events/weekly-happenings/",
+    "https://www.eventbrite.com/d/fl--punta-gorda/events--this-weekend/",
+    "https://www.pureflorida.com/blog/post/things-to-do-in-december-in-punta-gorda-englewood-beach/",
+    "https://allevents.in/punta-gorda-fl/this-weekend",
+    "https://www.yoursun.com/evvnt-calendar-for-db-saturday-gondo/article_c2df8b79-2bb6-45dd-958e-23932f9271f5.html",
+    "https://en.wikipedia.org/wiki/Harborwalk",
+    "https://www.puntagordaflorida.com/events/",
+    "https://everythingpuntagorda.com/event/dont-miss-the-downtown-punta-gorda-farmers-market-open-every-saturday-8-am-to-1-pm-the-freshest-produce-and-speciality-items-the-area-has-to-offer/2026-11-21/",
+    "https://everythingpuntagorda.com/events/",
+    "https://www.ymcaswfl.org/schedules/get-pdf?locations=Punta+Gorda+YMCA",
+    "https://pgica.clubexpress.com/content.aspx?page_id=4001&club_id=799073&action=cira&vm=MonthView",
+    "https://www.ymcaswfl.org/schedules",
+    "https://www.yoursun.com/coastal/health/health-wellness-happenings/article_c763ccc4-e873-11ef-9460-7b98b93bd88b.html",
+    "https://www.pureflorida.com/things-to-do/spas-wellness/yoga/",
+    "https://wellway.com/wellness-club-locations/babcock-ranch-florida/",
+    "https://classpass.com/studios/anytime-fitness-punta-gorda",
+    "https://pgica.org/content.aspx?page_id=4001&club_id=799073&action=cira&vm=MonthView",
+    "https://cm.puntagordachamber.com/list/member/the-yoga-sanctuary-753",
+    "https://www.visitflorida.com/event/fishermens-village-new-years-eve-celebration/4659/",
+    "https://www.pureflorida.com/event/new-years-eve-celebration-fireworks-display-at-fishermens-village/3098/",
+    "https://cm.puntagordachamber.com/events",
+    "https://www.fishermensvillage.com/dine",
+    "https://www.fishermensvillage.com/event/new-year-s-eve-celebration-fireworks-display-2026-12-31",
+    "https://www.fivestarrealty.com/christmas-holiday-events-in-punta-gorda-fl-2026/",
+    "https://en.wikipedia.org/wiki/Fishermen%27s_Village_(Florida)",
+    "https://calendagroup.com/blog/christmas-in-punta-gorda-2026-boat-parades-tree-lightings-and-holiday-events",
+    "https://fun4swflkids.com/calendar/eventdetail/16169/364/new-year-s-eve-celebration-at-fishermen-s-village",
+    "https://en.wikipedia.org/wiki/Harborwalk"
+   ],
+   "requests": [
+    {
+     "inputTokens": 88233,
+     "outputTokens": 7409,
+     "searches": 6,
+     "cost": 0.0725,
+     "uncachedInput": 88233,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    }
+   ],
+   "candidates": 4,
+   "kept": 3
+  },
+  {
+   "job": "anything fun happening in Bonita Springs: its event calendars, downtown, library, parks, colleges, breweries and venues",
+   "queries": [
+    "Bonita Springs events December 2026",
+    "Bonita Springs library events January 2027",
+    "Bonita Springs brewery trivia live music",
+    "Bonita Springs Parks and Recreation classes",
+    "Center for the Arts Bonita Springs January 2027 shows",
+    "Bonita Springs Public Library Together We Twirl January 7"
+   ],
+   "resultUrls": [
+    "https://allevents.in/bonita-springs/december",
+    "https://allevents.in/bonita-springs/christmas--december",
+    "https://allevents.in/bonita-springs/holiday",
+    "https://lindseymoffat.com/blog/downtown-bonita-springs-holiday-stroll-adds-banyan-square-this-december",
+    "https://www.gulfsider.com/events/fl/bonita-springs/december-2026/",
+    "https://americanarenas.com/city/bonita-springs-events/december/",
+    "https://en.wikipedia.org/wiki/Bonita_Springs_High_School",
+    "https://oazis.app/en/event/holiday-in-the-park-2026",
+    "https://www.jujugurgel.com/post/lee-county-holiday-guide",
+    "https://en.wikipedia.org/wiki/Lee_County_Library_System_(Florida)",
+    "https://oazis.app/en/event/ez-science-for-kids-bonita-2027-01-28",
+    "https://oazis.app/en/event/january-floral-arrangement-class",
+    "https://oazis.app/en/event/lego-club-bonita-2027-01-14",
+    "https://venunite.com/events/homeschool-library-expo-teen-edition",
+    "https://venunite.com/events/paint-heal-a-new-heart-a-new-start-2027-edition",
+    "https://venunite.com/events/homeschool-library-expo-prek-edition",
+    "https://venunite.com/events/download-drop-in-8",
+    "https://venunite.com/events/homeschool-library-expo-kids-edition",
+    "https://www.eventbrite.com/e/bonita-springs-trivia-night-riptide-brewing-company-tickets-1984845274647",
+    "https://www.visitfortmyers.com/visit/editorial/local-breweries-offer-beer-lovers-variety-fun-and-friendship",
+    "https://www.brasstapbeerbar.com/bonita",
+    "https://www.riptidebrewingcompany.com/",
+    "https://www.gulfcoastfloridahomes.com/whats-on-tap-thing-are-brewing-in-southwest-florida/",
+    "https://239onlyinnaples.com/article/naples-fl-brewery-and-craft-beer-guide",
+    "https://bonitabrewfest.com/",
+    "https://oazis.app/en/venue/arts-bonita-performing-arts-center-center-for-the-arts-bonit",
+    "https://www.cantonfair.net/event/46256-bonita-brew-fest",
+    "https://www.bonitaspringsparks.org/home",
+    "https://www.bonitaspringsparks.org/news/what_s_new/recreation_center_upcoming_classes",
+    "https://www.bonitaspringsparks.org/news/what_s_new/summer_classes_rec",
+    "https://www.bonitaspringsparks.org/news/what_s_new/get_a_membership_to_the_recreation_center_",
+    "https://www.bonitaspringsparks.org/news/what_s_new/fall_activities",
+    "https://www.bonitaspringsparks.org/news/what_s_new/recreation_center_update_1_25",
+    "https://www.bonitaspringsparks.org/news/what_s_new/spring_yoga",
+    "https://www.bonitaspringsparks.org/news/what_s_new/new_year_2024",
+    "https://www.bonitaspringsparks.org/news/what_s_new/upcoming_classes_in_january",
+    "https://www.bonitaspringsparks.org/news/what_s_new/news_200",
+    "https://allevents.in/bonita-springs/concerts",
+    "https://www.vividseats.com/center-for-the-arts-of-bonita-springs-tickets/venue/16702",
+    "https://www.eventsnaples.com/events/improv-comedy-art-show-improv-10e2125b",
+    "https://www.outhere.guide/place/bonita-springs-51af/events",
+    "https://americanarenas.com/city/bonita-springs-events/january/",
+    "https://americanarenas.com/venue/hinman-auditorium-at-center-for-the-arts-of-bonita-springs/",
+    "https://americanarenas.com/city/bonita-springs-events/shows/",
+    "https://www.eventsbonita.com/events/improv-comedy-art-show-improv-10e2125b",
+    "https://nightout.com/venues/center-for-the-arts-of-bonita-springs",
+    "https://www.fortmyerstheater.com/venues/center-for-the-arts-of-bonita-springs",
+    "https://familyeventsswfl.com/events/2348",
+    "https://www.leefl.gov/1254/Bonita-Springs-Public-Library",
+    "https://maps.apple.com/place?place-id=ICFF6FCE1EF1E8CA6",
+    "https://www.cityofbonitasprings.org/news/what_s_new/activities_at_the_bonita_springs_public_library_",
+    "https://en.wikipedia.org/wiki/Lee_County_Library_System_(Florida)",
+    "https://leelibrary.librarymarket.com/event/study-room-reservation-bonita-springs",
+    "https://venunite.com/events/homeschool-library-expo-teen-edition",
+    "https://leelibrary.librarymarket.com/",
+    "https://leelibrary.librarymarket.com/events/upcoming"
+   ],
+   "requests": [
+    {
+     "inputTokens": 84297,
+     "outputTokens": 7298,
+     "searches": 6,
+     "cost": 0.0721,
+     "uncachedInput": 84297,
+     "cacheWrite": 0,
+     "cacheRead": 0,
+     "stopReason": "end_turn"
+    }
+   ],
+   "searchResults": [
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 9
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 10
+    },
+    {
+     "ok": true,
+     "results": 9
+    }
+   ],
+   "candidates": 9,
+   "kept": 4
+  }
+ ]
+}
