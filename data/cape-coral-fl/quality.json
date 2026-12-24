@@ -1,7 +1,7 @@
 {
- "at": "2026-12-23T11:43:23",
+ "at": "2026-12-24T11:37:18",
  "days": 14,
- "eventsPerDay": 5.6,
+ "eventsPerDay": 5.4,
  "confirmedFreePerDay": 0.4,
  "likelyFreePerDay": 0.0,
  "freeTrialsPerDay": 0.1,
@@ -26,16 +26,16 @@
   "content or creative studio",
   "volunteering"
  ],
- "kindsOfThings": 26,
+ "kindsOfThings": 24,
  "categories": 10,
  "places": 36,
- "pctKnownPrice": 22,
- "pctKnownStartTime": 85,
+ "pctKnownPrice": 21,
+ "pctKnownStartTime": 83,
  "pctKnownAge": 3,
  "pct21Plus": 0,
  "pctMaybeNotPublic": 0,
- "pctBeginnerFriendly": 15,
- "pctUnconfirmed": 26,
- "aiPicks": 51,
+ "pctBeginnerFriendly": 16,
+ "pctUnconfirmed": 25,
+ "aiPicks": 49,
  "aiPickFailureRate": 48
 }

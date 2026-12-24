@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23T11:44:03",
+ "at": "2026-12-24T11:37:52",
  "days": 14,
- "eventsPerDay": 18.6,
+ "eventsPerDay": 19.0,
  "confirmedFreePerDay": 0.1,
- "likelyFreePerDay": 0.3,
+ "likelyFreePerDay": 0.4,
  "freeTrialsPerDay": 0.0,
- "octoberKinds": "9 of 34",
+ "octoberKinds": "11 of 34",
  "octoberKindsMissing": [
   "fencing",
   "welding",
@@ -24,8 +24,6 @@
   "tech or AI meetup",
   "film screening",
   "art opening or art night",
-  "tasting",
-  "pop-up or market",
   "festival",
   "choir or ensemble",
   "theatre",
@@ -33,8 +31,8 @@
   "content or creative studio",
   "volunteering"
  ],
- "kindsOfThings": 45,
- "categories": 6,
+ "kindsOfThings": 44,
+ "categories": 8,
  "places": 68,
  "pctKnownPrice": 8,
  "pctKnownStartTime": 93,
@@ -42,7 +40,7 @@
  "pct21Plus": 0,
  "pctMaybeNotPublic": 2,
  "pctBeginnerFriendly": 5,
- "pctUnconfirmed": 20,
- "aiPicks": 167,
+ "pctUnconfirmed": 18,
+ "aiPicks": 166,
  "aiPickFailureRate": 72
 }
