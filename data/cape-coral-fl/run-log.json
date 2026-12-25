@@ -1,5 +1,53 @@
 [
  {
+  "at": "2026-12-25T11:40:39",
+  "saved": 98,
+  "sources": 7,
+  "failed": {
+   "violinaples-com-jsonld": "found 0 events, kept the old ones"
+  },
+  "quality": {
+   "days": 14,
+   "eventsPerDay": 5.2,
+   "confirmedFreePerDay": 0.4,
+   "likelyFreePerDay": 0.0,
+   "freeTrialsPerDay": 0.1,
+   "octoberKinds": "16 of 34",
+   "octoberKindsMissing": [
+    "fencing",
+    "welding",
+    "woodworking",
+    "weaving or fiber arts",
+    "improv or comedy class",
+    "pickleball",
+    "table tennis",
+    "chess",
+    "book club",
+    "public speaking",
+    "lecture or talk",
+    "film screening",
+    "art opening or art night",
+    "tasting",
+    "choir or ensemble",
+    "author event",
+    "content or creative studio",
+    "volunteering"
+   ],
+   "kindsOfThings": 24,
+   "categories": 9,
+   "places": 36,
+   "pctKnownPrice": 22,
+   "pctKnownStartTime": 84,
+   "pctKnownAge": 3,
+   "pct21Plus": 0,
+   "pctMaybeNotPublic": 0,
+   "pctBeginnerFriendly": 16,
+   "pctUnconfirmed": 25,
+   "aiPicks": 49,
+   "aiPickFailureRate": 48
+  }
+ },
+ {
   "at": "2026-12-24T11:37:18",
   "saved": 101,
   "sources": 7,

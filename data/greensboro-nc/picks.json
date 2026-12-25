@@ -34,7 +34,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "jiu jitsu and combat sports: open mats a",
    "failedChecks": 0
   },
@@ -57,7 +57,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "fitness: group workouts, run clubs, park",
    "failedChecks": 0
   },
@@ -80,7 +80,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "fitness: group workouts, run clubs, park",
    "failedChecks": 0
   },
@@ -103,7 +103,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "fitness: group workouts, run clubs, park",
    "failedChecks": 0,
    "unsupported": [
@@ -129,7 +129,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "fitness: group workouts, run clubs, park",
    "failedChecks": 0
   },
@@ -152,7 +152,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "fitness: group workouts, run clubs, park",
    "failedChecks": 0
   },
@@ -175,7 +175,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "fitness: group workouts, run clubs, park",
    "failedChecks": 0,
    "unsupported": [
@@ -201,7 +201,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "style and self-expression: thrift and vi",
    "failedChecks": 0,
    "unsupported": [
@@ -227,7 +227,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "style and self-expression: thrift and vi",
    "failedChecks": 0,
    "startsOn": "2027-01-01",
@@ -254,7 +254,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "outdoors: group hikes, trail events, par",
    "failedChecks": 0
   },
@@ -277,7 +277,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "places to meet people around 19-25, incl",
    "failedChecks": 0
   },
@@ -300,7 +300,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "competitions or anything with real stake",
    "failedChecks": 0
   },
@@ -323,7 +323,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "anything fun happening in Greensboro: it",
    "failedChecks": 0
   },
@@ -346,7 +346,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "anything fun happening in High Point: it",
    "failedChecks": 0
   },
@@ -371,7 +371,8 @@
    "ages": "",
    "checked": "2026-12-24",
    "job": "anything fun happening in Winston-Salem:",
-   "failedChecks": 0
+   "failedChecks": 1,
+   "lastProblem": "page didn't load (HTTP 403)"
   },
   {
    "title": "Music Bingo with Trivia Knights",
@@ -392,33 +393,9 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "job": "anything fun happening in Winston-Salem:",
    "failedChecks": 0
-  },
-  {
-   "title": "Music Trivia Night at Krafty Sloth Taphouse",
-   "date": "2026-12-24",
-   "endDate": "",
-   "weekday": "Thursday",
-   "start": "19:00",
-   "end": "",
-   "place": "Krafty Sloth Taphouse",
-   "town": "Burlington",
-   "cost": "",
-   "url": "https://www.alamancepop.com/",
-   "why": "A music-themed trivia night at a downtown-area taphouse before the holiday weekend.",
-   "tag": "music",
-   "kind": "music trivia night",
-   "doing": "join",
-   "beginner": null,
-   "solo": null,
-   "trial": null,
-   "ages": "",
-   "checked": "2026-12-23",
-   "job": "anything fun happening in Burlington: it",
-   "failedChecks": 1,
-   "lastProblem": "event name isn't on the page"
   },
   {
    "title": "Intro to Pickleball class",
@@ -437,7 +414,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -457,7 +434,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -477,7 +454,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -497,7 +474,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -520,7 +497,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -538,7 +515,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run, beer after",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -556,7 +533,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -574,7 +551,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -592,7 +569,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -610,7 +587,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Live jazz downtown",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -625,7 +602,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -643,7 +620,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -661,7 +638,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -679,7 +656,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -697,7 +674,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -715,7 +692,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -733,7 +710,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Get up and play, or just watch",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -751,7 +728,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -766,7 +743,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -784,7 +761,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -802,7 +779,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Paint with others",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -817,7 +794,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -832,7 +809,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Outdoor dance workout",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -850,7 +827,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -868,7 +845,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -886,7 +863,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Live jazz",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -901,7 +878,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -916,7 +893,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -934,7 +911,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -952,7 +929,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -970,7 +947,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -985,7 +962,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1003,7 +980,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Open music session",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1021,7 +998,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1039,7 +1016,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1057,7 +1034,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1075,7 +1052,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1093,7 +1070,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1111,7 +1088,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Bring an instrument or just listen",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1129,7 +1106,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1147,7 +1124,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1165,7 +1142,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free run/walk, free beer after",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1183,7 +1160,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Group bike ride",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1198,7 +1175,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1216,7 +1193,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1234,7 +1211,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1252,7 +1229,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1270,7 +1247,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1288,7 +1265,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1306,7 +1283,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1321,7 +1298,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1339,7 +1316,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1354,7 +1331,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1369,7 +1346,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1384,7 +1361,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1402,7 +1379,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1420,7 +1397,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1435,7 +1412,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1450,7 +1427,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1465,7 +1442,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1480,7 +1457,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1495,7 +1472,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1510,7 +1487,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1525,7 +1502,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1543,7 +1520,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1558,7 +1535,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1576,7 +1553,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Live jazz",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1591,7 +1568,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Live band",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   },
   {
@@ -1606,7 +1583,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "Free group run",
    "tag": "sport",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1624,7 +1601,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1642,7 +1619,7 @@
    "url": "https://www.downtowngreensboro.org/post/weekly-recurring-events-in-downtown-greensboro",
    "why": "",
    "tag": "",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0,
    "unsupported": [
     "cost"
@@ -1664,7 +1641,7 @@
    "unsupported": [
     "cost"
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "failedChecks": 0
   }
  ],
