@@ -1,7 +1,7 @@
 {
- "at": "2026-12-25T11:40:39",
+ "at": "2026-12-26T10:45:06",
  "days": 14,
- "eventsPerDay": 5.2,
+ "eventsPerDay": 5.1,
  "confirmedFreePerDay": 0.4,
  "likelyFreePerDay": 0.0,
  "freeTrialsPerDay": 0.1,
@@ -28,14 +28,14 @@
  ],
  "kindsOfThings": 24,
  "categories": 9,
- "places": 36,
+ "places": 37,
  "pctKnownPrice": 22,
- "pctKnownStartTime": 84,
+ "pctKnownStartTime": 83,
  "pctKnownAge": 3,
  "pct21Plus": 0,
  "pctMaybeNotPublic": 0,
- "pctBeginnerFriendly": 16,
- "pctUnconfirmed": 25,
+ "pctBeginnerFriendly": 17,
+ "pctUnconfirmed": 18,
  "aiPicks": 49,
  "aiPickFailureRate": 48
 }
