@@ -60,7 +60,8 @@
     "place": "Snappers Comedy Club Fort Myers",
     "town": "Fort Myers"
    },
-   "failedChecks": 0
+   "failedChecks": 1,
+   "lastProblem": "page didn't load (HTTP 500)"
   },
   {
    "startsOn": "",
@@ -84,7 +85,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "improv, acting classes, theatre, comedy ",
    "claimed": {
     "weekday": "Monday",
@@ -116,7 +117,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "martial arts: jiu jitsu and other open m",
    "claimed": {
     "weekday": "Friday",
@@ -148,7 +149,7 @@
    "solo": true,
    "trial": true,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "martial arts: jiu jitsu and other open m",
    "claimed": {
     "weekday": "Saturday",
@@ -181,7 +182,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Tuesday",
@@ -213,7 +214,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Wednesday",
@@ -247,7 +248,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Friday",
@@ -281,7 +282,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Wednesday",
@@ -314,7 +315,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Wednesday",
@@ -349,7 +350,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Saturday",
@@ -381,7 +382,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Friday",
@@ -413,7 +414,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "music: DJ nights, beat battles, producer",
    "claimed": {
     "date": "2027-01-03",
@@ -422,40 +423,6 @@
     "end": "16:00",
     "place": "Bar 17",
     "town": "Punta Gorda"
-   },
-   "failedChecks": 0
-  },
-  {
-   "startsOn": "",
-   "freshness": "",
-   "unsupported": "",
-   "title": "DJ Anthony Styles LIVE at Bay Street Yard",
-   "date": "2026-12-26",
-   "endDate": "",
-   "weekday": "Saturday",
-   "start": "22:00",
-   "end": "01:30",
-   "place": "Bay Street Yard",
-   "town": "Fort Myers",
-   "cost": "",
-   "url": "https://www.eventsbonita.com/events/dj-anthony-styles-d1b1701b",
-   "why": "Late-night DJ set at a big outdoor yard venue, good for a Saturday dance night.",
-   "tag": "music",
-   "kind": "dj night",
-   "doing": "watch",
-   "beginner": null,
-   "solo": true,
-   "trial": null,
-   "ages": "",
-   "checked": "2026-12-26",
-   "job": "music: DJ nights, beat battles, producer",
-   "claimed": {
-    "date": "2026-12-26",
-    "weekday": "Saturday",
-    "start": "22:00",
-    "end": "01:30",
-    "place": "Bay Street Yard",
-    "town": "Fort Myers"
    },
    "failedChecks": 0
   },
@@ -481,7 +448,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "music: DJ nights, beat battles, producer",
    "claimed": {
     "weekday": "Monday",
@@ -513,7 +480,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "cooking and baking classes, food festiva",
    "claimed": {
     "date": "2026-12-27",
@@ -546,7 +513,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "tech: AI and coding meetups, hackathons,",
    "claimed": {
     "date": "2026-12-29",
@@ -585,7 +552,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "talks: science, brain, psychology and te",
    "claimed": {
     "date": "2027-01-13",
@@ -622,7 +589,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "style and self-expression: thrift and vi",
    "claimed": {
     "date": "2027-01-01",
@@ -656,7 +623,7 @@
    "solo": true,
    "trial": null,
    "ages": "all ages",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "content creation: creator meetups, studi",
    "claimed": {
     "date": "2027-01-04",
@@ -691,7 +658,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "meeting people: social clubs, language e",
    "claimed": {
     "weekday": "Friday",
@@ -725,7 +692,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "meeting people: social clubs, language e",
    "claimed": {
     "weekday": "Thursday",
@@ -759,7 +726,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2026-12-31",
@@ -798,7 +765,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2026-12-27",
@@ -837,7 +804,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "weekday": "Saturday",
@@ -871,7 +838,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "weekday": "Saturday",
@@ -904,7 +871,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2027-01-02",
@@ -937,7 +904,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2026-12-23",
@@ -971,7 +938,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "anything fun happening in Fort Myers: it",
    "claimed": {
     "date": "2026-12-30",
@@ -1005,7 +972,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "anything fun happening in Fort Myers: it",
    "claimed": {
     "date": "2027-01-03",
@@ -1041,7 +1008,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "date": "2026-12-31",
@@ -1076,7 +1043,7 @@
    "solo": null,
    "trial": null,
    "ages": "all ages",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "date": "2027-01-02",
@@ -1112,7 +1079,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "weekday": "Tuesday",
@@ -1146,7 +1113,7 @@
    "solo": true,
    "trial": false,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "anything fun happening in Bonita Springs",
    "claimed": {
     "date": "2026-12-29",
@@ -1180,7 +1147,7 @@
    "solo": true,
    "trial": false,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "anything fun happening in Bonita Springs",
    "claimed": {
     "date": "2027-01-05",
@@ -1214,7 +1181,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "job": "anything fun happening in Bonita Springs",
    "claimed": {
     "date": "2027-01-08",
