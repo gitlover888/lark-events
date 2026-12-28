@@ -405,6 +405,15 @@
   "lon": -79.9047462
  },
  {
+  "site": "elizabethpizzabridford.com",
+  "url": "https://www.elizabethpizzabridford.com/",
+  "name": "Elizabeth's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "Greensboro",
+  "lat": 36.0565063,
+  "lon": -79.90455
+ },
+ {
   "site": "locations.michaels.com",
   "url": "https://locations.michaels.com/nc/greensboro/3852",
   "name": "Michaels",
@@ -568,7 +577,7 @@
  },
  {
   "site": "jasonsdeli.com",
-  "url": "https://www.jasonsdeli.com/restaurants/greensboro-deli",
+  "url": "https://www.jasonsdeli.com/locations/nc/greensboro/3326-w-friendly-ave/",
   "name": "Jason's Deli",
   "kind": "amenity=restaurant",
   "town": "",
@@ -725,8 +734,8 @@
   "name": "Sapporo Fantasy Japanese Steak",
   "kind": "amenity=restaurant",
   "town": "",
-  "lat": 36.1141401,
-  "lon": -79.8348032
+  "lat": 36.1141875,
+  "lon": -79.834858
  },
  {
   "site": "goldendragongreensboronc.com",
@@ -1429,15 +1438,6 @@
   "town": "",
   "lat": 35.9291876,
   "lon": -79.8132829
- },
- {
-  "site": "order.corelifeeatery.com",
-  "url": "https://order.corelifeeatery.com/menu/corelife-greensboro?showInfoModal=true",
-  "name": "CoreLife Eatery",
-  "kind": "amenity=restaurant",
-  "town": "",
-  "lat": 36.092279,
-  "lon": -79.8146725
  },
  {
   "site": "baobaokitchen.com",
@@ -2637,6 +2637,15 @@
   "lon": -79.8769927
  },
  {
+  "site": "benchtavern.wixsite.com",
+  "url": "https://benchtavern.wixsite.com/bench",
+  "name": "Bench Tavern",
+  "kind": "amenity=bar",
+  "town": "",
+  "lat": 36.1038552,
+  "lon": -79.818582
+ },
+ {
   "site": "skatelandusa.com",
   "url": "https://skatelandusa.com/Skateland_USA_North/West_Rink_Schedule.html",
   "name": "Skateland USA West",
@@ -3159,6 +3168,15 @@
   "lon": -79.7898046
  },
  {
+  "site": "elizabethpizzasummit.com",
+  "url": "https://www.elizabethpizzasummit.com/",
+  "name": "Elizabeth's Pizza",
+  "kind": "amenity=restaurant",
+  "town": "",
+  "lat": 36.083979,
+  "lon": -79.7765003
+ },
+ {
   "site": "heritagehillbanquets.com",
   "url": "https://heritagehillbanquets.com/",
   "name": "Heritage Hill Banquets",
@@ -3231,8 +3249,8 @@
   "lon": -79.9758801
  },
  {
-  "site": "mrkirinjapanesekitchen.com",
-  "url": "https://mrkirinjapanesekitchen.com/",
+  "site": "greensboroasianfood.com",
+  "url": "https://www.greensboroasianfood.com/",
   "name": "Mr. Kirin Japanese Kitchen",
   "kind": "amenity=restaurant",
   "town": "",
@@ -3589,15 +3607,6 @@
   "town": "",
   "lat": 36.0705379,
   "lon": -79.9580938
- },
- {
-  "site": "33andelmcoffeehouse.com",
-  "url": "https://33andelmcoffeehouse.com/",
-  "name": "33 & Elm Coffee House",
-  "kind": "amenity=cafe",
-  "town": "",
-  "lat": 36.0635981,
-  "lon": -79.8070257
  },
  {
   "site": "smithhollowfarm.com",
@@ -5365,7 +5374,7 @@
  },
  {
   "site": "crackerbarrel.com",
-  "url": "https://www.crackerbarrel.com/Locations/States/nc/greensboro/107/",
+  "url": "https://www.crackerbarrel.com/locations/states/nc/greensboro/107",
   "name": "Cracker Barrel",
   "kind": "amenity=restaurant",
   "town": "Greensboro",
@@ -5886,6 +5895,15 @@
   "lon": -79.7886711
  },
  {
+  "site": "puttputt.com",
+  "url": "https://puttputt.com/highpoint-nc/",
+  "name": "Putt-Putt",
+  "kind": "leisure=miniature_golf",
+  "town": "High Point",
+  "lat": 35.9882274,
+  "lon": -80.0256247
+ },
+ {
   "site": "cityofgraham.com",
   "url": "https://www.cityofgraham.com/historical-museum/",
   "name": "Graham Historical Museum",
@@ -6064,6 +6082,15 @@
   "town": "",
   "lat": 36.1104747,
   "lon": -79.8629328
+ },
+ {
+  "site": "forsythtech.edu",
+  "url": "https://www.forsythtech.edu/about-forsyth/contact-details/locations/",
+  "name": "Forsyth Tech Mazie S. Woodruff Center",
+  "kind": "amenity=college",
+  "town": "Winston-Salem",
+  "lat": 36.1501381,
+  "lon": -80.2129966
  },
  {
   "site": "bryanpark.com",
