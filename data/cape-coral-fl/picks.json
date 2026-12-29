@@ -1,6 +1,6 @@
 {
  "note": "Written by ai_picks.py. Every pick was checked against its own page.",
- "updated": "2026-12-23",
+ "updated": "2026-12-29",
  "model": "claude-haiku-5-5",
  "area": {
   "state": "fl",
@@ -14,17 +14,17 @@
  },
  "verifier": "2026-12-21-records",
  "usage": {
-  "calls": 19,
-  "searches": 114,
-  "input_tokens": 1614575,
-  "output_tokens": 100537,
-  "cost": 1.4016
+  "calls": 0,
+  "searches": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost": 0.0
  },
  "stoppedBy": "",
  "jobs": 19,
- "found": 82,
- "kept": 37,
- "kinds": 28,
+ "found": 0,
+ "kept": 0,
+ "kinds": 0,
  "picks": [
   {
    "startsOn": "",
@@ -50,7 +50,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-26",
+   "checked": "2026-12-29",
    "job": "improv, acting classes, theatre, comedy ",
    "claimed": {
     "date": "2027-01-01",
@@ -60,8 +60,7 @@
     "place": "Snappers Comedy Club Fort Myers",
     "town": "Fort Myers"
    },
-   "failedChecks": 2,
-   "lastProblem": "page didn't load (HTTP 503)"
+   "failedChecks": 0
   },
   {
    "startsOn": "",
@@ -85,7 +84,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "improv, acting classes, theatre, comedy ",
    "claimed": {
     "weekday": "Monday",
@@ -117,7 +116,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "martial arts: jiu jitsu and other open m",
    "claimed": {
     "weekday": "Friday",
@@ -149,7 +148,7 @@
    "solo": true,
    "trial": true,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "martial arts: jiu jitsu and other open m",
    "claimed": {
     "weekday": "Saturday",
@@ -182,7 +181,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Tuesday",
@@ -214,7 +213,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Wednesday",
@@ -248,7 +247,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Friday",
@@ -282,7 +281,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Wednesday",
@@ -315,7 +314,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Wednesday",
@@ -350,7 +349,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Saturday",
@@ -382,7 +381,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Friday",
@@ -414,7 +413,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "music: DJ nights, beat battles, producer",
    "claimed": {
     "date": "2027-01-03",
@@ -448,7 +447,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "music: DJ nights, beat battles, producer",
    "claimed": {
     "weekday": "Monday",
@@ -480,7 +479,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "tech: AI and coding meetups, hackathons,",
    "claimed": {
     "date": "2026-12-29",
@@ -519,7 +518,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "talks: science, brain, psychology and te",
    "claimed": {
     "date": "2027-01-13",
@@ -556,7 +555,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "style and self-expression: thrift and vi",
    "claimed": {
     "date": "2027-01-01",
@@ -590,7 +589,7 @@
    "solo": true,
    "trial": null,
    "ages": "all ages",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "content creation: creator meetups, studi",
    "claimed": {
     "date": "2027-01-04",
@@ -625,7 +624,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "meeting people: social clubs, language e",
    "claimed": {
     "weekday": "Friday",
@@ -659,7 +658,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "meeting people: social clubs, language e",
    "claimed": {
     "weekday": "Thursday",
@@ -693,7 +692,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2026-12-31",
@@ -732,7 +731,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "weekday": "Saturday",
@@ -766,7 +765,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "weekday": "Saturday",
@@ -799,7 +798,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2027-01-02",
@@ -832,7 +831,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2026-12-23",
@@ -866,7 +865,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "anything fun happening in Fort Myers: it",
    "claimed": {
     "date": "2026-12-30",
@@ -909,7 +908,8 @@
     "place": "Point Ybel Brewing Company",
     "town": "Fort Myers"
    },
-   "failedChecks": 0
+   "failedChecks": 1,
+   "lastProblem": "event name isn't on the page"
   },
   {
    "startsOn": "",
@@ -936,7 +936,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "date": "2026-12-31",
@@ -971,7 +971,7 @@
    "solo": null,
    "trial": null,
    "ages": "all ages",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "date": "2027-01-02",
@@ -1007,7 +1007,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "weekday": "Tuesday",
@@ -1041,7 +1041,7 @@
    "solo": true,
    "trial": false,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "anything fun happening in Bonita Springs",
    "claimed": {
     "date": "2026-12-29",
@@ -1075,7 +1075,7 @@
    "solo": true,
    "trial": false,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "anything fun happening in Bonita Springs",
    "claimed": {
     "date": "2027-01-05",
@@ -1109,7 +1109,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "job": "anything fun happening in Bonita Springs",
    "claimed": {
     "date": "2027-01-08",
@@ -1121,241 +1121,6 @@
    "failedChecks": 0
   }
  ],
- "dropped": [
-  {
-   "title": "Comedy on the BLVD",
-   "url": "https://anthonysontheblvd.net/comedy/",
-   "why": "event name isn't on the page",
-   "job": "improv, acting classes, theatre, comedy "
-  },
-  {
-   "title": "Saturday adult open mat",
-   "url": "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
-   "why": "event name isn't on the page",
-   "job": "martial arts: jiu jitsu and other open m"
-  },
-  {
-   "title": "Free first BJJ class",
-   "url": "https://lcctbjjcapecoral.com",
-   "why": "page doesn't offer a free trial",
-   "job": "martial arts: jiu jitsu and other open m"
-  },
-  {
-   "title": "South Cape Run Club weekly run",
-   "url": "https://ccrg.club/",
-   "why": "weekday next to the event's name doesn't match",
-   "job": "group fitness: run clubs, parkrun, group"
-  },
-  {
-   "title": "Punta Gorda Pub Run",
-   "url": "https://puntagordapubrun.com",
-   "why": "page didn't load (HTTP 403)",
-   "job": "group fitness: run clubs, parkrun, group"
-  },
-  {
-   "title": "Team Marcelo Pereira adult open mat",
-   "url": "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
-   "why": "event name isn't on the page",
-   "job": "group fitness: run clubs, parkrun, group"
-  },
-  {
-   "title": "15th Annual LCEC 5K",
-   "url": "https://www.legoland.com/florida/blog/things-to-do-in-cape-coral-in-january/",
-   "why": "date isn't in the next three weeks",
-   "job": "group fitness: run clubs, parkrun, group"
-  },
-  {
-   "title": "Team Trivia Night at Fort Myers Brewing Co.",
-   "url": "https://www.fmbrew.com/event/trivia-night/",
-   "why": "page didn't load (HTTP 404)",
-   "job": "games: poker nights and bar leagues, che"
-  },
-  {
-   "title": "Trivia Night at PopStroke",
-   "url": "https://www.fortmyersbeach.org/events/trivia-night-at-popstroke/",
-   "why": "event name isn't on the page",
-   "job": "games: poker nights and bar leagues, che"
-  },
-  {
-   "title": "Bar Poker Night at Midtown Lounge",
-   "url": "https://themidtownlounge.wixsite.com/midtownlounge/midtownlounge",
-   "why": "weekday next to the event's name doesn't match",
-   "job": "games: poker nights and bar leagues, che"
-  },
-  {
-   "title": "DeepStack Bar Poker at B's Grillhouse",
-   "url": "https://npptpoker.com/swfl",
-   "why": "event name isn't on the page",
-   "job": "games: poker nights and bar leagues, che"
-  },
-  {
-   "title": "Fort Myers Mahjong Club open play",
-   "url": "https://bamgoodtime.com/mahjong-clubs/fort-myers-fl",
-   "why": "weekday next to the event's name doesn't match",
-   "job": "games: poker nights and bar leagues, che"
-  },
-  {
-   "title": "First Monday Open Mic at Coastal Dayz Brewery",
-   "url": "https://openmikes.org/open-mics-in-Fort+Myers-FL",
-   "why": "event is marked cancelled or postponed",
-   "job": "music: DJ nights, beat battles, producer"
-  },
-  {
-   "title": "Stet's Bar First Tuesday Open Mic",
-   "url": "https://openmikes.org/open-mics-in-Fort+Myers-FL",
-   "why": "event is marked cancelled or postponed",
-   "job": "music: DJ nights, beat battles, producer"
-  },
-  {
-   "title": "Open Sewing Studio",
-   "url": "https://fashionfirstworkshops.com/sw-florida-adults/",
-   "why": "event name isn't on the page",
-   "job": "making things: pottery, woodworking, wel"
-  },
-  {
-   "title": "Complimentary Wine & Craft Beer Tasting Saturdays",
-   "url": "https://everythingpuntagorda.com/event/punta-gorda-chocolate-wine-wine-craft-beer-tastings-129/",
-   "why": "page didn't load (HTTP 404)",
-   "job": "cooking and baking classes, food festiva"
-  },
-  {
-   "title": "The Everglades, Florida, and the Politics of Paradise (Michael Grunwald talk)",
-   "url": "https://beachtalkradionews.com/museum-lecture-to-focus-on-everglades/",
-   "why": "date isn't in the next three weeks",
-   "job": "talks: science, brain, psychology and te"
-  },
-  {
-   "title": "Downtown Bonita Springs Walking History Tour",
-   "url": "https://www.visitnaplesfl.com/event/the-downtown-bonita-springs-walking-history-tour-2/2026/02/26",
-   "why": "weekday next to the event's name doesn't match",
-   "job": "outdoors: group hikes, guided walks, pad"
-  },
-  {
-   "title": "Paradise Vintage Market Saturday Outdoor Market",
-   "url": "http://paradisevintagemarket.com/",
-   "why": "event name isn't on the page",
-   "job": "style and self-expression: thrift and vi"
-  },
-  {
-   "title": "Saturday open mat (adults, no-gi)",
-   "url": "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
-   "why": "event name isn't on the page",
-   "job": "meeting people: social clubs, language e"
-  },
-  {
-   "title": "Tuesday adults gi class",
-   "url": "https://mattrackapp.com/gym/city-of-palms-jiu-jitsu-fort-myers/",
-   "why": "weekday next to the event's name doesn't match",
-   "job": "meeting people: social clubs, language e"
-  },
-  {
-   "title": "Downtown Fort Myers New Year's Eve Celebration",
-   "url": "https://www.mustdo.com/events/downtown-fort-myers-new-years-eve-celebration/",
-   "why": "page didn't load (<urlopen error timed out>)",
-   "job": "festivals, markets, seasonal and one-nig"
-  },
-  {
-   "title": "South Cape Run Club (weekly group run)",
-   "url": "https://ccrg.club/",
-   "why": "weekday next to the event's name doesn't match",
-   "job": "festivals, markets, seasonal and one-nig"
-  },
-  {
-   "title": "Island Troy Live at The Center Bar",
-   "url": "https://www.islandtroy.com/island-troy-events/island-troy-at-the-center-bar-bonita-springs-2027-01-05/",
-   "why": "event name isn't on the page",
-   "job": "festivals, markets, seasonal and one-nig"
-  },
-  {
-   "title": "Marcelo Pereira BJJ Saturday Open Mat",
-   "url": "https://marcelopereirajiujitsu.com/gyms/fort-myers/",
-   "why": "event name isn't on the page",
-   "job": "anything fun happening in Fort Myers: it"
-  },
-  {
-   "title": "Point Ybel Downtown Run Club",
-   "url": "https://eatplayswfl.com/events/fort-myers",
-   "why": "weekday next to the event's name doesn't match",
-   "job": "anything fun happening in Fort Myers: it"
-  },
-  {
-   "title": "Trivia Night with ZIMCO Entertainment",
-   "url": "https://www.fmbrew.com/event/trivia-night/",
-   "why": "page didn't load (HTTP 404)",
-   "job": "anything fun happening in Fort Myers: it"
-  },
-  {
-   "title": "Wednesday Night Painting Workshop",
-   "url": "https://www.floridaweekly.com/fort-myers/fort-myers/arts-entertainment/what-to-do-where-to-go/top-picks-this-week-in-fort-myers-and-sanibel-island-events/article_cf8f6bc1-9489-42ed-960a-b89c99f882cd.h",
-   "why": "page didn't load (HTTP 429)",
-   "job": "anything fun happening in Fort Myers: it"
-  },
-  {
-   "title": "Beautiful: The Carole King Musical",
-   "url": "https://www.ticketcover.com/fort-myers/",
-   "why": "page didn't load (HTTP 403)",
-   "job": "anything fun happening in Fort Myers: it"
-  },
-  {
-   "title": "Drive-In at Jax Friday cruise-in",
-   "url": "https://www.corvettesofnaplesfl.com/event/drive-in-at-jax-fridays/2027-01-01/",
-   "why": "event name isn't on the page",
-   "job": "anything fun happening in North Fort Mye"
-  },
-  {
-   "title": "Tuesday Trivia Night",
-   "url": "https://www.fmbrew.com/event/trivia-night/",
-   "why": "page didn't load (HTTP 404)",
-   "job": "anything fun happening in North Fort Mye"
-  },
-  {
-   "title": "Wednesday Trivia Night (general knowledge and music rounds)",
-   "url": "https://coastaldayzbrewery.com/events/general-knowledge-trivia-21/",
-   "why": "event name isn't on the page",
-   "job": "anything fun happening in North Fort Mye"
-  },
-  {
-   "title": "Keller Williams live at Point Ybel Brewing",
-   "url": "https://www.ticketcover.com/fort-myers/",
-   "why": "page didn't load (HTTP 403)",
-   "job": "anything fun happening in North Fort Mye"
-  },
-  {
-   "title": "Tuesday Trivia Night with Great Big Trivia",
-   "url": "https://oazis.app/en/event/trivia-night-at-pi-local",
-   "why": "page didn't load (HTTP 403)",
-   "job": "anything fun happening in Punta Gorda: i"
-  },
-  {
-   "title": "Together We Twirl!",
-   "url": "https://familyeventsswfl.com/events/2348",
-   "why": "event name isn't on the page",
-   "job": "anything fun happening in Bonita Springs"
-  },
-  {
-   "title": "Paint & Heal: A New Heart, A New Start",
-   "url": "https://venunite.com/events/paint-heal-a-new-heart-a-new-start-2027-edition",
-   "why": "date isn't in the next three weeks",
-   "job": "anything fun happening in Bonita Springs"
-  },
-  {
-   "title": "Naples Big Band",
-   "url": "https://americanarenas.com/venue/hinman-auditorium-at-center-for-the-arts-of-bonita-springs/",
-   "why": "date isn't in the next three weeks",
-   "job": "anything fun happening in Bonita Springs"
-  },
-  {
-   "title": "Bonita Improv Group Improv Comedy Art Show",
-   "url": "https://www.eventsbonita.com/events/improv-comedy-art-show-improv-10e2125b",
-   "why": "date isn't in the next three weeks",
-   "job": "anything fun happening in Bonita Springs"
-  },
-  {
-   "title": "Stretch & Tone at the Recreation Center",
-   "url": "https://www.bonitaspringsparks.org/home",
-   "why": "page shows one date, not a weekly event",
-   "job": "anything fun happening in Bonita Springs"
-  }
- ],
- "newThisRun": 37
+ "dropped": [],
+ "newThisRun": 0
 }
