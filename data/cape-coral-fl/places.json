@@ -36,15 +36,6 @@
   "lon": -82.0582086
  },
  {
-  "site": "thefishmongerrestaurant.com",
-  "url": "https://www.thefishmongerrestaurant.com",
-  "name": "Fishmonger Restaurant",
-  "kind": "amenity=restaurant",
-  "town": "",
-  "lat": 26.4645086,
-  "lon": -81.9519509
- },
- {
   "site": "bips.org",
   "url": "https://www.bips.org/port-boca-grande-lighthouse",
   "name": "Boca Grande Lighthouse",
@@ -1062,6 +1053,15 @@
   "lon": -81.9431627
  },
  {
+  "site": "chocolattescoffee.com",
+  "url": "https://www.chocolattescoffee.com/s/store-locator",
+  "name": "Chocolattés Coffee & Roasting",
+  "kind": "amenity=cafe",
+  "town": "",
+  "lat": 26.5067028,
+  "lon": -81.9441424
+ },
+ {
   "site": "leecountyarchers.com",
   "url": "https://leecountyarchers.com/",
   "name": "Lee County Archers",
@@ -1663,6 +1663,15 @@
   "town": "",
   "lat": 26.4633241,
   "lon": -81.7720513
+ },
+ {
+  "site": "goodtimecharters.com",
+  "url": "https://goodtimecharters.com/",
+  "name": "Good Time Charters and Tours",
+  "kind": "tourism=attraction",
+  "town": "Fort Myers Beach",
+  "lat": 26.4384019,
+  "lon": -81.9190197
  },
  {
   "site": "floridastateparks.org",
@@ -2412,6 +2421,15 @@
   "lon": -81.8797231
  },
  {
+  "site": "fdacs.gov",
+  "url": "https://www.fdacs.gov/",
+  "name": "Babcock Ranch Preserve",
+  "kind": "leisure=nature_reserve",
+  "town": "",
+  "lat": 26.8572969,
+  "lon": -81.6615465
+ },
+ {
   "site": "conservation2020.org",
   "url": "http://www.conservation2020.org/Pages/preservedetails.aspx?projid=27",
   "name": "Hickey's Creek Mitigation Park",
@@ -2437,5 +2455,14 @@
   "town": "Naples",
   "lat": 26.2639525,
   "lon": -81.7510206
+ },
+ {
+  "site": "babcockranch.com",
+  "url": "https://babcockranch.com/",
+  "name": "Curry Creek Preserve",
+  "kind": "leisure=park",
+  "town": "",
+  "lat": 26.7839986,
+  "lon": -81.7311861
  }
 ]

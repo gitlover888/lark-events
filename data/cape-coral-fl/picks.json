@@ -50,7 +50,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "improv, acting classes, theatre, comedy ",
    "claimed": {
     "date": "2027-01-01",
@@ -84,7 +84,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "improv, acting classes, theatre, comedy ",
    "claimed": {
     "weekday": "Monday",
@@ -116,7 +116,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "martial arts: jiu jitsu and other open m",
    "claimed": {
     "weekday": "Friday",
@@ -148,7 +148,7 @@
    "solo": true,
    "trial": true,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "martial arts: jiu jitsu and other open m",
    "claimed": {
     "weekday": "Saturday",
@@ -181,7 +181,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Tuesday",
@@ -213,7 +213,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Wednesday",
@@ -247,7 +247,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "group fitness: run clubs, parkrun, group",
    "claimed": {
     "weekday": "Friday",
@@ -281,7 +281,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Wednesday",
@@ -314,7 +314,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Wednesday",
@@ -349,7 +349,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Saturday",
@@ -381,7 +381,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "games: poker nights and bar leagues, che",
    "claimed": {
     "weekday": "Friday",
@@ -413,7 +413,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "music: DJ nights, beat battles, producer",
    "claimed": {
     "date": "2027-01-03",
@@ -447,47 +447,12 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "music: DJ nights, beat battles, producer",
    "claimed": {
     "weekday": "Monday",
     "start": "19:00",
     "place": "Danny's Saloon",
-    "town": "Fort Myers"
-   },
-   "failedChecks": 0
-  },
-  {
-   "startsOn": "",
-   "freshness": "",
-   "unsupported": "",
-   "title": "LA-AI Lee County Meetup",
-   "date": "2026-12-29",
-   "endDate": "",
-   "weekday": "Tuesday",
-   "start": "17:00",
-   "end": "19:00",
-   "place": "Swamp Cat Brewing Company",
-   "town": "Fort Myers",
-   "cost": "Free",
-   "url": "https://la-ai.io/calendar/la-ai-lee-county-meetup-2026-12-29",
-   "why": "A free, in-person AI get-together at a Fort Myers brewery for people who build or want to start building with AI.",
-   "tag": "learn",
-   "kind": "ai meetup",
-   "doing": "join",
-   "beginner": null,
-   "solo": true,
-   "trial": null,
-   "ages": "",
-   "checked": "2026-12-29",
-   "job": "tech: AI and coding meetups, hackathons,",
-   "claimed": {
-    "date": "2026-12-29",
-    "weekday": "Tuesday",
-    "start": "17:00",
-    "end": "19:00",
-    "cost": "Free",
-    "place": "Swamp Cat Brewing Company",
     "town": "Fort Myers"
    },
    "failedChecks": 0
@@ -518,7 +483,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "talks: science, brain, psychology and te",
    "claimed": {
     "date": "2027-01-13",
@@ -555,7 +520,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "style and self-expression: thrift and vi",
    "claimed": {
     "date": "2027-01-01",
@@ -589,7 +554,7 @@
    "solo": true,
    "trial": null,
    "ages": "all ages",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "content creation: creator meetups, studi",
    "claimed": {
     "date": "2027-01-04",
@@ -624,7 +589,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "meeting people: social clubs, language e",
    "claimed": {
     "weekday": "Friday",
@@ -658,7 +623,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "meeting people: social clubs, language e",
    "claimed": {
     "weekday": "Thursday",
@@ -692,7 +657,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2026-12-31",
@@ -731,7 +696,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "weekday": "Saturday",
@@ -765,7 +730,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "weekday": "Saturday",
@@ -798,7 +763,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2027-01-02",
@@ -831,7 +796,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "festivals, markets, seasonal and one-nig",
    "claimed": {
     "date": "2026-12-23",
@@ -865,7 +830,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "anything fun happening in Fort Myers: it",
    "claimed": {
     "date": "2026-12-30",
@@ -908,7 +873,7 @@
     "place": "Point Ybel Brewing Company",
     "town": "Fort Myers"
    },
-   "failedChecks": 1,
+   "failedChecks": 2,
    "lastProblem": "event name isn't on the page"
   },
   {
@@ -936,7 +901,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "date": "2026-12-31",
@@ -971,7 +936,7 @@
    "solo": null,
    "trial": null,
    "ages": "all ages",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "date": "2027-01-02",
@@ -1007,7 +972,7 @@
    "solo": true,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "anything fun happening in Punta Gorda: i",
    "claimed": {
     "weekday": "Tuesday",
@@ -1016,40 +981,6 @@
     "cost": "$10",
     "place": "Punta Gorda Isles Civic Association office",
     "town": "Punta Gorda"
-   },
-   "failedChecks": 0
-  },
-  {
-   "startsOn": "",
-   "freshness": "",
-   "unsupported": "",
-   "title": "Trivia Night at Brass Tap Bonita",
-   "date": "2026-12-29",
-   "endDate": "",
-   "weekday": "Tuesday",
-   "start": "19:00",
-   "end": "21:00",
-   "place": "Brass Tap Bonita",
-   "town": "Bonita Springs",
-   "cost": "",
-   "url": "https://www.brasstapbeerbar.com/bonita",
-   "why": "Team trivia with prizes for the winning team, over a big beer list.",
-   "tag": "explore",
-   "kind": "trivia night",
-   "doing": "join",
-   "beginner": null,
-   "solo": true,
-   "trial": false,
-   "ages": "",
-   "checked": "2026-12-29",
-   "job": "anything fun happening in Bonita Springs",
-   "claimed": {
-    "date": "2026-12-29",
-    "weekday": "Tuesday",
-    "start": "19:00",
-    "end": "21:00",
-    "place": "Brass Tap Bonita",
-    "town": "Bonita Springs"
    },
    "failedChecks": 0
   },
@@ -1075,7 +1006,7 @@
    "solo": true,
    "trial": false,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "anything fun happening in Bonita Springs",
    "claimed": {
     "date": "2027-01-05",
@@ -1109,7 +1040,7 @@
    "solo": null,
    "trial": null,
    "ages": "",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "job": "anything fun happening in Bonita Springs",
    "claimed": {
     "date": "2027-01-08",

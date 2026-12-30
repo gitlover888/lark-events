@@ -162,7 +162,7 @@
   "v": 2
  },
  "bbmannpah.com": {
-  "at": "2026-12-23",
+  "at": "2026-12-30",
   "found": 7,
   "note": "",
   "v": 2
@@ -252,9 +252,9 @@
   "v": 2
  },
  "calusanature.org": {
-  "at": "2026-12-23",
-  "found": 1,
-  "note": "",
+  "at": "2026-12-30",
+  "found": 0,
+  "note": "no upcoming events found",
   "v": 2
  },
  "colliergov.net": {
@@ -396,8 +396,8 @@
   "v": 2
  },
  "coastaldayzbrewery.com": {
-  "at": "2026-12-23",
-  "found": 24,
+  "at": "2026-12-30",
+  "found": 58,
   "note": "",
   "v": 2
  },
@@ -780,9 +780,9 @@
   "v": 2
  },
  "melsdiners.com": {
-  "at": "2026-12-23",
-  "found": 6,
-  "note": "",
+  "at": "2026-12-30",
+  "found": 0,
+  "note": "no event listings found",
   "v": 2
  },
  "metrodiner.com": {
@@ -870,8 +870,8 @@
   "v": 2
  },
  "holocaustmuseumswfl.org": {
-  "at": "2026-12-23",
-  "found": 3,
+  "at": "2026-12-30",
+  "found": 10,
   "note": "",
   "v": 2
  },
@@ -1500,7 +1500,7 @@
   "v": 2
  },
  "violinaples.com": {
-  "at": "2026-12-23",
+  "at": "2026-12-30",
   "found": 1,
   "note": "",
   "v": 2
@@ -1620,9 +1620,33 @@
   "v": 2
  },
  "floridarep.org": {
-  "at": "2026-12-23",
-  "found": 8,
+  "at": "2026-12-30",
+  "found": 9,
   "note": "",
+  "v": 2
+ },
+ "fdacs.gov": {
+  "at": "2026-12-30",
+  "found": 0,
+  "note": "homepage: robots.txt asks bots not to read this page",
+  "v": 2
+ },
+ "chocolattescoffee.com": {
+  "at": "2026-12-30",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "goodtimecharters.com": {
+  "at": "2026-12-30",
+  "found": 0,
+  "note": "no event listings found",
+  "v": 2
+ },
+ "babcockranch.com": {
+  "at": "2026-12-30",
+  "found": 0,
+  "note": "no event listings found",
   "v": 2
  }
 }

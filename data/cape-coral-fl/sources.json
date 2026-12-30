@@ -1,9 +1,9 @@
 {
  "city": "Cape Coral, FL",
  "note": "Found by scout.py. Rebuilt every week. To add a source by hand, put it in cities/<city>.json under \"extra\".",
- "scoutedAt": "2026-12-23T14:41:19+00:00",
- "sitesOnMap": 271,
- "sitesVisited": 271,
+ "scoutedAt": "2026-12-30T20:04:50+00:00",
+ "sitesOnMap": 274,
+ "sitesVisited": 11,
  "sources": [
   {
    "key": "coastaldayzbrewery-com-ical",
@@ -13,7 +13,7 @@
    "site": "coastaldayzbrewery.com",
    "kind": "amenity=pub",
    "area": "Fort Myers",
-   "found": 24
+   "found": 58
   },
   {
    "key": "floridarep-org-ical",
@@ -23,7 +23,7 @@
    "site": "floridarep.org",
    "kind": "amenity=theatre",
    "area": "Fort Myers",
-   "found": 8
+   "found": 9
   },
   {
    "key": "bbmannpah-com-jsonld",
@@ -43,7 +43,8 @@
    "site": "melsdiners.com",
    "kind": "amenity=restaurant",
    "area": "Fort Myers",
-   "found": 6
+   "found": 6,
+   "missedScouts": 1
   },
   {
    "key": "holocaustmuseumswfl-org-tribe",
@@ -53,7 +54,27 @@
    "site": "holocaustmuseumswfl.org",
    "kind": "tourism=museum",
    "area": "Bonita Springs",
-   "found": 3
+   "found": 5
+  },
+  {
+   "key": "hmcec-org-events-jsonld",
+   "name": "Holocaust Museum & Cohen Educational Center",
+   "type": "jsonld",
+   "url": "https://hmcec.org/events/",
+   "site": "holocaustmuseumswfl.org",
+   "kind": "tourism=museum",
+   "area": "Bonita Springs",
+   "found": 5
+  },
+  {
+   "key": "violinaples-com-jsonld",
+   "name": "Violí Naples",
+   "type": "jsonld",
+   "url": "https://www.violinaples.com/event/new-years-eve/",
+   "site": "violinaples.com",
+   "kind": "amenity=restaurant",
+   "area": "Bonita Springs",
+   "found": 1
   },
   {
    "key": "calusanature-org-jsonld",
@@ -63,17 +84,8 @@
    "site": "calusanature.org",
    "kind": "leisure=nature_reserve",
    "area": "The Forum",
-   "found": 1
-  },
-  {
-   "key": "violinaples-com-jsonld",
-   "name": "Violí Naples",
-   "type": "jsonld",
-   "url": "https://www.violinaples.com/event/christmas-eve-1/",
-   "site": "violinaples.com",
-   "kind": "amenity=restaurant",
-   "area": "Bonita Springs",
-   "found": 1
+   "found": 1,
+   "missedScouts": 1
   }
  ]
 }
