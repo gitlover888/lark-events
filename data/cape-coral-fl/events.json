@@ -1,60 +1,60 @@
 {
  "note": "Written by collect.py every night. Don't edit by hand.",
  "city": "Cape Coral, FL",
- "updated": "2026-12-30T15:04:52",
+ "updated": "2026-12-31T12:19:46",
  "sources": {
   "holocaustmuseumswfl-org-tribe": {
-   "lastTry": "2026-12-30T15:04:52",
-   "lastSuccess": "2026-12-30T15:04:52",
+   "lastTry": "2026-12-31T12:19:46",
+   "lastSuccess": "2026-12-31T12:19:46",
    "ok": true,
-   "found": 5,
+   "found": 6,
    "failsInARow": 0
   },
   "coastaldayzbrewery-com-ical": {
-   "lastTry": "2026-12-30T15:04:52",
-   "lastSuccess": "2026-12-30T15:04:52",
+   "lastTry": "2026-12-31T12:19:46",
+   "lastSuccess": "2026-12-31T12:19:46",
    "ok": true,
-   "found": 58,
+   "found": 56,
    "failsInARow": 0
   },
   "floridarep-org-ical": {
-   "lastTry": "2026-12-30T15:04:52",
-   "lastSuccess": "2026-12-30T15:04:52",
+   "lastTry": "2026-12-31T12:19:46",
+   "lastSuccess": "2026-12-31T12:19:46",
    "ok": true,
    "found": 9,
    "failsInARow": 0
   },
   "bbmannpah-com-jsonld": {
-   "lastTry": "2026-12-30T15:04:52",
-   "lastSuccess": "2026-12-30T15:04:52",
+   "lastTry": "2026-12-31T12:19:46",
+   "lastSuccess": "2026-12-31T12:19:46",
    "ok": true,
    "found": 7,
    "failsInARow": 0
   },
   "melsdiners-com-jsonld": {
-   "lastTry": "2026-12-30T15:04:52",
+   "lastTry": "2026-12-31T12:19:46",
    "lastSuccess": "2026-12-27T11:20:53",
    "ok": false,
    "found": 3,
-   "failsInARow": 3
+   "failsInARow": 4
   },
   "hmcec-org-events-jsonld": {
-   "lastTry": "2026-12-30T15:04:52",
-   "lastSuccess": "2026-12-30T15:04:52",
+   "lastTry": "2026-12-31T12:19:46",
+   "lastSuccess": "2026-12-31T12:19:46",
    "ok": true,
-   "found": 5,
+   "found": 6,
    "failsInARow": 0
   },
   "violinaples-com-jsonld": {
-   "lastTry": "2026-12-30T15:04:52",
-   "lastSuccess": "2026-12-30T15:04:52",
+   "lastTry": "2026-12-31T12:19:46",
+   "lastSuccess": "2026-12-31T12:19:46",
    "ok": true,
    "found": 1,
    "failsInARow": 0
   },
   "calusanature-org-jsonld": {
-   "lastTry": "2026-12-30T15:04:52",
-   "lastSuccess": "2026-12-30T15:04:52",
+   "lastTry": "2026-12-31T12:19:46",
+   "lastSuccess": "2026-12-31T12:19:46",
    "ok": true,
    "found": 0,
    "failsInARow": 0
@@ -134,7 +134,7 @@
    "from": "floridarep-org-ical",
    "endDate": "2027-01-03",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -153,7 +153,7 @@
    "from": "coastaldayzbrewery-com-ical",
    "endDate": "2027-01-16",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -173,158 +173,8 @@
    "pick": true,
    "kind": "evening stroll",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "endDate": "2027-01-03",
-   "featured": true,
-   "firstSeen": "2026-12-23T09:50:06",
-   "status": "confirmed"
-  },
-  {
-   "id": "pick-eef758078325",
-   "title": "Running Chix women's group training",
-   "date": "2026-12-30",
-   "start": "07:00",
-   "end": "",
-   "place": "Gilchrist Park pavilion",
-   "area": "Punta Gorda",
-   "cost": "?",
-   "age": "?",
-   "tag": "outdoors",
-   "note": "A women-only run/walk/run group that welcomes every pace and helps you build up to running. Every Wednesday.",
-   "link": "https://runclubnearme.com/club/running-chix",
-   "from": "ai-picks",
-   "pick": true,
-   "kind": "group run",
-   "doing": "join",
-   "lastChecked": "2026-12-30",
-   "beginner": true,
-   "solo": true,
-   "weekly": true,
-   "featured": true,
-   "firstSeen": "2026-12-23T09:50:06",
-   "status": "confirmed"
-  },
-  {
-   "id": "bbmannpah-com-jsonld-ed178d6fe7fa",
-   "title": "NUTCRACKER! Magical Christmas Ballet",
-   "date": "2026-12-30",
-   "start": "15:00",
-   "end": "21:00",
-   "place": "Barbara B. Mann Performing Arts Hall at FSW",
-   "area": "Fort Myers",
-   "cost": "$4902",
-   "age": "?",
-   "tag": "theatre",
-   "note": "Make this the Christmas they’ll never forget with NUTCRACKER! Magical Christmas Ballet. Experience the largest Nutcracker production in North America — a breathtaking holiday spectacle featuring world-class international dancers,...",
-   "link": "https://www.bbmannpah.com/events/detail/nutcracker-magical-christmas-ballet-fort-myers",
-   "from": "bbmannpah-com-jsonld",
-   "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
-   "status": "confirmed"
-  },
-  {
-   "id": "coastaldayzbrewery-com-ical-5606",
-   "title": "Food Truck: Stack'd",
-   "date": "2026-12-30",
-   "start": "17:00",
-   "end": "20:00",
-   "place": "Coastal Dayz Brewery, 2161 McGregor Boulevard",
-   "area": "Fort Myers",
-   "cost": "?",
-   "age": "?",
-   "tag": "explore",
-   "note": "Stacked burgers, loaded eats, wings and serious flavor. Check their Facebook for a full menu.",
-   "link": "https://coastaldayzbrewery.com/events/food-truck-stackd-8/",
-   "from": "coastaldayzbrewery-com-ical",
-   "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
-   "status": "confirmed"
-  },
-  {
-   "id": "coastaldayzbrewery-com-ical-5573",
-   "title": "Music Trivia!",
-   "date": "2026-12-30",
-   "start": "18:30",
-   "end": "20:00",
-   "place": "Coastal Dayz Brewery, 2161 McGregor Boulevard",
-   "area": "Fort Myers",
-   "cost": "?",
-   "age": "?",
-   "tag": "music",
-   "note": "Join us every Wednezday for trivia! Alwayz different, alwayz fun! Win free beer and make new friends! Trivia alternates each week between music trivia and general knowledge!",
-   "link": "https://coastaldayzbrewery.com/events/music-trivia-42/",
-   "from": "coastaldayzbrewery-com-ical",
-   "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
-   "status": "confirmed"
-  },
-  {
-   "id": "pick-eb48f862d674",
-   "title": "Trivia Wednesdays at Chuck Lager",
-   "date": "2026-12-30",
-   "start": "18:30",
-   "end": "20:30",
-   "place": "Chuck Lager Legendary Kitchen",
-   "area": "Fort Myers",
-   "cost": "?",
-   "age": "?",
-   "tag": "explore",
-   "note": "Midweek team trivia with prizes, food and drink specials; runs through the end of December. Every Wednesday.",
-   "link": "https://www.chucklager.com/happenings-fort-myers/event-one-rg2bh-mx2wm-3ea3j-k9lm2-w6c95-7hmr2-pjt67-93lep",
-   "from": "ai-picks",
-   "pick": true,
-   "kind": "team trivia night",
-   "doing": "join",
-   "lastChecked": "2026-12-30",
-   "weekly": true,
-   "featured": true,
-   "firstSeen": "2026-12-23T09:50:06",
-   "status": "confirmed"
-  },
-  {
-   "id": "pick-7d9099047061",
-   "title": "Cosmic Love - Blacklight Paint Night",
-   "date": "2026-12-30",
-   "start": "19:00",
-   "end": "21:00",
-   "place": "Painting with a Twist, Fort Myers",
-   "area": "Fort Myers",
-   "cost": "?",
-   "age": "?",
-   "tag": "creative",
-   "note": "Guided paint-and-sip session you can book solo or with friends.",
-   "link": "https://www.paintingwithatwist.com/studio/fort-myers/calendar/",
-   "from": "ai-picks",
-   "pick": true,
-   "kind": "paint and sip",
-   "doing": "join",
-   "lastChecked": "2026-12-30",
-   "solo": true,
-   "featured": true,
-   "firstSeen": "2026-12-23T09:50:06",
-   "status": "confirmed"
-  },
-  {
-   "id": "pick-eaed5b91ae8e",
-   "title": "Mah Jongg Chicks beginner table",
-   "date": "2026-12-30",
-   "start": "",
-   "end": "",
-   "place": "Paradise Deli & Grill",
-   "area": "Cape Coral",
-   "cost": "Free",
-   "age": "?",
-   "tag": "explore",
-   "note": "Relaxed brunch-and-play group with a free beginner table for people new to mahjong. Every Wednesday.",
-   "link": "https://gulfshorelife.com/things-to-do/mahjong-clubs-and-classes-in-southwest-florida/",
-   "from": "ai-picks",
-   "pick": true,
-   "kind": "mahjong brunch game",
-   "doing": "join",
-   "lastChecked": "2026-12-30",
-   "beginner": true,
-   "solo": true,
-   "weekly": true,
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06",
    "status": "confirmed"
@@ -344,7 +194,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-87/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -364,7 +214,7 @@
    "pick": true,
    "kind": "street festival",
    "doing": "watch",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "status": "unconfirmed",
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06"
@@ -384,7 +234,7 @@
    "link": "https://coastaldayzbrewery.com/events/downtown-ft-myers-nye-pregame-party-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-25T11:40:39",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -404,7 +254,7 @@
    "pick": true,
    "kind": "new year party",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "status": "unconfirmed",
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06"
@@ -424,7 +274,7 @@
    "link": "https://www.violinaples.com/event/new-years-eve/",
    "from": "violinaples-com-jsonld",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -444,7 +294,7 @@
    "pick": true,
    "kind": "group run",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -469,7 +319,7 @@
    "pick": true,
    "kind": "bjj open mat",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "status": "unconfirmed",
@@ -493,7 +343,7 @@
    "pick": true,
    "kind": "bjj open mat",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "status": "unconfirmed",
@@ -517,7 +367,7 @@
    "pick": true,
    "kind": "bjj open mat",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "status": "unconfirmed",
@@ -539,7 +389,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-86/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -557,7 +407,7 @@
    "link": "https://coastaldayzbrewery.com/events/2026-year-in-review-trivia-night/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -577,7 +427,7 @@
    "pick": true,
    "kind": "card game night",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "status": "unconfirmed",
@@ -601,7 +451,7 @@
    "pick": true,
    "kind": "comedy open mic",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "status": "unconfirmed",
    "featured": true,
@@ -624,7 +474,7 @@
    "pick": true,
    "kind": "art market",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "endDate": "2027-01-03",
    "status": "unconfirmed",
@@ -648,7 +498,7 @@
    "pick": true,
    "kind": "farmers market",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "featured": true,
@@ -672,7 +522,7 @@
    "pick": true,
    "kind": "read to dog",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06",
    "status": "confirmed"
@@ -694,7 +544,7 @@
    "pick": true,
    "kind": "bjj open mat",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "trial": true,
    "weekly": true,
@@ -717,7 +567,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-85/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -737,7 +587,7 @@
    "pick": true,
    "kind": "live concert",
    "doing": "watch",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06",
    "status": "confirmed"
@@ -759,7 +609,7 @@
    "pick": true,
    "kind": "farmers market",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "featured": true,
@@ -783,7 +633,7 @@
    "pick": true,
    "kind": "dnd drop-in game",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -806,7 +656,7 @@
    "link": "https://coastaldayzbrewery.com/events/smashed-sundayz-5/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -824,7 +674,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-fat-thors-smash-burger-4/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -844,34 +694,11 @@
    "pick": true,
    "kind": "live band",
    "doing": "watch",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06",
    "status": "confirmed"
-  },
-  {
-   "id": "pick-2709736d30c0",
-   "title": "Keller Williams at Point Ybel Brewing",
-   "date": "2027-01-03",
-   "start": "19:00",
-   "end": "",
-   "place": "Point Ybel Brewing Company",
-   "area": "Fort Myers",
-   "cost": "?",
-   "age": "?",
-   "tag": "music",
-   "note": "Folk and acoustic show at a brewery on a Sunday night.",
-   "link": "https://fortmyersflconcerts.com/",
-   "from": "ai-picks",
-   "pick": true,
-   "kind": "live concert",
-   "doing": "watch",
-   "lastChecked": "2026-12-28",
-   "solo": true,
-   "status": "unconfirmed",
-   "featured": true,
-   "firstSeen": "2026-12-23T09:50:06"
   },
   {
    "id": "coastaldayzbrewery-com-ical-5578",
@@ -888,7 +715,7 @@
    "link": "https://coastaldayzbrewery.com/events/free-beer-mondays-from-a-to-z-113/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -906,7 +733,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-84/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -924,7 +751,7 @@
    "link": "https://coastaldayzbrewery.com/events/coastal-comedy-night-5/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -944,7 +771,7 @@
    "pick": true,
    "kind": "open mic",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "status": "unconfirmed",
@@ -968,7 +795,7 @@
    "pick": true,
    "kind": "comedy open mic",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "status": "unconfirmed",
@@ -992,7 +819,7 @@
    "pick": true,
    "kind": "art class session",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "endDate": "2027-02-13",
    "featured": true,
@@ -1016,7 +843,7 @@
    "pick": true,
    "kind": "yoga class",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -1039,7 +866,7 @@
    "link": "https://coastaldayzbrewery.com/events/local-food-options-or-byof/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1057,7 +884,7 @@
    "link": "https://coastaldayzbrewery.com/events/tap-it-tuezday-small-batch-release-5/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1077,7 +904,7 @@
    "pick": true,
    "kind": "group run",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -1101,7 +928,7 @@
    "from": "floridarep-org-ical",
    "endDate": "2027-01-24",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1121,7 +948,7 @@
    "pick": true,
    "kind": "trivia night",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06",
@@ -1143,7 +970,7 @@
    "from": "bbmannpah-com-jsonld",
    "endDate": "2027-01-10",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1161,7 +988,7 @@
    "link": "https://hmcec.org/calendar-item/echoes-of-harmony-history-memory-and-musical-theater-in-the-story-of-the-comedia-harmonist/",
    "from": "hmcec-org-events-jsonld",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1181,7 +1008,7 @@
    "pick": true,
    "kind": "group run",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -1204,7 +1031,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-stackd-10/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1222,7 +1049,7 @@
    "link": "https://coastaldayzbrewery.com/events/general-knowledge-trivia-with-ron-danielle/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1242,7 +1069,7 @@
    "pick": true,
    "kind": "team trivia night",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "weekly": true,
    "featured": true,
    "firstSeen": "2026-12-24T11:37:18",
@@ -1265,7 +1092,7 @@
    "pick": true,
    "kind": "mahjong brunch game",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -1288,7 +1115,7 @@
    "link": "https://hmcec.org/calendar-item/echoes-of-harmony-history-memory-and-musical-theater-in-the-story-of-the-comedia-harmonist/",
    "from": "holocaustmuseumswfl-org-tribe",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1306,7 +1133,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-stackd-9/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1326,7 +1153,7 @@
    "pick": true,
    "kind": "group run",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -1351,7 +1178,7 @@
    "pick": true,
    "kind": "bjj open mat",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "featured": true,
@@ -1375,7 +1202,7 @@
    "pick": true,
    "kind": "bjj open mat",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "featured": false,
@@ -1399,7 +1226,7 @@
    "pick": true,
    "kind": "bjj open mat",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "featured": true,
@@ -1421,7 +1248,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-83/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1441,7 +1268,7 @@
    "pick": true,
    "kind": "card game night",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "featured": true,
@@ -1465,7 +1292,7 @@
    "pick": true,
    "kind": "concert",
    "doing": "watch",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06",
    "status": "confirmed"
@@ -1487,7 +1314,7 @@
    "pick": true,
    "kind": "farmers market",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "featured": true,
@@ -1511,7 +1338,7 @@
    "pick": true,
    "kind": "bjj open mat",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "trial": true,
    "weekly": true,
@@ -1534,7 +1361,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-karinas-kitchen-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1553,7 +1380,7 @@
    "from": "floridarep-org-ical",
    "endDate": "2027-01-15",
    "firstSeen": "2026-12-26T10:45:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1573,7 +1400,7 @@
    "pick": true,
    "kind": "farmers market",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "featured": true,
@@ -1597,7 +1424,7 @@
    "pick": true,
    "kind": "dnd drop-in game",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -1620,7 +1447,7 @@
    "link": "https://coastaldayzbrewery.com/events/smashed-sundayz-4/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1638,7 +1465,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-fat-thors-smash-burger-5/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1656,7 +1483,7 @@
    "link": "https://coastaldayzbrewery.com/events/free-beer-mondays-from-a-to-z-114/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1674,7 +1501,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-81/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1692,7 +1519,7 @@
    "link": "https://coastaldayzbrewery.com/events/coastal-comedy-night-6/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1712,7 +1539,7 @@
    "pick": true,
    "kind": "open mic",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "status": "unconfirmed",
@@ -1736,7 +1563,7 @@
    "pick": true,
    "kind": "comedy open mic",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "weekly": true,
    "status": "unconfirmed",
@@ -1760,7 +1587,7 @@
    "pick": true,
    "kind": "yoga class",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -1783,7 +1610,7 @@
    "link": "https://coastaldayzbrewery.com/events/local-food-options-or-byof-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1801,7 +1628,7 @@
    "link": "https://coastaldayzbrewery.com/events/tap-it-tuezday-small-batch-release-6/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1821,7 +1648,7 @@
    "pick": true,
    "kind": "group run",
    "doing": "join",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "beginner": true,
    "solo": true,
    "weekly": true,
@@ -1844,7 +1671,32 @@
    "link": "https://www.bbmannpah.com/events/detail/manhattan-chamber-players-2027",
    "from": "bbmannpah-com-jsonld",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
+   "status": "confirmed"
+  },
+  {
+   "id": "pick-70368873442a",
+   "title": "Running Chix women's group training",
+   "date": "2027-01-13",
+   "start": "07:00",
+   "end": "",
+   "place": "Gilchrist Park pavilion",
+   "area": "Punta Gorda",
+   "cost": "?",
+   "age": "?",
+   "tag": "outdoors",
+   "note": "A women-only run/walk/run group that welcomes every pace and helps you build up to running. Every Wednesday.",
+   "link": "https://runclubnearme.com/club/running-chix",
+   "from": "ai-picks",
+   "pick": true,
+   "kind": "group run",
+   "doing": "join",
+   "lastChecked": "2026-12-31",
+   "beginner": true,
+   "solo": true,
+   "weekly": true,
+   "featured": true,
+   "firstSeen": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1862,7 +1714,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-la-bamba-mexican-grill-28/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1880,7 +1732,55 @@
    "link": "https://coastaldayzbrewery.com/events/music-trivia-with-tim-liz/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
+   "status": "confirmed"
+  },
+  {
+   "id": "pick-830147c92610",
+   "title": "Trivia Wednesdays at Chuck Lager",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "end": "20:30",
+   "place": "Chuck Lager Legendary Kitchen",
+   "area": "Fort Myers",
+   "cost": "?",
+   "age": "?",
+   "tag": "explore",
+   "note": "Midweek team trivia with prizes, food and drink specials; runs through the end of December. Every Wednesday.",
+   "link": "https://www.chucklager.com/happenings-fort-myers/event-one-rg2bh-mx2wm-3ea3j-k9lm2-w6c95-7hmr2-pjt67-93lep",
+   "from": "ai-picks",
+   "pick": true,
+   "kind": "team trivia night",
+   "doing": "join",
+   "lastChecked": "2026-12-31",
+   "weekly": true,
+   "featured": true,
+   "firstSeen": "2026-12-31T12:19:46",
+   "status": "confirmed"
+  },
+  {
+   "id": "pick-1a787b9b28c8",
+   "title": "Mah Jongg Chicks beginner table",
+   "date": "2027-01-13",
+   "start": "",
+   "end": "",
+   "place": "Paradise Deli & Grill",
+   "area": "Cape Coral",
+   "cost": "Free",
+   "age": "?",
+   "tag": "explore",
+   "note": "Relaxed brunch-and-play group with a free beginner table for people new to mahjong. Every Wednesday.",
+   "link": "https://gulfshorelife.com/things-to-do/mahjong-clubs-and-classes-in-southwest-florida/",
+   "from": "ai-picks",
+   "pick": true,
+   "kind": "mahjong brunch game",
+   "doing": "join",
+   "lastChecked": "2026-12-31",
+   "beginner": true,
+   "solo": true,
+   "weekly": true,
+   "featured": true,
+   "firstSeen": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1900,7 +1800,7 @@
    "pick": true,
    "kind": "history talk",
    "doing": "watch",
-   "lastChecked": "2026-12-30",
+   "lastChecked": "2026-12-31",
    "solo": true,
    "featured": true,
    "firstSeen": "2026-12-23T09:50:06",
@@ -1921,7 +1821,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-80/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1939,7 +1839,7 @@
    "link": "https://www.bbmannpah.com/events/detail/music-of-abba-fort-myers-2027",
    "from": "bbmannpah-com-jsonld",
    "firstSeen": "2026-12-27T11:20:53",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1957,7 +1857,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-meat-cottage-3/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1975,7 +1875,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-karinas-kitchen/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -1993,7 +1893,7 @@
    "link": "https://www.bbmannpah.com/events/detail/kathleen-madigan-fort-myers-2027",
    "from": "bbmannpah-com-jsonld",
    "firstSeen": "2026-12-28T15:09:28",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2011,7 +1911,7 @@
    "link": "https://hmcec.org/calendar-item/family-day-3/",
    "from": "holocaustmuseumswfl-org-tribe",
    "firstSeen": "2026-12-24T11:37:18",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2029,7 +1929,7 @@
    "link": "https://coastaldayzbrewery.com/events/smashed-sundayz-3/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2047,7 +1947,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-fat-thors-smash-burger/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2065,7 +1965,7 @@
    "link": "https://www.bbmannpah.com/events/detail/symphony-bond-and-more-2027",
    "from": "bbmannpah-com-jsonld",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2083,7 +1983,7 @@
    "link": "https://coastaldayzbrewery.com/events/free-beer-mondays-from-a-to-z-115/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2101,7 +2001,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-79/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2119,7 +2019,7 @@
    "link": "https://coastaldayzbrewery.com/events/coastal-comedy-night-7/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2137,7 +2037,7 @@
    "link": "https://coastaldayzbrewery.com/events/local-food-options-or-byof-3/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2155,7 +2055,25 @@
    "link": "https://coastaldayzbrewery.com/events/tap-it-tuezday-small-batch-release-7/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
+   "status": "confirmed"
+  },
+  {
+   "id": "bbmannpah-com-jsonld-aa1b8e4b0799",
+   "title": "Opera's Top Hits performed by Great International Voices!",
+   "date": "2027-01-19",
+   "start": "19:30",
+   "end": "21:30",
+   "place": "Barbara B. Mann Performing Arts Hall at FSW",
+   "area": "Fort Myers",
+   "cost": "$35",
+   "age": "?",
+   "tag": "theatre",
+   "note": "Concerto Soloists International is an outstanding group of world class singers performing an elegant concert program of opera’s most popular selections. Beautiful projections illustrate the story of each selection with Master of ceremonies...",
+   "link": "https://www.bbmannpah.com/events/detail/operas-top-hits-2027",
+   "from": "bbmannpah-com-jsonld",
+   "firstSeen": "2026-12-31T12:19:46",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2173,7 +2091,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-ash-cinder-bbq-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2191,7 +2109,7 @@
    "link": "https://coastaldayzbrewery.com/events/general-knowledge-trivia-with-alex/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2209,7 +2127,7 @@
    "link": "https://coastaldayzbrewery.com/events/local-food-options-or-byof-4/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2227,7 +2145,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-meat-cottage-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2245,7 +2163,7 @@
    "link": "https://www.floridarep.org/show/stand-up-comedy-with-headliner-al-ernst/",
    "from": "floridarep-org-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2263,7 +2181,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-el-roi-ethiopian-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2281,7 +2199,7 @@
    "link": "https://coastaldayzbrewery.com/events/smashed-sundayz-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2299,7 +2217,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-fat-thors-smash-burger-3/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2317,7 +2235,7 @@
    "link": "https://coastaldayzbrewery.com/events/free-beer-mondays-from-a-to-z-116/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2335,7 +2253,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-ash-cinder-bbq/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2353,7 +2271,7 @@
    "link": "https://coastaldayzbrewery.com/events/coastal-comedy-night-8/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2371,7 +2289,7 @@
    "link": "https://coastaldayzbrewery.com/events/tap-it-tuezday-small-batch-release-8/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2389,7 +2307,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-78/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2408,7 +2326,7 @@
    "from": "floridarep-org-ical",
    "endDate": "2027-03-07",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2426,7 +2344,7 @@
    "link": "https://hmcec.org/calendar-item/the-shanghai-ghetto/",
    "from": "hmcec-org-events-jsonld",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2444,7 +2362,7 @@
    "link": "https://hmcec.org/calendar-item/free-admission-international-holocaust-remembrance-day/",
    "from": "holocaustmuseumswfl-org-tribe",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2462,7 +2380,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-la-bamba-mexican-grill-29/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2480,7 +2398,7 @@
    "link": "https://coastaldayzbrewery.com/events/music-trivia-with-tim-liz-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2498,7 +2416,7 @@
    "link": "https://hmcec.org/calendar-item/the-shanghai-ghetto/",
    "from": "holocaustmuseumswfl-org-tribe",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2516,7 +2434,7 @@
    "link": "https://coastaldayzbrewery.com/events/local-food-options-or-byof-5/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2534,7 +2452,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-meat-cottage/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2552,7 +2470,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-turn-n-burn-82/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2570,7 +2488,7 @@
    "link": "https://coastaldayzbrewery.com/events/smashed-sundayz/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2588,7 +2506,7 @@
    "link": "https://coastaldayzbrewery.com/events/food-truck-fat-thors-smash-burger-2/",
    "from": "coastaldayzbrewery-com-ical",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2606,7 +2524,7 @@
    "link": "https://www.floridarep.org/show/stand-up-comedy-with-headliner-frankie-paul/",
    "from": "floridarep-org-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2625,7 +2543,7 @@
    "from": "floridarep-org-ical",
    "endDate": "2027-02-28",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2643,7 +2561,7 @@
    "link": "https://www.floridarep.org/show/the-mersey-beatles-four-lads-from-liverpool/",
    "from": "floridarep-org-ical",
    "firstSeen": "2026-12-23T09:50:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2661,7 +2579,7 @@
    "link": "https://hmcec.org/calendar-item/readers-learners-inherited-trauma/",
    "from": "hmcec-org-events-jsonld",
    "firstSeen": "2026-12-30T15:04:52",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2679,7 +2597,7 @@
    "link": "https://hmcec.org/calendar-item/readers-learners-inherited-trauma/",
    "from": "holocaustmuseumswfl-org-tribe",
    "firstSeen": "2026-12-26T10:45:06",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   },
   {
@@ -2697,7 +2615,43 @@
    "link": "https://www.floridarep.org/show/stand-up-comedy-with-headliner-joe-latham/",
    "from": "floridarep-org-ical",
    "firstSeen": "2026-12-28T15:09:28",
-   "lastChecked": "2026-12-30T15:04:52",
+   "lastChecked": "2026-12-31T12:19:46",
+   "status": "confirmed"
+  },
+  {
+   "id": "hmcec-org-events-jsonld-75d90a9dcd8d",
+   "title": "Time Capsules Under the Rubble: The Ringelblum Archive in the Warsaw Ghetto",
+   "date": "2027-03-01",
+   "start": "00:00",
+   "end": "23:59",
+   "place": "Holocaust Museum & Cohen Education Center",
+   "area": "Bonita Springs",
+   "cost": "?",
+   "age": "?",
+   "tag": "explore",
+   "note": "<p>Join Samuel Kassow, Professor of History Emeritus at Trinity College, for a discussion on his work investigating the Ringelblum Archive and the Warsaw Ghetto. During World War II Jews resisted not only with guns but also with pen and...",
+   "link": "https://hmcec.org/calendar-item/time-capsules-under-the-rubble-the-ringelblum-archive-in-the-warsaw-ghetto/",
+   "from": "hmcec-org-events-jsonld",
+   "firstSeen": "2026-12-31T12:19:46",
+   "lastChecked": "2026-12-31T12:19:46",
+   "status": "confirmed"
+  },
+  {
+   "id": "holocaustmuseumswfl-org-tribe-13867",
+   "title": "Time Capsules Under the Rubble: The Ringelblum Archive in the Warsaw Ghetto",
+   "date": "2027-03-01",
+   "start": "",
+   "end": "",
+   "place": "Holocaust Museum & Cohen Education Center",
+   "area": "Bonita Springs",
+   "cost": "?",
+   "age": "?",
+   "tag": "explore",
+   "note": "Join Samuel Kassow, Professor of History Emeritus at Trinity College, for a discussion on his work investigating the Ringelblum Archive and the Warsaw Ghetto. During World War II Jews resisted not only with guns but also with pen and...",
+   "link": "https://hmcec.org/calendar-item/time-capsules-under-the-rubble-the-ringelblum-archive-in-the-warsaw-ghetto/",
+   "from": "holocaustmuseumswfl-org-tribe",
+   "firstSeen": "2026-12-31T12:19:46",
+   "lastChecked": "2026-12-31T12:19:46",
    "status": "confirmed"
   }
  ]

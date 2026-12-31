@@ -1,5 +1,53 @@
 [
  {
+  "at": "2026-12-31T12:19:46",
+  "saved": 129,
+  "sources": 8,
+  "failed": {
+   "melsdiners-com-jsonld": "found 0 events, kept the old ones"
+  },
+  "quality": {
+   "days": 14,
+   "eventsPerDay": 5.4,
+   "confirmedFreePerDay": 0.4,
+   "likelyFreePerDay": 0.0,
+   "freeTrialsPerDay": 0.1,
+   "octoberKinds": "16 of 34",
+   "octoberKindsMissing": [
+    "fencing",
+    "welding",
+    "woodworking",
+    "baking or cooking class",
+    "weaving or fiber arts",
+    "improv or comedy class",
+    "pickleball",
+    "table tennis",
+    "chess",
+    "book club",
+    "public speaking",
+    "tech or AI meetup",
+    "film screening",
+    "tasting",
+    "choir or ensemble",
+    "author event",
+    "content or creative studio",
+    "volunteering"
+   ],
+   "kindsOfThings": 20,
+   "categories": 9,
+   "places": 31,
+   "pctKnownPrice": 14,
+   "pctKnownStartTime": 83,
+   "pctKnownAge": 3,
+   "pct21Plus": 0,
+   "pctMaybeNotPublic": 0,
+   "pctBeginnerFriendly": 16,
+   "pctUnconfirmed": 17,
+   "aiPicks": 43,
+   "aiPickFailureRate": null
+  }
+ },
+ {
   "at": "2026-12-30T15:04:52",
   "saved": 131,
   "sources": 8,

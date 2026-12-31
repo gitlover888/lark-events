@@ -1,5 +1,56 @@
 [
  {
+  "at": "2026-12-31T12:20:19",
+  "saved": 679,
+  "sources": 39,
+  "failed": {
+   "gtcc-edu-ical": "found 0 events, kept the old ones"
+  },
+  "quality": {
+   "days": 14,
+   "eventsPerDay": 21.3,
+   "confirmedFreePerDay": 0.1,
+   "likelyFreePerDay": 0.9,
+   "freeTrialsPerDay": 0.0,
+   "octoberKinds": "13 of 34",
+   "octoberKindsMissing": [
+    "fencing",
+    "welding",
+    "woodworking",
+    "pottery",
+    "baking or cooking class",
+    "improv or comedy class",
+    "table tennis",
+    "chess",
+    "mahjong",
+    "tabletop role-playing",
+    "public speaking",
+    "lecture or talk",
+    "tech or AI meetup",
+    "film screening",
+    "art opening or art night",
+    "festival",
+    "choir or ensemble",
+    "theatre",
+    "author event",
+    "content or creative studio",
+    "volunteering"
+   ],
+   "kindsOfThings": 41,
+   "categories": 8,
+   "places": 68,
+   "pctKnownPrice": 10,
+   "pctKnownStartTime": 93,
+   "pctKnownAge": 1,
+   "pct21Plus": 0,
+   "pctMaybeNotPublic": 3,
+   "pctBeginnerFriendly": 4,
+   "pctUnconfirmed": 10,
+   "aiPicks": 164,
+   "aiPickFailureRate": null
+  }
+ },
+ {
   "at": "2026-12-30T15:05:33",
   "saved": 677,
   "sources": 39,

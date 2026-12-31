@@ -1,9 +1,9 @@
 {
- "at": "2026-12-30T15:05:33",
+ "at": "2026-12-31T12:20:19",
  "days": 14,
- "eventsPerDay": 20.8,
+ "eventsPerDay": 21.3,
  "confirmedFreePerDay": 0.1,
- "likelyFreePerDay": 0.8,
+ "likelyFreePerDay": 0.9,
  "freeTrialsPerDay": 0.0,
  "octoberKinds": "13 of 34",
  "octoberKindsMissing": [
@@ -32,7 +32,7 @@
  "kindsOfThings": 41,
  "categories": 8,
  "places": 68,
- "pctKnownPrice": 9,
+ "pctKnownPrice": 10,
  "pctKnownStartTime": 93,
  "pctKnownAge": 1,
  "pct21Plus": 0,
